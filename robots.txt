@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /.git/
 Disallow: /.agent/
+Disallow: /docs/
 
 Sitemap: https://jorgesuarez.com.mx/sitemap.xml
