@@ -34,7 +34,7 @@
   var onLang = [];
   var sw = document.querySelector('.lang-switcher');
   function setLang(lang) {
-    document.documentElement.lang = lang;
+    document.documentElement.lang = lang === 'en' ? 'en' : 'es-MX';
     document.querySelectorAll('[data-es]').forEach(function (el) {
       var v = el.getAttribute('data-' + lang);
       if (!v) return;
@@ -80,6 +80,7 @@
 
   /* 6. Firma: Moki camina por el riel y planta una bandera por capítulo. */
   var quest = document.querySelector('[data-quest]');
+  if (quest) {
   var flagsEl = quest.querySelector('.quest__flags');
   var mokiSlot = quest.querySelector('.quest__moki-slot') || quest.querySelector('.quest__moki');
   var track = quest.querySelector('.quest__track');
@@ -252,6 +253,7 @@
       })
       .catch(function () {}); });
   })();
+  }
 
   /* 8. Videos: miniatura enmarcada; al dar clic se reproduce ahí mismo. */
   document.addEventListener('click', function (e) {
