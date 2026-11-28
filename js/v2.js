@@ -78,8 +78,10 @@
     if (e.target.closest('a')) { burger.setAttribute('aria-expanded', 'false'); nav.classList.remove('is-open'); }
   });
 
-  /* 6. Firma: Moki camina por el riel y planta una bandera por capítulo. */
+  /* 6. Firma: Moki camina por el riel y planta una bandera por capítulo.
+     Páginas sin barra (p. ej. /productos/) se la saltan; antes tronaba aquí y apagaba lo que sigue. */
   var quest = document.querySelector('[data-quest]');
+  if (quest) (function () {
   var flagsEl = quest.querySelector('.quest__flags');
   var mokiSlot = quest.querySelector('.quest__moki-slot') || quest.querySelector('.quest__moki');
   var track = quest.querySelector('.quest__track');
@@ -208,6 +210,7 @@
       quest.classList.toggle('is-foot-in', entries[0].isIntersecting);
     }).observe(foot);
   }
+  })();
 
   /* 7. Lo último: 6 publicaciones con imagen desde el muro en vivo (lógica del v1).
         Si el muro no responde, la sección se queda oculta. */
