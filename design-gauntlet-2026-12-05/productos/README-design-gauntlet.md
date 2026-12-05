@@ -134,3 +134,12 @@ Capturas con `shoot.py` en 1440 y 375: sin encimados ni scroll horizontal; las s
 
 ## Cómo usar este PR
 Los archivos de esta carpeta son la versión mejorada de los archivos del sitio vivo (misma ruta relativa). Son una propuesta sobre el sitio publicado, no sobre `main` del repo. No cambia precios, ligas de pago ni lógica. Revisar con Tron antes de pasarlo a la fuente real.
+
+## Segundo juez (Claude, sesión nueva, capturas finales)
+- Puntaje: 7/10
+- Diseño: Cuaderno de campo bien aplicado y honesto, con capturas reales y estados claros, pero el hero es tímido, las capturas son demasiado chicas y oscuras para leerse y el catálogo pesa más como formulario que como vitrina.
+- Producto: Todavía no: un extraño entiende qué hay y qué es gratis y la franqueza de 'Demo / Casi lista' da confianza, pero la mayoría son demos, hay nombres y siglas internas (Tokens, MPB, Master Prompt) y la única app lista para usar no está al frente.
+- Hueco principal: La app que sí funciona y es gratis (Moki Studio) no es la protagonista: el botón principal solo hace scroll, la primera ficha es una 'Casi lista' de pago, y entre el hero y esa ficha hay tres franjas de chips, pasos y leyenda.
+
+## Dónde van estos archivos
+Carpeta de propuesta `design-gauntlet-2026-12-05/productos/`: no pisa nada del repo. Son copias de los archivos del sitio publicado (mismas rutas relativas dentro de esa carpeta). Sin merge, sin deploy; Tron decide Gate y rollback.
