@@ -41,7 +41,16 @@
       if (el.tagName === 'META') el.setAttribute('content', v);
       else el.innerHTML = v;
     });
+    /* Atributos (aria-label, alt, title, data-title): data-es-attr-X / data-en-attr-X. */
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var pre = 'data-' + lang + '-attr-';
+      [].slice.call(el.attributes).forEach(function (at) {
+        if (at.name.indexOf(pre) === 0) el.setAttribute(at.name.slice(pre.length), at.value);
+      });
+    });
     sw.querySelectorAll('a[lang]').forEach(function (a) { a.classList.toggle('active', a.lang === lang); });
+    /* El menú de Juice (Sonido y juego / Juega) se pinta con el idioma del <html>. */
+    if (window.JZ && window.JZ.paint) { try { window.JZ.paint(); } catch (_) {} }
     try { localStorage.setItem('preferred-lang', lang); } catch (_) {}
     onLang.forEach(function (fn) { fn(); });
   }
@@ -52,8 +61,10 @@
   var saved = null;
   try { saved = localStorage.getItem('preferred-lang'); } catch (_) {}
   var urlLang = new URLSearchParams(location.search).get('lang');
-  var browser = (navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
-  setLang(['es', 'en'].indexOf(urlLang) > -1 ? urlLang : (saved || browser));
+  /* Español por defecto (regla de Jorge): no seguir el idioma del navegador. */
+  setLang(['es', 'en'].indexOf(urlLang) > -1 ? urlLang : (saved === 'en' ? 'en' : 'es'));
+  /* Juice puede cargar después: repintar cuando ya exista. */
+  window.addEventListener('load', function () { if (window.JZ && window.JZ.paint) { try { window.JZ.paint(); } catch (_) {} } });
 
   /* 4. Motor. */
   if (window.ScrollCraft) window.ScrollCraft.mount(document.body);
@@ -81,7 +92,7 @@
   /* 6. Firma: Moki camina por el riel y planta una bandera por capítulo.
      Páginas sin barra (p. ej. /productos/) se la saltan; antes tronaba aquí y apagaba lo que sigue. */
   var quest = document.querySelector('[data-quest]');
-  if (quest) (function () {
+  if (quest) (function () { /* /productos no trae riel: sin esto truena todo lo de abajo. */
   var flagsEl = quest.querySelector('.quest__flags');
   var mokiSlot = quest.querySelector('.quest__moki-slot') || quest.querySelector('.quest__moki');
   var track = quest.querySelector('.quest__track');
