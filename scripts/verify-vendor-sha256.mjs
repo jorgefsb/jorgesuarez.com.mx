@@ -11,7 +11,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const manifests = [
   { path: join(root, 'brand/0.3/manifest.json') },
   { path: join(root, 'juice/1.0.1/manifest.json') },
-  { path: join(root, 'juice/1.2.0/manifest.json'), pin: 'jorgefsb/game-industry-resources@f1b3b9c77a43ffbcbd331bb88420a436614fdbc3' },
+  { path: join(root, 'juice/1.2.1/manifest.json'), pin: 'jorgefsb/game-industry-resources@3bc6b50e4555e24fbe6d345b3d441913e85fd2f5' },
   { path: join(root, 'vfx/cursor-liquido/1.0.0/manifest.json') },
   { path: join(root, 'vfx/cursor-liquido/1.0.1/manifest.json') },
   { path: join(root, 'vfx/game-feel/1.0.1/manifest.json') },
