@@ -56,7 +56,18 @@
   }
   sw.addEventListener('click', function (e) {
     var a = e.target.closest('a[lang]');
-    if (a) { e.preventDefault(); setLang(a.lang); }
+    if (a) {
+      e.preventDefault();
+      setLang(a.lang);
+      /* Conservar la elección si la visita trajo otro idioma o no se pudo guardar. */
+      var persisted = false;
+      try { persisted = localStorage.getItem('preferred-lang') === a.lang; } catch (_) {}
+      var url = new URL(location.href);
+      if (url.searchParams.has('lang') || !persisted) {
+        url.searchParams.set('lang', a.lang);
+        try { history.replaceState(history.state, '', url); } catch (_) {}
+      }
+    }
   });
   var saved = null;
   try { saved = localStorage.getItem('preferred-lang'); } catch (_) {}
