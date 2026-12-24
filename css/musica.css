@@ -1,0 +1,61 @@
+/* Una invitación de Jorge entre la portada y los testimonios. */
+.musica { padding-block: clamp(38px, 5vw, 72px); }
+.musica__ficha {
+  display: grid;
+  grid-template-columns: 1.16fr 1fr;
+  align-items: stretch;
+  border: 1px solid color-mix(in srgb, var(--border) 42%, transparent);
+  border-radius: var(--r-panel);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+.musica__ficha img {
+  width: 100%; height: 100%; min-height: 0;
+  display: block; object-fit: cover; object-position: 78% center;
+  border-radius: var(--r-panel) 0 0 var(--r-panel);
+}
+.musica__texto { padding: clamp(28px, 3.4vw, 48px); align-self: center; }
+.musica__texto .kicker { font-size: 12px; letter-spacing: .2em; }
+.musica__texto h2 {
+  margin-block: var(--sp-4);
+  font-size: clamp(32px, 3.5vw, 52px);
+  line-height: 1.04; letter-spacing: -.03em; max-width: 15ch;
+}
+.musica__texto h2 + p { font-size: clamp(16px, 1.4vw, 18px); color: var(--text-secondary); max-width: 42ch; }
+.musica__texto .btn-row { align-items: center; column-gap: var(--sp-5); row-gap: var(--sp-2); }
+.musica__liga {
+  display: inline-flex; align-items: center; min-height: var(--tap);
+  color: var(--text); font-size: 15px; text-decoration: underline;
+  text-decoration-color: var(--border); text-underline-offset: .28em;
+}
+.musica__liga:hover { text-decoration-color: var(--accent); }
+@media (max-width: 880px) {
+  .musica__ficha { grid-template-columns: minmax(0, 1fr); }
+  .musica__ficha img { height: auto; border-radius: var(--r-panel) var(--r-panel) 0 0; }
+  .musica__texto { padding: clamp(20px, 5vw, 32px); }
+  .musica__texto h2 { max-width: 23ch; }
+}
+@media (max-width: 400px) {
+  .musica__texto .kicker { font-size: 11px; letter-spacing: .15em; }
+}
+
+/* La cabecera conserva el club y el selector de idioma con la séptima entrada. */
+@media (min-width: 1041px) and (max-width: 1240px) {
+  .hud__burger { display: block; }
+  .hud__nav {
+    position: absolute; inset: var(--nav-h) 0 auto;
+    display: none; justify-content: center;
+    background: var(--bg); color: var(--text);
+    border-block: 1px solid var(--border);
+    padding: 8px var(--gutter);
+  }
+  .hud__nav.is-open { display: flex; }
+}
+@media (min-width: 1241px) and (max-width: 1560px) {
+  .hud { gap: 16px; padding-inline: clamp(20px, (100vw - 1190px) / 4, 64px); }
+  .hud__nav { gap: clamp(10px, 6vw - 63px, 22px); margin-left: 0; }
+  .hud__nav a, .hud__grpbtn { font-size: 14px; }
+  .hud__right { gap: 12px; }
+  .hud .juice-sfx { width: 44px; min-width: 44px; padding: 0; }
+  .hud .juice-sfx__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+}
