@@ -50,6 +50,81 @@
       .row{transition:none;}
     }
   </style>
+<script type="application/ld+json" id="productos-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Productos de la marca de Jorge Suárez",
+  "url": "https://jorgesuarez.com.mx/productos/",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "CheatCode1k",
+        "url": "https://cheatcode1k.jorgesuarez.com.mx/",
+        "description": "Los 1000 juegos más exitosos de la historia, desarmados para creadoras, estudios y agentes de IA.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Jorge Suárez"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "El Diseñador",
+        "url": "https://disenador.jorgesuarez.com.mx/",
+        "description": "Auditoría de diseño contra 12 reglas de gusto. Sitio, logo, cápsula, gameplay o tráiler. Una auditoría gratis en la página para que veas el formato. Luego 100 MXN por uso, o 100 MXN al mes.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Jorge Suárez"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Auditoría por uso",
+            "price": "100",
+            "priceCurrency": "MXN",
+            "url": "https://disenador.jorgesuarez.com.mx/"
+          },
+          {
+            "@type": "Offer",
+            "name": "Suscripción mensual",
+            "price": "100",
+            "priceCurrency": "MXN",
+            "url": "https://disenador.jorgesuarez.com.mx/"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "GameStory",
+        "url": "https://gamestory.jorgesuarez.com.mx/",
+        "description": "Pegas la liga de Steam, App Store o Play. Te armamos un corte de 20 segundos: el nombre, una jugada, el botón. 19 USD. Si no hay video, no hay cobro.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Jorge Suárez"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "19",
+          "priceCurrency": "USD",
+          "url": "https://gamestory.jorgesuarez.com.mx/"
+        }
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <!-- Íconos de redes: Simple Icons (CC0-1.0, simpleicons.org). LinkedIn va como texto «in» porque pidió salir de Simple Icons. -->
@@ -158,7 +233,7 @@
 
 <script src="/juice/1.2.0/juice.js" defer></script>
 <script src="/juice/1.2.0/juice-menu.js" defer></script>
-<script src="/js/v2.js?v=tablero1207" defer></script>
+<script src="/js/v2.js?v=tablero1224" defer></script>
 <script src="https://pulso.jorgesuarez.com.mx/pulso.js" defer></script>
 </body>
 </html>
