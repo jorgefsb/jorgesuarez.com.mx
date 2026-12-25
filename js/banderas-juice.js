@@ -34,7 +34,7 @@
 
   // Fuente de confeti hacia ARRIBA: la barra vive pegada al fondo, así que todo sube y cae de regreso.
   var layer = null, css = getComputedStyle(document.documentElement);
-  var cols = [css.getPropertyValue('--jz-c1').trim() || '#FF6B35', '#FFB347', css.getPropertyValue('--jz-c3').trim() || '#F4E8D5'];
+  var cols = [css.getPropertyValue('--jz-c1').trim() || '#FF6B35', css.getPropertyValue('--jz-c2').trim() || '#FFA500', css.getPropertyValue('--jz-c3').trim() || '#F4E8D5'];
   function fountain(x, y, n, big) {
     if (!layer) {
       layer = document.createElement('div');
