@@ -1,0 +1,2174 @@
+{
+ "d": {
+  "cortados": [],
+  "pie": 0,
+  "alto": 23000,
+  "ancho": 1280,
+  "perf": {
+   "lcp": 364,
+   "el": "IMG. https://jorgesuarez.com.mx/assets/v2/hero-jorge-moki-v3.webp",
+   "cls": 0.0026252813339233396,
+   "larga": 53
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "home",
+    "c": "chapter hero sc-act--pinned sc-has-clip",
+    "y": 0,
+    "h": 1584,
+    "palabras": 81,
+    "titulo": "Collaborating with the future of Gaming."
+   },
+   {
+    "t": "SECTION",
+    "id": "musica",
+    "c": "musica wrap",
+    "y": 1584,
+    "h": 488,
+    "palabras": 36,
+    "titulo": "How should my first song begin?"
+   },
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "chapter kudos",
+    "y": 2072,
+    "h": 359,
+    "palabras": 491,
+    "titulo": ""
+   },
+   {
+    "t": "SECTION",
+    "id": "journey",
+    "c": "chapter journey sc-act--pinned",
+    "y": 2430,
+    "h": 1584,
+    "palabras": 140,
+    "titulo": "The Journey"
+   },
+   {
+    "t": "SECTION",
+    "id": "vehicles",
+    "c": "chapter vehicles sc-act--pinned",
+    "y": 4014,
+    "h": 2448,
+    "palabras": 208,
+    "titulo": "Documenting the Pathway"
+   },
+   {
+    "t": "SECTION",
+    "id": "amber",
+    "c": "chapter amber",
+    "y": 6462,
+    "h": 782,
+    "palabras": 79,
+    "titulo": "Evolving the science and the art of play."
+   },
+   {
+    "t": "SECTION",
+    "id": "portfolio",
+    "c": "chapter portfolio",
+    "y": 7245,
+    "h": 2710,
+    "palabras": 236,
+    "titulo": "Our Impact at Amber Studio"
+   },
+   {
+    "t": "SECTION",
+    "id": "ecosystem",
+    "c": "chapter ecosystem",
+    "y": 9955,
+    "h": 3810,
+    "palabras": 581,
+    "titulo": "Products & Initiatives"
+   },
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "group sc-in",
+    "y": 10461,
+    "h": 1011,
+    "palabras": 254,
+    "titulo": "Video game industry"
+   },
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "group sc-in",
+    "y": 11520,
+    "h": 1401,
+    "palabras": 215,
+    "titulo": "Personal brand & interests"
+   },
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "group sc-in",
+    "y": 11520,
+    "h": 1401,
+    "palabras": 30,
+    "titulo": "Technology for brands"
+   },
+   {
+    "t": "SECTION",
+    "id": "media",
+    "c": "chapter media",
+    "y": 13765,
+    "h": 3935,
+    "palabras": 327,
+    "titulo": "Impact & Media Hub"
+   },
+   {
+    "t": "SECTION",
+    "id": "frameworks",
+    "c": "chapter frameworks sc-act--pinned",
+    "y": 17700,
+    "h": 1872,
+    "palabras": 123,
+    "titulo": "My Frameworks"
+   },
+   {
+    "t": "SECTION",
+    "id": "preguntas",
+    "c": "chapter faq",
+    "y": 19572,
+    "h": 941,
+    "palabras": 250,
+    "titulo": "Questions about my work"
+   },
+   {
+    "t": "SECTION",
+    "id": "contact",
+    "c": "chapter connect",
+    "y": 20512,
+    "h": 449,
+    "palabras": 28,
+    "titulo": "Connect with the Journey"
+   },
+   {
+    "t": "SECTION",
+    "id": "lo-ultimo",
+    "c": "latest",
+    "y": 20961,
+    "h": 789,
+    "palabras": 76,
+    "titulo": "The latest"
+   },
+   {
+    "t": "SECTION",
+    "id": "contact-cta",
+    "c": "chapter finale is-flow",
+    "y": 21750,
+    "h": 1249,
+    "palabras": 102,
+    "titulo": "Ready for the Next Level?"
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 22502,
+    "h": 498,
+    "palabras": 70,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    22220,
+    "189x49",
+    "Saltar al contenido",
+    "#journey"
+   ],
+   [
+    22294,
+    "180x44",
+    "JorgeSuarez.com.mx",
+    "#home"
+   ],
+   [
+    22294,
+    "52x44",
+    "Journey",
+    "#journey"
+   ],
+   [
+    22294,
+    "95x44",
+    "Amber Mexico",
+    "#amber"
+   ],
+   [
+    22294,
+    "58x44",
+    "Products",
+    "#ecosystem"
+   ],
+   [
+    22294,
+    "79x44",
+    "Frameworks",
+    "#frameworks"
+   ],
+   [
+    22294,
+    "39x44",
+    "Lab",
+    ""
+   ],
+   [
+    22294,
+    "54x44",
+    "Connect",
+    "#contact"
+   ],
+   [
+    22294,
+    "32x44",
+    "ES",
+    "#"
+   ],
+   [
+    22294,
+    "32x44",
+    "EN",
+    "#"
+   ],
+   [
+    22294,
+    "44x44",
+    "🔊 Sound",
+    ""
+   ],
+   [
+    22294,
+    "44x44",
+    "🎮 Play: A lot",
+    ""
+   ],
+   [
+    22294,
+    "149x44",
+    "Club Access",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    22936,
+    "28x44",
+    "Collaborating with the future of Gaming.",
+    ""
+   ],
+   [
+    22936,
+    "28x44",
+    "The Journey",
+    ""
+   ],
+   [
+    22936,
+    "28x44",
+    "Documenting the Pathway",
+    ""
+   ],
+   [
+    22936,
+    "28x44",
+    "Evolving the science and the art of play.",
+    ""
+   ],
+   [
+    22936,
+    "28x44",
+    "Our Impact at Amber Studio",
+    ""
+   ],
+   [
+    22936,
+    "28x44",
+    "Products & Initiatives",
+    ""
+   ],
+   [
+    22936,
+    "28x44",
+    "Impact & Media Hub",
+    ""
+   ],
+   [
+    22936,
+    "28x44",
+    "My Frameworks",
+    ""
+   ],
+   [
+    22936,
+    "28x44",
+    "Connect with the Journey",
+    ""
+   ],
+   [
+    22936,
+    "28x44",
+    "Ready for the Next Level?",
+    ""
+   ],
+   [
+    1439,
+    "165x44",
+    "Club Access",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    1439,
+    "113x44",
+    "My Story",
+    "#journey"
+   ],
+   [
+    1919,
+    "159x44",
+    "Try episode 00",
+    "https://music.jorgesuarez.com.mx/episodio/00/?ref=jorge&lang=en"
+   ],
+   [
+    1919,
+    "134x44",
+    "Explore the project",
+    "https://music.jorgesuarez.com.mx/?ref=jorge&lang=en"
+   ],
+   [
+    2073,
+    "115x132",
+    "Moki hangs from a thread. Poke him or drag him to move him.",
+    ""
+   ],
+   [
+    2189,
+    "340x185",
+    "“Jorge is a visionary leader, whose humanity shine",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“The heart and soul of Game Development in Mexico.",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Amazing gaming veteran who leads by example. Alwa",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“One of these rare people that can create somethin",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Persistence beats resistance. If I know someone w",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Dynamic, visionary, and inspiring. One of the mos",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“He's pure energy. Working with Jorge is akin to w",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Instrumental to Amber's international presence. H",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“The living example of Kaizen. Always looking for ",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Extraordinary person. Maintains a personal touch,",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Charisma and a great sparkle to ignite fire into ",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Persistence and determination to achieve goals ar",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Jorge is a visionary leader, whose humanity shine",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“The heart and soul of Game Development in Mexico.",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Amazing gaming veteran who leads by example. Alwa",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“One of these rare people that can create somethin",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Persistence beats resistance. If I know someone w",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Dynamic, visionary, and inspiring. One of the mos",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“He's pure energy. Working with Jorge is akin to w",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Instrumental to Amber's international presence. H",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“The living example of Kaizen. Always looking for ",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Extraordinary person. Maintains a personal touch,",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Charisma and a great sparkle to ignite fire into ",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2189,
+    "340x185",
+    "“Persistence and determination to achieve goals ar",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    5944,
+    "320x389",
+    "2004 - PRESENT KaraOkulta / KOGameStudios We found",
+    "https://www.karaokulta.com"
+   ],
+   [
+    5944,
+    "320x389",
+    "2015 - PRESENT Sparkplug Technologies A creative s",
+    "https://getsparkplug.com"
+   ],
+   [
+    5944,
+    "320x389",
+    "2019 - PRESENT Amber Mexico After the acquisition,",
+    "https://amberstudio.com/location-guadalajara"
+   ],
+   [
+    5944,
+    "320x389",
+    "2021 - PRESENT UETC (U-Echo Training Center) Found",
+    "https://uetc.mx"
+   ],
+   [
+    5944,
+    "320x389",
+    "2026 - PRESENT Tecni Moto Garage Founding partner ",
+    "https://tecnimoto.mx"
+   ],
+   [
+    6102,
+    "123x20",
+    "Altered Ventures",
+    "https://venturecapital.game"
+   ],
+   [
+    6737,
+    "385x216",
+    "Amber Product Reel 2025",
+    ""
+   ],
+   [
+    7006,
+    "163x44",
+    "Official Website",
+    "https://amberstudio.com/location-guadalajara"
+   ],
+   [
+    7006,
+    "160x44",
+    "Overview Deck",
+    "https://amberstudio.com/overview-deck/"
+   ],
+   [
+    7981,
+    "98x32",
+    "Steam Store",
+    "https://store.steampowered.com/app/3764970/Mexican_Ninja/"
+   ],
+   [
+    7981,
+    "53x32",
+    "Xbox",
+    "https://www.xbox.com/games/store/mexican-ninja/9png370lktv1"
+   ],
+   [
+    7981,
+    "92x32",
+    "PlayStation",
+    "https://store.playstation.com/concept/10018714"
+   ],
+   [
+    7981,
+    "98x32",
+    "Steam Store",
+    "https://store.steampowered.com/app/3757660/Station_58/"
+   ],
+   [
+    8437,
+    "69x32",
+    "Android",
+    "https://play.google.com/store/apps/details?id=com.amberstudio.squishums&hl=es_MX"
+   ],
+   [
+    8437,
+    "43x32",
+    "iOS",
+    "https://apps.apple.com/us/app/squishems-drop-and-pop/id6739646005"
+   ],
+   [
+    9815,
+    "66x44",
+    "Disney+",
+    "https://www.disneyplus.com"
+   ],
+   [
+    9815,
+    "58x44",
+    "Marvel",
+    "https://www.marvel.com"
+   ],
+   [
+    9815,
+    "97x44",
+    "Epic Games",
+    "https://www.epicgames.com"
+   ],
+   [
+    9815,
+    "60x44",
+    "Ubisoft",
+    "https://www.ubisoft.com"
+   ],
+   [
+    9815,
+    "121x44",
+    "Bandai Namco",
+    "https://www.bandainamcoent.com"
+   ],
+   [
+    9815,
+    "57x44",
+    "Roblox",
+    "https://www.roblox.com"
+   ],
+   [
+    9815,
+    "130x44",
+    "Amazon Games",
+    "https://games.amazon.com"
+   ],
+   [
+    10671,
+    "550x36",
+    "Order GameStory →",
+    "https://gamestory.jorgesuarez.com.mx/"
+   ],
+   [
+    10850,
+    "550x36",
+    "Visit Gamedev →",
+    "https://gamedev.jorgesuarez.com.mx/"
+   ],
+   [
+    11222,
+    "550x36",
+    "Watch El Motor on YouTube →",
+    "https://www.youtube.com/@JorgeSuarezGM?sub_confirmation=1"
+   ],
+   [
+    10694,
+    "550x36",
+    "Meet EchoMentor AI →",
+    "https://echomentor.jorgesuarez.com.mx"
+   ],
+   [
+    10874,
+    "550x36",
+    "View Channel →",
+    "https://www.youtube.com/channel/UCvja7Q0AIlJO2N_lDkMLsAw?sub_confirmation=1"
+   ],
+   [
+    11053,
+    "550x36",
+    "Join on Facebook →",
+    "http://comunidad.karaokulta.com/"
+   ],
+   [
+    11256,
+    "550x36",
+    "Join the Club →",
+    "https://club.uetc.mx"
+   ],
+   [
+    11412,
+    "550x36",
+    "Listen on Spotify →",
+    "https://open.spotify.com/playlist/1hwRvxU7lMmIXLpqLdQLAL?si=5d16031f69e34cfa"
+   ],
+   [
+    11753,
+    "651x36",
+    "Visit Moki →",
+    "https://moki.jorgesuarez.com.mx/"
+   ],
+   [
+    11987,
+    "651x36",
+    "Explore Rich Life →",
+    "https://richlife.jorgesuarez.com.mx"
+   ],
+   [
+    12166,
+    "651x36",
+    "Create my Prompt →",
+    "https://mpb.jorgesuarez.com.mx"
+   ],
+   [
+    12346,
+    "651x36",
+    "Subscribe on YouTube →",
+    "https://www.youtube.com/@jorgefsb/shorts?sub_confirmation=1"
+   ],
+   [
+    12525,
+    "651x36",
+    "Explore Repositories →",
+    "https://github.com/jorgefsb"
+   ],
+   [
+    12682,
+    "651x36",
+    "Get Club Access →",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    12861,
+    "651x36",
+    "See Talacha →",
+    "https://talacha.jorgesuarez.com.mx/"
+   ],
+   [
+    11730,
+    "450x36",
+    "Explore Chatbots →",
+    "https://www.sparkchatbots.com"
+   ],
+   [
+    13586,
+    "163x44",
+    "Official Website",
+    "https://brandcade.com"
+   ],
+   [
+    13586,
+    "127x44",
+    "View Plans",
+    "https://brandcade.com/#plans"
+   ],
+   [
+    13648,
+    "48x19",
+    "Logrus",
+    "https://logrus.jorgesuarez.com.mx"
+   ],
+   [
+    13214,
+    "633x355",
+    "Brandcade Roblox Experience",
+    ""
+   ],
+   [
+    13765,
+    "93x96",
+    "Moki is hiding here. Poke him.",
+    ""
+   ],
+   [
+    14329,
+    "215x44",
+    "Join the Community →",
+    "https://www.youtube.com/@jorgefsb"
+   ],
+   [
+    14568,
+    "640x359",
+    "Jorge Suárez on Shark Tank Mexico",
+    ""
+   ],
+   [
+    14819,
+    "155x44",
+    "Media Contact",
+    "mailto:jorgefsb@gmail.com?cc=jorge@amberstudio.com,maria.murillo@amberstudio.com&subject=Contacto de Medios - jorgesuarez.com.mx&body=Hola Jorge,%0D%0A%0D%0AMe pongo en contacto para [Motivo de la entrevista/artículo].%0D%0A%0D%0ASaludos."
+   ],
+   [
+    14819,
+    "109x44",
+    "Press kit",
+    "https://presskit.jorgesuarez.com.mx/"
+   ],
+   [
+    14976,
+    "103x48",
+    "Moki is hiding here. Poke him.",
+    ""
+   ],
+   [
+    15025,
+    "640x359",
+    "Supernova Devs Challenge - Episodio 1",
+    ""
+   ],
+   [
+    15264,
+    "206x44",
+    "Watch all episodes →",
+    "https://www.youtube.com/channel/UCpbL_UkaU85RiLhr8xABcHA/search?query=SUPERNOVA%20DEVS%20CHALLENGE"
+   ],
+   [
+    15482,
+    "640x359",
+    "Jorge Suárez @ Indie Games Super Nova Festival",
+    ""
+   ],
+   [
+    15939,
+    "640x359",
+    "Q&A Premio Emprendedor Jalisco 2023",
+    ""
+   ],
+   [
+    16167,
+    "160x44",
+    "Watch Full Q&A",
+    "https://youtu.be/S8eRBgu1Qds"
+   ],
+   [
+    16396,
+    "640x359",
+    "Content Partnership - Xzeal & Brandcade",
+    ""
+   ],
+   [
+    16689,
+    "203x44",
+    "Start a Partnership →",
+    "mailto:jorgefsb@gmail.com?cc=jorge@amberstudio.com&subject=Alianza de Contenido / Sponsorship - jorgesuarez.com.mx&body=Hola Jorge,%0D%0A%0D%0AHe visto tu trayectoria y el ecosistema que has construido. Me gustaría explorar cómo mi marca puede colaborar como partner de contenido o patrocinador.%0D%0A%0D%0AQuedo atento para agendar una breve charla.%0D%0A%0D%0ASaludos."
+   ],
+   [
+    16854,
+    "640x359",
+    "KaraOkulta Documentary 2016",
+    ""
+   ],
+   [
+    17120,
+    "274x44",
+    "Watch Historical Retrospective",
+    "https://www.youtube.com/watch?v=v7Xr6w4M36I"
+   ],
+   [
+    17343,
+    "236x36",
+    "Press kit: bio, photos and logos ↗",
+    "https://presskit.jorgesuarez.com.mx/"
+   ],
+   [
+    17484,
+    "184x36",
+    "KaraOkulta Report 2025 ↗",
+    "https://static.metricool.com/report-engine-v2/reports/oneshot/202601/5357487-20250101-KaraOkulta-ntrxynme.pdf"
+   ],
+   [
+    17484,
+    "251x36",
+    "jorgesuarez.com.mx Report 2025 ↗",
+    "https://static.metricool.com/report-engine-v2/reports/oneshot/202601/5357288-20250101-JorgeSurezBasezPage-epeoagnr.pdf"
+   ],
+   [
+    17568,
+    "202x36",
+    "Play Brandcade on Roblox →",
+    "https://www.roblox.com/games/14983485047/BRANDCADE-JETPACK-SIMULATOR"
+   ],
+   [
+    19470,
+    "409x44",
+    "Subscribe to Substack and Nano Podcasts →",
+    "https://jorgesuarez.substack.com/?r=43ucq&utm_campaign=pub-share-checklist"
+   ],
+   [
+    20356,
+    "1152x36",
+    "See products →",
+    "/productos/"
+   ],
+   [
+    20513,
+    "86x96",
+    "Moki is hiding here. Poke him.",
+    ""
+   ],
+   [
+    20609,
+    "301x64",
+    "LinkedIn",
+    "https://linkedin.com/in/yorgenmeister"
+   ],
+   [
+    20609,
+    "301x64",
+    "X / Twitter",
+    "https://x.com/jorgefsb"
+   ],
+   [
+    20673,
+    "301x64",
+    "Facebook",
+    "https://www.facebook.com/jorgesuarez.com.mx/"
+   ],
+   [
+    20673,
+    "301x64",
+    "GitHub",
+    "https://github.com/jorgefsb"
+   ],
+   [
+    20737,
+    "301x64",
+    "Instagram",
+    "https://instagram.com/jorgefsb"
+   ],
+   [
+    20737,
+    "301x64",
+    "YouTube",
+    "https://www.youtube.com/@jorgefsb"
+   ],
+   [
+    20801,
+    "301x64",
+    "TikTok",
+    "https://tiktok.com/@jorgesuarez.com.mx"
+   ],
+   [
+    21197,
+    "368x365",
+    "TIKTOK · 5 H AGO League of Legends: amor, odio y p",
+    "https://www.tiktok.com/@jorgesuarez.com.mx/video/7723128821238533383"
+   ],
+   [
+    21197,
+    "368x365",
+    "FACEBOOK · 12 H AGO Ahuuuu! Check it up! 🎄🎁🫶🏼 ",
+    "https://facebook.com/1026556979094764/posts/1896027272147726"
+   ],
+   [
+    21197,
+    "368x365",
+    "INSTAGRAM · 18 H AGO Growth slowed, but everyone p",
+    "https://www.instagram.com/reel/DhVr3sRAAyz/"
+   ],
+   [
+    21610,
+    "166x44",
+    "See the live wall",
+    "https://muro.jorgesuarez.com.mx/"
+   ],
+   [
+    21610,
+    "147x44",
+    "Put it on a TV",
+    "https://muro.jorgesuarez.com.mx/?tv=1"
+   ],
+   [
+    21970,
+    "101x48",
+    "Moki is hiding here. Poke him.",
+    ""
+   ],
+   [
+    22345,
+    "194x56",
+    "Club Access",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    22622,
+    "68x32",
+    "Journey",
+    "#journey"
+   ],
+   [
+    22658,
+    "111x32",
+    "Amber Mexico",
+    "#amber"
+   ],
+   [
+    22694,
+    "74x32",
+    "Products",
+    "#ecosystem"
+   ],
+   [
+    22730,
+    "107x32",
+    "Product index",
+    "/productos/"
+   ],
+   [
+    22766,
+    "95x32",
+    "Frameworks",
+    "#frameworks"
+   ],
+   [
+    22802,
+    "70x32",
+    "Connect",
+    "#contact"
+   ],
+   [
+    22622,
+    "93x32",
+    "Moki Studio",
+    "https://moki.jorgesuarez.com.mx/"
+   ],
+   [
+    22658,
+    "102x32",
+    "Moki Method",
+    "#frameworks"
+   ],
+   [
+    22694,
+    "55x32",
+    "Music",
+    "https://music.jorgesuarez.com.mx/?ref=jorge&lang=en"
+   ],
+   [
+    22730,
+    "88x32",
+    "GameStory",
+    "https://gamestory.jorgesuarez.com.mx/"
+   ],
+   [
+    22766,
+    "78x32",
+    "Gamedev",
+    "https://gamedev.jorgesuarez.com.mx/"
+   ],
+   [
+    22802,
+    "93x32",
+    "PapacitoOS",
+    "https://os.jorgesuarez.com.mx/"
+   ],
+   [
+    22622,
+    "97x32",
+    "Club Access",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    22658,
+    "163x32",
+    "Substack and podcast",
+    "https://jorgesuarez.substack.com/?r=43ucq&utm_campaign=pub-share-checklist"
+   ],
+   [
+    22694,
+    "112x32",
+    "Spotify playlist",
+    "https://open.spotify.com/playlist/1hwRvxU7lMmIXLpqLdQLAL?si=5d16031f69e34cfa"
+   ],
+   [
+    22730,
+    "60x32",
+    "GitHub",
+    "https://github.com/jorgefsb"
+   ],
+   [
+    22766,
+    "71x32",
+    "Press kit",
+    "https://presskit.jorgesuarez.com.mx/"
+   ],
+   [
+    22622,
+    "81x32",
+    "Instagram",
+    "https://instagram.com/jorgefsb"
+   ],
+   [
+    22658,
+    "58x32",
+    "TikTok",
+    "https://tiktok.com/@jorgesuarez.com.mx"
+   ],
+   [
+    22694,
+    "71x32",
+    "LinkedIn",
+    "https://linkedin.com/in/yorgenmeister"
+   ],
+   [
+    22730,
+    "80x32",
+    "Facebook",
+    "https://www.facebook.com/jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 5207,
+  "archivos": 81,
+  "pesados": [
+   "1383 KB /assets/v2/hero.mp4",
+   "1383 KB blob:/dfe34cc0-ca97-4f9b-b9b7-7351b3b28811",
+   "242 KB /assets/ext/gotham-knights.webp",
+   "179 KB /assets/ext/invincible.webp",
+   "168 KB /assets/v2/escena-04-productos.webp",
+   "167 KB /assets/ext/mexican-ninja.webp",
+   "158 KB /assets/ext/pac-man.webp",
+   "140 KB /assets/v2/escena-07-trayectoria.webp",
+   "133 KB /assets/v2/escena-02-frameworks.webp",
+   "110 KB /",
+   "106 KB /assets/ext/2xko.webp",
+   "97 KB /assets/v2/hero-jorge-moki-v3.webp",
+   "60 KB /assets/ext/station-58.webp",
+   "56 KB /assets/ext/monument-valley-3.webp",
+   "41 KB https://music.jorgesuarez.com.mx/art/salitre-sm.webp",
+   "38 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-verifica.webp",
+   "32 KB https://i.ytimg.com/vi/KVZP5Cn-8hs/hqdefault.jpg",
+   "31 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-compu.webp"
+  ],
+  "err": []
+ },
+ "m": {
+  "cortados": [],
+  "pie": 0,
+  "alto": 29960,
+  "ancho": 390,
+  "perf": {
+   "lcp": 328,
+   "el": "IMG. https://jorgesuarez.com.mx/assets/v2/hero-jorge-moki-v3-m.webp",
+   "cls": 0,
+   "larga": 53
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "home",
+    "c": "chapter hero sc-act--pinned sc-has-clip",
+    "y": 0,
+    "h": 1461,
+    "palabras": 66,
+    "titulo": "Collaborating with the future of Gaming."
+   },
+   {
+    "t": "SECTION",
+    "id": "musica",
+    "c": "musica wrap",
+    "y": 1461,
+    "h": 627,
+    "palabras": 36,
+    "titulo": "How should my first song begin?"
+   },
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "chapter kudos",
+    "y": 2088,
+    "h": 424,
+    "palabras": 491,
+    "titulo": ""
+   },
+   {
+    "t": "SECTION",
+    "id": "journey",
+    "c": "chapter journey is-flow",
+    "y": 2512,
+    "h": 1435,
+    "palabras": 140,
+    "titulo": "The Journey"
+   },
+   {
+    "t": "SECTION",
+    "id": "vehicles",
+    "c": "chapter vehicles sc-act--pinned",
+    "y": 3947,
+    "h": 2258,
+    "palabras": 208,
+    "titulo": "Documenting the Pathway"
+   },
+   {
+    "t": "SECTION",
+    "id": "amber",
+    "c": "chapter amber",
+    "y": 6205,
+    "h": 1226,
+    "palabras": 79,
+    "titulo": "Evolving the science and the art of play."
+   },
+   {
+    "t": "SECTION",
+    "id": "portfolio",
+    "c": "chapter portfolio",
+    "y": 7431,
+    "h": 4506,
+    "palabras": 236,
+    "titulo": "Our Impact at Amber Studio"
+   },
+   {
+    "t": "SECTION",
+    "id": "ecosystem",
+    "c": "chapter ecosystem",
+    "y": 11937,
+    "h": 5636,
+    "palabras": 581,
+    "titulo": "Products & Initiatives"
+   },
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "group sc-in",
+    "y": 12478,
+    "h": 1936,
+    "palabras": 254,
+    "titulo": "Video game industry"
+   },
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "group sc-in",
+    "y": 14462,
+    "h": 1642,
+    "palabras": 215,
+    "titulo": "Personal brand & interests"
+   },
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "group sc-in",
+    "y": 16152,
+    "h": 316,
+    "palabras": 30,
+    "titulo": "Technology for brands"
+   },
+   {
+    "t": "SECTION",
+    "id": "media",
+    "c": "chapter media",
+    "y": 17573,
+    "h": 5219,
+    "palabras": 327,
+    "titulo": "Impact & Media Hub"
+   },
+   {
+    "t": "SECTION",
+    "id": "frameworks",
+    "c": "chapter frameworks is-flow",
+    "y": 22791,
+    "h": 2074,
+    "palabras": 123,
+    "titulo": "My Frameworks"
+   },
+   {
+    "t": "SECTION",
+    "id": "preguntas",
+    "c": "chapter faq",
+    "y": 24865,
+    "h": 1371,
+    "palabras": 250,
+    "titulo": "Questions about my work"
+   },
+   {
+    "t": "SECTION",
+    "id": "contact",
+    "c": "chapter connect",
+    "y": 26237,
+    "h": 778,
+    "palabras": 28,
+    "titulo": "Connect with the Journey"
+   },
+   {
+    "t": "SECTION",
+    "id": "lo-ultimo",
+    "c": "latest",
+    "y": 27014,
+    "h": 1502,
+    "palabras": 76,
+    "titulo": "The latest"
+   },
+   {
+    "t": "SECTION",
+    "id": "contact-cta",
+    "c": "chapter finale is-flow",
+    "y": 28517,
+    "h": 1443,
+    "palabras": 102,
+    "titulo": "Ready for the Next Level?"
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 29142,
+    "h": 818,
+    "palabras": 70,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    29236,
+    "189x49",
+    "Saltar al contenido",
+    "#journey"
+   ],
+   [
+    29310,
+    "156x44",
+    "JorgeSuarez.com.mx",
+    "#home"
+   ],
+   [
+    29310,
+    "32x44",
+    "ES",
+    "#"
+   ],
+   [
+    29310,
+    "32x44",
+    "EN",
+    "#"
+   ],
+   [
+    29310,
+    "44x44",
+    "🎮 Sound and play",
+    ""
+   ],
+   [
+    29310,
+    "44x44",
+    "Menu",
+    ""
+   ],
+   [
+    29904,
+    "16x44",
+    "Collaborating with the future of Gaming.",
+    ""
+   ],
+   [
+    29904,
+    "16x44",
+    "The Journey",
+    ""
+   ],
+   [
+    29904,
+    "16x44",
+    "Documenting the Pathway",
+    ""
+   ],
+   [
+    29904,
+    "16x44",
+    "Evolving the science and the art of play.",
+    ""
+   ],
+   [
+    29904,
+    "16x44",
+    "Our Impact at Amber Studio",
+    ""
+   ],
+   [
+    29904,
+    "16x44",
+    "Products & Initiatives",
+    ""
+   ],
+   [
+    29904,
+    "16x44",
+    "Impact & Media Hub",
+    ""
+   ],
+   [
+    29904,
+    "16x44",
+    "My Frameworks",
+    ""
+   ],
+   [
+    29904,
+    "16x44",
+    "Connect with the Journey",
+    ""
+   ],
+   [
+    29904,
+    "16x44",
+    "Ready for the Next Level?",
+    ""
+   ],
+   [
+    1132,
+    "165x44",
+    "Club Access",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    1132,
+    "113x44",
+    "My Story",
+    "#journey"
+   ],
+   [
+    1933,
+    "159x44",
+    "Try episode 00",
+    "https://music.jorgesuarez.com.mx/episodio/00/?ref=jorge&lang=en"
+   ],
+   [
+    1985,
+    "134x44",
+    "Explore the project",
+    "https://music.jorgesuarez.com.mx/?ref=jorge&lang=en"
+   ],
+   [
+    2089,
+    "86x108",
+    "Moki hangs from a thread. Poke him or drag him to move him.",
+    ""
+   ],
+   [
+    2225,
+    "280x230",
+    "“Jorge is a visionary leader, whose humanity shine",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“The heart and soul of Game Development in Mexico.",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Amazing gaming veteran who leads by example. Alwa",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“One of these rare people that can create somethin",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Persistence beats resistance. If I know someone w",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Dynamic, visionary, and inspiring. One of the mos",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“He's pure energy. Working with Jorge is akin to w",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Instrumental to Amber's international presence. H",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“The living example of Kaizen. Always looking for ",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Extraordinary person. Maintains a personal touch,",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Charisma and a great sparkle to ignite fire into ",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Persistence and determination to achieve goals ar",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Jorge is a visionary leader, whose humanity shine",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“The heart and soul of Game Development in Mexico.",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Amazing gaming veteran who leads by example. Alwa",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“One of these rare people that can create somethin",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Persistence beats resistance. If I know someone w",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Dynamic, visionary, and inspiring. One of the mos",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“He's pure energy. Working with Jorge is akin to w",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Instrumental to Amber's international presence. H",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“The living example of Kaizen. Always looking for ",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Extraordinary person. Maintains a personal touch,",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Charisma and a great sparkle to ignite fire into ",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    2225,
+    "280x230",
+    "“Persistence and determination to achieve goals ar",
+    "https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0"
+   ],
+   [
+    5703,
+    "280x412",
+    "2004 - PRESENT KaraOkulta / KOGameStudios We found",
+    "https://www.karaokulta.com"
+   ],
+   [
+    5703,
+    "280x412",
+    "2015 - PRESENT Sparkplug Technologies A creative s",
+    "https://getsparkplug.com"
+   ],
+   [
+    5703,
+    "280x412",
+    "2019 - PRESENT Amber Mexico After the acquisition,",
+    "https://amberstudio.com/location-guadalajara"
+   ],
+   [
+    5703,
+    "280x412",
+    "2021 - PRESENT UETC (U-Echo Training Center) Found",
+    "https://uetc.mx"
+   ],
+   [
+    5703,
+    "280x412",
+    "2026 - PRESENT Tecni Moto Garage Founding partner ",
+    "https://tecnimoto.mx"
+   ],
+   [
+    5859,
+    "123x46",
+    "Altered Ventures",
+    "https://venturecapital.game"
+   ],
+   [
+    6480,
+    "282x158",
+    "Amber Product Reel 2025",
+    ""
+   ],
+   [
+    7291,
+    "163x44",
+    "Official Website",
+    "https://amberstudio.com/location-guadalajara"
+   ],
+   [
+    7291,
+    "160x44",
+    "Overview Deck",
+    "https://amberstudio.com/overview-deck/"
+   ],
+   [
+    8228,
+    "98x32",
+    "Steam Store",
+    "https://store.steampowered.com/app/3764970/Mexican_Ninja/"
+   ],
+   [
+    8228,
+    "53x32",
+    "Xbox",
+    "https://www.xbox.com/games/store/mexican-ninja/9png370lktv1"
+   ],
+   [
+    8228,
+    "92x32",
+    "PlayStation",
+    "https://store.playstation.com/concept/10018714"
+   ],
+   [
+    8684,
+    "98x32",
+    "Steam Store",
+    "https://store.steampowered.com/app/3757660/Station_58/"
+   ],
+   [
+    9140,
+    "69x32",
+    "Android",
+    "https://play.google.com/store/apps/details?id=com.amberstudio.squishums&hl=es_MX"
+   ],
+   [
+    9140,
+    "43x32",
+    "iOS",
+    "https://apps.apple.com/us/app/squishems-drop-and-pop/id6739646005"
+   ],
+   [
+    11693,
+    "66x44",
+    "Disney+",
+    "https://www.disneyplus.com"
+   ],
+   [
+    11693,
+    "58x44",
+    "Marvel",
+    "https://www.marvel.com"
+   ],
+   [
+    11693,
+    "97x44",
+    "Epic Games",
+    "https://www.epicgames.com"
+   ],
+   [
+    11745,
+    "60x44",
+    "Ubisoft",
+    "https://www.ubisoft.com"
+   ],
+   [
+    11745,
+    "121x44",
+    "Bandai Namco",
+    "https://www.bandainamcoent.com"
+   ],
+   [
+    11745,
+    "57x44",
+    "Roblox",
+    "https://www.roblox.com"
+   ],
+   [
+    11797,
+    "130x44",
+    "Amazon Games",
+    "https://games.amazon.com"
+   ],
+   [
+    12734,
+    "350x36",
+    "Order GameStory →",
+    "https://gamestory.jorgesuarez.com.mx/"
+   ],
+   [
+    12914,
+    "350x36",
+    "Visit Gamedev →",
+    "https://gamedev.jorgesuarez.com.mx/"
+   ],
+   [
+    13332,
+    "350x36",
+    "Watch El Motor on YouTube →",
+    "https://www.youtube.com/@JorgeSuarezGM?sub_confirmation=1"
+   ],
+   [
+    13581,
+    "350x36",
+    "Meet EchoMentor AI →",
+    "https://echomentor.jorgesuarez.com.mx"
+   ],
+   [
+    13760,
+    "350x36",
+    "View Channel →",
+    "https://www.youtube.com/channel/UCvja7Q0AIlJO2N_lDkMLsAw?sub_confirmation=1"
+   ],
+   [
+    13940,
+    "350x36",
+    "Join on Facebook →",
+    "http://comunidad.karaokulta.com/"
+   ],
+   [
+    14189,
+    "350x36",
+    "Join the Club →",
+    "https://club.uetc.mx"
+   ],
+   [
+    14354,
+    "350x36",
+    "Listen on Spotify →",
+    "https://open.spotify.com/playlist/1hwRvxU7lMmIXLpqLdQLAL?si=5d16031f69e34cfa"
+   ],
+   [
+    14764,
+    "350x36",
+    "Visit Moki →",
+    "https://moki.jorgesuarez.com.mx/"
+   ],
+   [
+    15068,
+    "350x36",
+    "Explore Rich Life →",
+    "https://richlife.jorgesuarez.com.mx"
+   ],
+   [
+    15271,
+    "350x36",
+    "Create my Prompt →",
+    "https://mpb.jorgesuarez.com.mx"
+   ],
+   [
+    15450,
+    "350x36",
+    "Subscribe on YouTube →",
+    "https://www.youtube.com/@jorgefsb/shorts?sub_confirmation=1"
+   ],
+   [
+    15653,
+    "350x36",
+    "Explore Repositories →",
+    "https://github.com/jorgefsb"
+   ],
+   [
+    15841,
+    "350x36",
+    "Get Club Access →",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    16044,
+    "350x36",
+    "See Talacha →",
+    "https://talacha.jorgesuarez.com.mx/"
+   ],
+   [
+    16408,
+    "350x36",
+    "Explore Chatbots →",
+    "https://www.sparkchatbots.com"
+   ],
+   [
+    17165,
+    "163x44",
+    "Official Website",
+    "https://brandcade.com"
+   ],
+   [
+    17165,
+    "127x44",
+    "View Plans",
+    "https://brandcade.com/#plans"
+   ],
+   [
+    17214,
+    "48x45",
+    "Logrus",
+    "https://logrus.jorgesuarez.com.mx"
+   ],
+   [
+    17281,
+    "348x195",
+    "Brandcade Roblox Experience",
+    ""
+   ],
+   [
+    17597,
+    "70x72",
+    "Moki is hiding here. Poke him.",
+    ""
+   ],
+   [
+    18067,
+    "215x44",
+    "Join the Community →",
+    "https://www.youtube.com/@jorgefsb"
+   ],
+   [
+    18540,
+    "348x195",
+    "Jorge Suárez on Shark Tank Mexico",
+    ""
+   ],
+   [
+    19005,
+    "155x44",
+    "Media Contact",
+    "mailto:jorgefsb@gmail.com?cc=jorge@amberstudio.com,maria.murillo@amberstudio.com&subject=Contacto de Medios - jorgesuarez.com.mx&body=Hola Jorge,%0D%0A%0D%0AMe pongo en contacto para [Motivo de la entrevista/artículo].%0D%0A%0D%0ASaludos."
+   ],
+   [
+    19005,
+    "109x44",
+    "Press kit",
+    "https://presskit.jorgesuarez.com.mx/"
+   ],
+   [
+    19101,
+    "77x44",
+    "Moki is hiding here. Poke him.",
+    ""
+   ],
+   [
+    19146,
+    "348x195",
+    "Supernova Devs Challenge - Episodio 1",
+    ""
+   ],
+   [
+    19556,
+    "206x44",
+    "Watch all episodes →",
+    "https://www.youtube.com/channel/UCpbL_UkaU85RiLhr8xABcHA/search?query=SUPERNOVA%20DEVS%20CHALLENGE"
+   ],
+   [
+    19697,
+    "348x195",
+    "Jorge Suárez @ Indie Games Super Nova Festival",
+    ""
+   ],
+   [
+    20279,
+    "348x195",
+    "Q&A Premio Emprendedor Jalisco 2023",
+    ""
+   ],
+   [
+    20697,
+    "160x44",
+    "Watch Full Q&A",
+    "https://youtu.be/S8eRBgu1Qds"
+   ],
+   [
+    20838,
+    "348x195",
+    "Content Partnership - Xzeal & Brandcade",
+    ""
+   ],
+   [
+    21409,
+    "203x44",
+    "Start a Partnership →",
+    "mailto:jorgefsb@gmail.com?cc=jorge@amberstudio.com&subject=Alianza de Contenido / Sponsorship - jorgesuarez.com.mx&body=Hola Jorge,%0D%0A%0D%0AHe visto tu trayectoria y el ecosistema que has construido. Me gustaría explorar cómo mi marca puede colaborar como partner de contenido o patrocinador.%0D%0A%0D%0AQuedo atento para agendar una breve charla.%0D%0A%0D%0ASaludos."
+   ],
+   [
+    21550,
+    "348x195",
+    "KaraOkulta Documentary 2016",
+    ""
+   ],
+   [
+    21991,
+    "274x44",
+    "Watch Historical Retrospective",
+    "https://www.youtube.com/watch?v=v7Xr6w4M36I"
+   ],
+   [
+    22310,
+    "236x36",
+    "Press kit: bio, photos and logos ↗",
+    "https://presskit.jorgesuarez.com.mx/"
+   ],
+   [
+    22539,
+    "184x36",
+    "KaraOkulta Report 2025 ↗",
+    "https://static.metricool.com/report-engine-v2/reports/oneshot/202601/5357487-20250101-KaraOkulta-ntrxynme.pdf"
+   ],
+   [
+    22575,
+    "251x36",
+    "jorgesuarez.com.mx Report 2025 ↗",
+    "https://static.metricool.com/report-engine-v2/reports/oneshot/202601/5357288-20250101-JorgeSurezBasezPage-epeoagnr.pdf"
+   ],
+   [
+    22659,
+    "202x36",
+    "Play Brandcade on Roblox →",
+    "https://www.roblox.com/games/14983485047/BRANDCADE-JETPACK-SIMULATOR"
+   ],
+   [
+    24518,
+    "76x44",
+    "Moki is hiding here. Poke him.",
+    ""
+   ],
+   [
+    24684,
+    "300x60",
+    "Subscribe to Substack and Nano Podcasts →",
+    "https://jorgesuarez.substack.com/?r=43ucq&utm_campaign=pub-share-checklist"
+   ],
+   [
+    26034,
+    "350x36",
+    "See products →",
+    "/productos/"
+   ],
+   [
+    26262,
+    "58x72",
+    "Moki is hiding here. Poke him.",
+    ""
+   ],
+   [
+    26470,
+    "350x64",
+    "LinkedIn",
+    "https://linkedin.com/in/yorgenmeister"
+   ],
+   [
+    26534,
+    "350x64",
+    "X / Twitter",
+    "https://x.com/jorgefsb"
+   ],
+   [
+    26598,
+    "350x64",
+    "Facebook",
+    "https://www.facebook.com/jorgesuarez.com.mx/"
+   ],
+   [
+    26662,
+    "350x64",
+    "GitHub",
+    "https://github.com/jorgefsb"
+   ],
+   [
+    26726,
+    "350x64",
+    "Instagram",
+    "https://instagram.com/jorgefsb"
+   ],
+   [
+    26790,
+    "350x64",
+    "YouTube",
+    "https://www.youtube.com/@jorgefsb"
+   ],
+   [
+    26854,
+    "350x64",
+    "TikTok",
+    "https://tiktok.com/@jorgesuarez.com.mx"
+   ],
+   [
+    27263,
+    "350x332",
+    "TIKTOK · 5 H AGO League of Legends: amor, odio y p",
+    "https://www.tiktok.com/@jorgesuarez.com.mx/video/7723128821238533383"
+   ],
+   [
+    27619,
+    "350x332",
+    "FACEBOOK · 12 H AGO Ahuuuu! Check it up! 🎄🎁🫶🏼 ",
+    "https://facebook.com/1026556979094764/posts/1896027272147726"
+   ],
+   [
+    27975,
+    "350x354",
+    "INSTAGRAM · 18 H AGO Growth slowed, but everyone p",
+    "https://www.instagram.com/reel/DhVr3sRAAyz/"
+   ],
+   [
+    28377,
+    "166x44",
+    "See the live wall",
+    "https://muro.jorgesuarez.com.mx/"
+   ],
+   [
+    28377,
+    "147x44",
+    "Put it on a TV",
+    "https://muro.jorgesuarez.com.mx/?tv=1"
+   ],
+   [
+    29017,
+    "194x56",
+    "Club Access",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    29230,
+    "68x44",
+    "Journey",
+    "#journey"
+   ],
+   [
+    29274,
+    "111x44",
+    "Amber Mexico",
+    "#amber"
+   ],
+   [
+    29318,
+    "74x44",
+    "Products",
+    "#ecosystem"
+   ],
+   [
+    29362,
+    "107x44",
+    "Product index",
+    "/productos/"
+   ],
+   [
+    29406,
+    "95x44",
+    "Frameworks",
+    "#frameworks"
+   ],
+   [
+    29450,
+    "70x44",
+    "Connect",
+    "#contact"
+   ],
+   [
+    29230,
+    "93x44",
+    "Moki Studio",
+    "https://moki.jorgesuarez.com.mx/"
+   ],
+   [
+    29274,
+    "102x44",
+    "Moki Method",
+    "#frameworks"
+   ],
+   [
+    29318,
+    "55x44",
+    "Music",
+    "https://music.jorgesuarez.com.mx/?ref=jorge&lang=en"
+   ],
+   [
+    29362,
+    "88x44",
+    "GameStory",
+    "https://gamestory.jorgesuarez.com.mx/"
+   ],
+   [
+    29406,
+    "78x44",
+    "Gamedev",
+    "https://gamedev.jorgesuarez.com.mx/"
+   ],
+   [
+    29450,
+    "93x44",
+    "PapacitoOS",
+    "https://os.jorgesuarez.com.mx/"
+   ],
+   [
+    29545,
+    "97x44",
+    "Club Access",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    29589,
+    "139x45",
+    "Substack and podcast",
+    "https://jorgesuarez.substack.com/?r=43ucq&utm_campaign=pub-share-checklist"
+   ],
+   [
+    29634,
+    "112x44",
+    "Spotify playlist",
+    "https://open.spotify.com/playlist/1hwRvxU7lMmIXLpqLdQLAL?si=5d16031f69e34cfa"
+   ],
+   [
+    29678,
+    "60x44",
+    "GitHub",
+    "https://github.com/jorgefsb"
+   ],
+   [
+    29722,
+    "71x44",
+    "Press kit",
+    "https://presskit.jorgesuarez.com.mx/"
+   ],
+   [
+    29545,
+    "81x44",
+    "Instagram",
+    "https://instagram.com/jorgefsb"
+   ],
+   [
+    29589,
+    "58x44",
+    "TikTok",
+    "https://tiktok.com/@jorgesuarez.com.mx"
+   ],
+   [
+    29633,
+    "71x44",
+    "LinkedIn",
+    "https://linkedin.com/in/yorgenmeister"
+   ],
+   [
+    29677,
+    "80x44",
+    "Facebook",
+    "https://www.facebook.com/jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 4022,
+  "archivos": 81,
+  "pesados": [
+   "818 KB /assets/v2/hero-m.mp4",
+   "818 KB blob:/e83cff38-e31b-44b5-a079-06c420b3d9a1",
+   "242 KB /assets/ext/gotham-knights.webp",
+   "179 KB /assets/ext/invincible.webp",
+   "168 KB /assets/v2/escena-04-productos.webp",
+   "167 KB /assets/ext/mexican-ninja.webp",
+   "158 KB /assets/ext/pac-man.webp",
+   "140 KB /assets/v2/escena-07-trayectoria.webp",
+   "133 KB /assets/v2/escena-02-frameworks.webp",
+   "110 KB /",
+   "106 KB /assets/ext/2xko.webp",
+   "60 KB /assets/ext/station-58.webp",
+   "56 KB /assets/ext/monument-valley-3.webp",
+   "53 KB /assets/v2/hero-jorge-moki-v3-m.webp",
+   "41 KB https://music.jorgesuarez.com.mx/art/salitre-sm.webp",
+   "38 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-verifica.webp",
+   "32 KB https://i.ytimg.com/vi/KVZP5Cn-8hs/hqdefault.jpg",
+   "31 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-compu.webp"
+  ],
+  "err": []
+ }
+}
