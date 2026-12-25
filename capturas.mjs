@@ -3,18 +3,18 @@ const T={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javasc
 const pags=JSON.parse(fs.readFileSync('paginas.json'));fs.mkdirSync('out',{recursive:true});
 const b=await chromium.launch({args:['--use-gl=swiftshader','--enable-webgl','--ignore-gpu-blocklist']});const res={};
 for(const p of pags){
-  const root=path.resolve('lote',p.dir);
+  const root=path.resolve('lote',p.dir||'');
   const s=http.createServer((q,r)=>{let f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(!f.startsWith(root)){r.writeHead(403);return r.end()}
     if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f=path.join(f,'index.html');
     if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
-  await new Promise(k=>s.listen(0,k));const base='http://localhost:'+s.address().port;res[p.id]={};
+  await new Promise(k=>s.listen(0,k));const base=p.url||'http://localhost:'+s.address().port;res[p.id]={};
   for(const [v,w,h,m] of [['d',1920,1080,false],['m',390,844,true]]){
     const c=await b.newContext({viewport:{width:w,height:h},isMobile:m,hasTouch:m,deviceScaleFactor:1,locale:'es-MX',reducedMotion:p.quieto?'reduce':'no-preference'});
-    const g=await c.newPage();const err=[];g.on('pageerror',e=>err.push(String(e).slice(0,160)));g.on('response',r=>{if(r.status()>=400&&r.url().startsWith(base))err.push(r.status()+' '+r.url().replace(base,''))});
-    await g.route('**/*',r=>/localhost|fonts\.g(oogleapis|static)\.com|^data:|^blob:/.test(r.request().url())?r.continue():r.abort());
+    if(p.ls)await c.addInitScript(o=>{for(const k in o)localStorage.setItem(k,o[k])},p.ls);const g=await c.newPage();const err=[];g.on('pageerror',e=>err.push(String(e).slice(0,160)));g.on('response',r=>{if(r.status()>=400&&r.url().startsWith(base))err.push(r.status()+' '+r.url().replace(base,''))});
+    if(!p.url)await g.route('**/*',r=>/localhost|fonts\.g(oogleapis|static)\.com|^data:|^blob:/.test(r.request().url())?r.continue():r.abort());
     await g.goto(base+(p.path||'/'),{waitUntil:'load',timeout:30000}).catch(e=>err.push(String(e).slice(0,120)));
     await g.waitForTimeout(p.espera||1800);await g.screenshot({path:`out/${p.id}-${v}.png`});
-    const med=await g.evaluate(()=>{const W=document.documentElement.clientWidth,vis=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return s.visibility!='hidden'&&s.display!='none'&&+s.opacity>.05&&r.width>1&&r.height>1};
+    const txt=await g.evaluate(()=>({titulo:document.title,lang:document.documentElement.lang,texto:document.body.innerText.replace(/\s+/g,' ').slice(0,1500)}));const med=await g.evaluate(()=>{const W=document.documentElement.clientWidth,vis=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return s.visibility!='hidden'&&s.display!='none'&&+s.opacity>.05&&r.width>1&&r.height>1};
       const lum=c=>{const a=c.map(x=>{x/=255;return x<=.03928?x/12.92:((x+.055)/1.055)**2.4});return .2126*a[0]+.7152*a[1]+.0722*a[2]};
       const rgb=s=>{const m=(s.match(/[\d.]+/g)||[]).map(Number);return m.length>3&&m[3]<.95?null:m.slice(0,3)};
       const fondo=e=>{for(;e;e=e.parentElement){const s=getComputedStyle(e);if(s.backgroundImage!='none')return null;const m=(s.backgroundColor.match(/[\d.]+/g)||[]).map(Number);if(m.length==3||m[3]>.95)return m.slice(0,3);if(m[3]>0)return null}return[255,255,255]};
@@ -27,7 +27,7 @@ for(const p of pags){
       return{ancho:document.documentElement.scrollWidth,W,alto:document.documentElement.scrollHeight,des,chico:chico.length,chicoEj:chico.slice(0,5),contraste:con.length,conEj:con.slice(0,6),toque:toque.length,fam,h1:document.querySelectorAll('h1').length}});
     await g.evaluate(async()=>{for(let y=0;y<Math.min(document.documentElement.scrollHeight,16000);y+=500){scrollTo(0,y);await new Promise(r=>setTimeout(r,60))}scrollTo(0,0)});await g.waitForTimeout(400);
     await g.screenshot({path:`out/${p.id}-${v}-toda.png`,fullPage:true,clip:{x:0,y:0,width:w,height:Math.min(med.alto,9000)}}).catch(e=>err.push('toda '+String(e).slice(0,100)));
-    res[p.id][v]={...med,err:err.slice(0,8)};await c.close();
+    res[p.id][v]={...txt,...med,err:err.slice(0,8)};await c.close();
   }s.close();
 }
 await b.close();fs.writeFileSync('out/medida.json',JSON.stringify(res,null,1));

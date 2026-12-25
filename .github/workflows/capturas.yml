@@ -1,4 +1,4 @@
-# Banco de capturas del gauntlet: pinta el código de los borradores, nunca los sitios en vivo.
+# Banco de capturas del gauntlet: pinta los borradores y revisa páginas públicas ya publicadas (sólo lectura).
 name: capturas
 on:
   push:
