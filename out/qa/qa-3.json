@@ -1,0 +1,319 @@
+{
+ "gamedev": {
+  "url": "https://gamedev.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "Hacer videojuegos en LATAM: guías, plantillas y chamba | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "¿Dónde estás hoy?"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 4026,
+   "des": [
+    "IMG.moki__img \"\" 1443"
+   ],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx Empezar Hacer Ve\" 0,0 1440x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 15,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Hacer videojuegos en LATAM: guías, plantillas y chamba | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "¿Dónde estás hoy?"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 8250,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx ES EN 🎮 Sonido \" 0,0 360x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 10,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Hacer videojuegos en LATAM: guías, plantillas y chamba | Jorge Suárez",
+   "txt": "Skip to resources JorgeSuarez .com.mx ES EN 🎮 Sound and play FREE RESOURCES FOR LATAM GAME DEVS Where are you today? Pick your route. Each one drops you at the next step toward making games for a living. Pick one, I'll take you. 01 I want in You study, come from another industry, or make games on your own and want your first job. Read how to get in First game, Steam and the most common mistake See where you fit Pick a stage of the production cycle Build your CV A résumé built for the industry F"
+  },
+  "ligas": 37,
+  "ligasMal": [
+   "400 https://www.facebook.com/jorgesuarez.com.mx/"
+  ],
+  "ligasDuda": [
+   "403 https://x.com/jorgefsb"
+  ]
+ },
+ "gamedev-ia": {
+  "url": "https://gamedev.jorgesuarez.com.mx/ia/",
+  "d": {
+   "titulo": "Herramientas de IA para hacer videojuegos | Directorio de Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Las herramientas de IA que sí sirven para hacer tu juego"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 7258,
+   "des": [],
+   "corte": [],
+   "angosto": [
+    "A.ia-card__link \"Sitio oficial ↗ GitHub Copilot (abre\" 98px",
+    "A.ia-card__link \"Sitio oficial ↗ Gemini Code Assist (\" 98px",
+    "A.ia-card__link \"Sitio oficial ↗ Summer Engine (abre \" 98px",
+    "A.ia-card__link \"Sitio oficial ↗ AI Game Developer (a\" 98px",
+    "A.ia-card__link \"Sitio oficial ↗ Astrocade MCP (abre \" 98px",
+    "A.ia-card__link \"Sitio oficial ↗ Atelico AI Engine (a\" 98px"
+   ],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir al contenido\" 16,-100 148x50",
+    "HEADER.hud \"JorgeSuarez .com.mx Recursos IA Indu\" 0,0 1440x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 22,
+   "muertos": [
+    "Ir al contenido [no se pudo tocar]",
+    "Moki está escondido aquí. Pícale. [tapado por otro elemento]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Herramientas de IA para hacer videojuegos | Directorio de Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Las herramientas de IA que sí sirven para hacer tu juego"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 10153,
+   "des": [
+    "BUTTON.ia-chip \"Sprites y 2D 8\" 430",
+    "SPAN.ia-chip__n \"8\" 413",
+    "BUTTON.ia-chip \"3D y modelos 7\" 577",
+    "SPAN.ia-chip__n \"7\" 560",
+    "BUTTON.ia-chip \"Animación 5\" 702",
+    "SPAN.ia-chip__n \"5\" 685"
+   ],
+   "corte": [],
+   "angosto": [
+    "A.ia-card__link \"Sitio oficial ↗ GitHub Copilot (abre\" 98px",
+    "A.ia-card__link \"Sitio oficial ↗ Blockade Labs (abre \" 98px",
+    "A.ia-card__link \"Sitio oficial ↗ Playgama MCP (abre e\" 98px"
+   ],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir al contenido\" 16,-100 148x50",
+    "HEADER.hud \"JorgeSuarez .com.mx ES EN 🎮 Sonido \" 0,0 360x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 29,
+   "muertos": [
+    "Ir al contenido [no se pudo tocar]",
+    "Moki está escondido aquí. Pícale. [tapado por otro elemento]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "AI tools for making video games | Jorge Suárez directory",
+   "txt": "Skip to content JorgeSuarez .com.mx ES EN 🎮 Sound and play DIRECTORY · AI FOR GAME DEV AI tools that actually help you ship your game 52 tools for game art, code, audio and design. Free to browse. Search tools 52 tools 10 categories Free for devs What are we hunting today? + Your logo FEATURED USD 49/MONTH Put your tool in front of Latin American game devs Seen by devs right when they’re picking tools for their game. Top of the page, your logo and one line. USD 49/month. Cancel anytime. Get fea"
+  },
+  "ligas": 11,
+  "ligasMal": []
+ },
+ "gamestory": {
+  "url": "https://gamestory.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "GameStory · el video de 20 segundos de tu juego",
+   "lang": "es-MX",
+   "h1": [
+    "El video de tu juego,\nen 20 segundos."
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 3574,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "A. \"Vamos a cortarla ↗\" 126x20"
+   ],
+   "fijo": [],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 21,
+   "muertos": [
+    "✨ Juice: Discreto"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "GameStory · el video de 20 segundos de tu juego",
+   "lang": "es-MX",
+   "h1": [
+    "El video de tu juego,\nen 20 segundos."
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 4678,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 19,
+   "muertos": [
+    "✨"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "GameStory · your game's 20-second video",
+   "txt": "GameStory. Examples Pricing Order a cut ↗ ES ✨ Your game's video, in 20 seconds. Paste your Steam, App Store or Play link. We cut a video: the name, one play, the button. Order a cut ↗ For the studio with no editor and a game worth showing. The idea behind the cut The name → One play → The button Works with the sound off. 20 s / MP4 This is what a cut looks like. Reference material / 2 games Reference examples, not client orders. The games are Amber IPs; GameStory is not an Amber product. Mexica"
+  },
+  "ligas": 10,
+  "ligasMal": []
+ },
+ "muro": {
+  "url": "https://muro.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "Muro en vivo · Jorge Suárez",
+   "lang": "es",
+   "h1": [],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 7237,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "BUTTON. \"ES\" 23x27"
+   ],
+   "fijo": [
+    "HEADER.top \"JorgeSuarez.com.mx EN VIVO Todas Tik\" 0,0 1440x63"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 9,
+   "muertos": [],
+   "rompen": []
+  },
+  "sinFoco": [
+   "BUTTON \"Todas\"",
+   "BUTTON \"TikTok\"",
+   "BUTTON \"Instagram\"",
+   "BUTTON \"LinkedIn\"",
+   "BUTTON \"X\"",
+   "BUTTON \"Facebook\""
+  ],
+  "m": {
+   "titulo": "Muro en vivo · Jorge Suárez",
+   "lang": "es",
+   "h1": [],
+   "ancho": 360,
+   "W": 360,
+   "alto": 21898,
+   "des": [
+    "BUTTON.chip \"Facebook\" 444"
+   ],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "A.brand \"JorgeSuarez.com.mx\" 156x20",
+    "BUTTON. \"ES\" 23x27"
+   ],
+   "fijo": [
+    "HEADER.top \"JorgeSuarez.com.mx EN VIVO Todas Tik\" 0,0 360x141"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 9,
+   "muertos": [],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Muro en vivo · Jorge Suárez",
+   "txt": "JorgeSuarez.com.mx LIVE All TikTok Instagram LinkedIn X Facebook ES | EN Updated 11 min ago. Refreshes every 5 minutes. X · 10 h ago Jorge Suárez @jorgefsb Si quieres que alguien diga que sí a tu pitch, dale dibujitos, no un tratado. Un diagrama o una imagen que se entienda en 10 segundos vale más que 5 páginas de texto perfecto que nadie va a leer. Convierte tu GDD, el documento de diseño de tu juego, en UNA imagen. Si no cabe, no está lista. LINKEDIN · 10 h ago Jorge Suárez @jorgefsb The right"
+  },
+  "ligas": 58,
+  "ligasMal": [
+   "400 https://facebook.com/1026556979094764/posts/1896027272147726",
+   "400 https://facebook.com/1026556979094764/posts/1896023218814798",
+   "400 https://facebook.com/1026556979094764/posts/1895981172152336",
+   "400 https://facebook.com/1026556979094764/posts/1893832162367237",
+   "400 https://facebook.com/1026556979094764/posts/1893823135701473",
+   "400 https://facebook.com/1026556979094764/posts/1893741552376298",
+   "400 https://facebook.com/1026556979094764/posts/1893737949043325",
+   "400 https://facebook.com/1026556979094764/posts/1893737462376707",
+   "400 https://facebook.com/1026556979094764/posts/1892326085851178"
+  ],
+  "ligasDuda": [
+   "403 https://x.com/jorgefsb/status/2136245637054152876",
+   "403 https://x.com/jorgefsb/status/2136200334187917701",
+   "403 https://x.com/jorgefsb/status/2136155053928886272",
+   "403 https://x.com/jorgefsb/status/2136124844370489522",
+   "403 https://x.com/jorgefsb/status/2135883240472789470",
+   "403 https://x.com/jorgefsb/status/2135837944430710823",
+   "403 https://x.com/jorgefsb/status/2135792678361092307",
+   "403 https://x.com/jorgefsb/status/2135762473034686688",
+   "403 https://x.com/jorgefsb/status/2135520850056982945",
+   "403 https://x.com/jorgefsb/status/2135475564785852739",
+   "403 https://x.com/jorgefsb/status/2135455913435595249",
+   "403 https://x.com/jorgefsb/status/2135430330551091405",
+   "403 https://x.com/jorgefsb/status/2135400084330123556",
+   "403 https://x.com/jorgefsb/status/2135158464695410852",
+   "403 https://x.com/jorgefsb/status/2135113181307490504",
+   "403 https://x.com/jorgefsb/status/2135067911106502969",
+   "403 https://x.com/jorgefsb/status/2135037698628788558",
+   "403 https://x.com/jorgefsb/status/2134831327769686346"
+  ]
+ }
+}
