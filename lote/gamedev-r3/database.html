@@ -3273,7 +3273,7 @@ document.addEventListener('DOMContentLoaded', () => {
         var blob = [s.name, s.description, s.description_en || '', s.tags.join(' '),
           s.tags.map(function (t) { return ETIQUETA[t] || ''; }).join(' '), (PAIS[s.country] || [s.country]).join(' ')].join(' ');
         return plano(blob).indexOf(q) >= 0;
-      }).sort(function (a, b) { return (b.hiring ? 2 : 0) + (b.games ? 1 : 0) - (a.hiring ? 2 : 0) - (a.games ? 1 : 0); });
+      }).sort(function (a, b) { return (b.hiring ? 1 : 0) - (a.hiring ? 1 : 0); });
       grid.textContent = '';
       lista.forEach(function (s) { grid.appendChild(ficha(s)); });
       if (count) count.textContent = lista.length === 1 ? L('1 estudio.', '1 studio.') : lista.length + L(' estudios.', ' studios.');

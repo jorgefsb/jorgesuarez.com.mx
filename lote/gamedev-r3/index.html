@@ -1397,39 +1397,50 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
 }
 @media (max-width: 640px) { .guia-portada { padding: var(--sp-5); } }
 
-/* ---------- Portada del kit: la plantilla encima y las demás asomando debajo ---------- */
-.kit-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-7); align-items: center; padding-block: var(--sp-7) var(--sp-8); }
+/* ---------- Portada del kit: tres hojas de papel sobre la mesa, la del GDD al frente ---------- */
+.kit-hero { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); gap: var(--sp-7); align-items: center; padding-block: var(--sp-7) var(--sp-8); }
 .kit-hero__copy { display: grid; gap: var(--sp-4); }
 .kit-hero__accion { margin-top: var(--sp-2); }
 .kit-hero__correo { color: var(--text-secondary); }
 .kit-indice { min-width: 0; }
-.kit-indice ol { margin: 0; padding: 0; list-style: none; display: grid; isolation: isolate; }
-.kit-indice li { position: relative; padding-top: 14px; margin: -14px calc(var(--n) * 8px) 0; background: var(--paper); color: var(--ink); border-radius: 0 0 var(--r-card) var(--r-card); box-shadow: 0 3px 0 -1px rgba(34,33,31,.55); }
-.kit-indice li a { display: flex; align-items: center; min-height: var(--tap); padding: 6px var(--sp-5); color: var(--ink); text-decoration: none; line-height: 20px; }
-.kit-indice li a:hover > span:first-child, .kit-indice li a:focus-visible > span:first-child { text-decoration: underline; text-underline-offset: 4px; }
-.kit-indice li:nth-child(1) { --n: 0; z-index: 7; }
-.kit-indice li:nth-child(2) { --n: 1; z-index: 6; }
-.kit-indice li:nth-child(3) { --n: 2; z-index: 5; }
-.kit-indice li:nth-child(4) { --n: 3; z-index: 4; }
-.kit-indice li:nth-child(5) { --n: 4; z-index: 3; }
-.kit-indice li:nth-child(6) { --n: 5; z-index: 2; }
-.kit-indice li:nth-child(n+7) { --n: 6; z-index: 1; }
-.kit-indice li:nth-child(n+8) { z-index: 0; }
-.kit-indice li:nth-child(n+9) { z-index: -1; }
-.kit-indice li:nth-child(n+10) { z-index: -2; }
-.kit-indice li:nth-child(n+11) { z-index: -3; }
-.kit-indice li:nth-child(n+12) { z-index: -4; }
-.kit-indice .kit-indice__hoja { margin-top: 0; padding: 0; border-radius: var(--r-card); }
-.kit-indice .kit-indice__hoja a { display: grid; gap: var(--sp-4); padding: var(--sp-5); }
-.kit-indice__cabeza { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); }
-.kit-indice__cabeza b { font: 700 28px/34px var(--display); letter-spacing: -.02em; }
-.kit-indice__cabeza small { flex: none; padding: 2px 12px; border-radius: var(--r-chip); background: rgba(34,33,31,.1); font-size: 14px; line-height: 20px; }
-.kit-indice__puntos { display: grid; gap: var(--sp-2); }
-.kit-indice__puntos span { display: flex; align-items: flex-end; gap: var(--sp-3); min-height: 32px; font: 700 16px/24px var(--display); }
-.kit-indice__puntos span::after { content: ""; flex: 1 1 3rem; margin-bottom: 5px; border-bottom: 1px solid rgba(34,33,31,.45); }
-.kit-indice__mas { font-size: 14px; line-height: 20px; }
-.kit-indice > p { margin-top: var(--sp-4); font-size: 14px; line-height: 20px; color: var(--text-secondary); text-align: center; }
-.kit-indice :focus-visible { outline-color: var(--ink); outline-offset: -4px; }
+.kit-indice ul { margin: 0; padding: 0; list-style: none; }
+.kit-pila { display: grid; grid-template-columns: repeat(24, minmax(0, 1fr)); isolation: isolate; }
+.kit-hoja { position: relative; min-width: 0; background: var(--paper); color: var(--ink); border-radius: 4px; box-shadow: 0 0 0 1px rgba(34,33,31,.3), 0 4px 16px rgba(34,33,31,.45); }
+.kit-hoja a { display: grid; gap: var(--sp-3); align-content: start; height: 100%; padding: var(--sp-5); color: var(--ink); text-decoration: none; }
+.kit-hoja b { font: 700 20px/24px var(--display); letter-spacing: -.02em; }
+.kit-hoja a:hover b, .kit-hoja a:focus-visible b { text-decoration: underline; text-underline-offset: 4px; }
+.kit-hoja--tienda { grid-area: 1 / 1 / 2 / 13; z-index: 1; transform: rotate(-2deg); }
+.kit-hoja--trailer { grid-area: 1 / 13 / 2 / 25; z-index: 2; margin: var(--sp-5) 0 calc(var(--sp-5) * -1) calc(var(--sp-3) * -1); transform: rotate(2deg); }
+.kit-hoja--gdd { grid-area: 2 / 3 / 3 / 23; z-index: 3; margin-top: -136px; transform: rotate(-1deg); }
+.kit-hoja--tienda a, .kit-hoja--trailer a { padding-bottom: 176px; }
+.kit-hoja--gdd::before { /* cinta */
+  content: ""; position: absolute; top: -12px; left: calc(50% - 42px); width: 84px; height: 26px;
+  background: var(--brand-kraft, #B99168); transform: rotate(-2deg);
+}
+.kit-hoja__cabeza { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); }
+.kit-hoja__cabeza b { flex: 1 1 auto; font-size: 28px; line-height: 34px; }
+.kit-hoja__cabeza small { flex: none; padding: 2px 12px; border-radius: var(--r-chip); background: rgba(34,33,31,.1); font-size: 14px; line-height: 20px; }
+.kit-hoja__campos, .kit-hoja__puntos, .kit-hoja__tiempos { display: grid; gap: var(--sp-2); }
+.kit-hoja__campos span { display: flex; align-items: flex-end; gap: var(--sp-3); min-height: 36px; font: 700 16px/24px var(--display); }
+.kit-hoja__campos span::after { content: ""; flex: 1 1 3rem; margin-bottom: 5px; border-bottom: 1px solid rgba(34,33,31,.45); }
+.kit-hoja__puntos span { position: relative; padding-left: 26px; font-size: 14px; line-height: 20px; }
+.kit-hoja__puntos span::before { content: ""; position: absolute; top: 3px; left: 0; width: 14px; height: 14px; border: 1.5px solid var(--ink); border-radius: 2px; }
+.kit-hoja__tiempos > span { display: grid; grid-template-columns: 82px minmax(0, 1fr); gap: var(--sp-2); padding-top: var(--sp-2); border-top: 1px solid rgba(34,33,31,.3); font-size: 14px; line-height: 20px; }
+.kit-hoja__tiempos small { font-size: 14px; line-height: 20px; }
+.kit-hoja :focus-visible, .kit-hoja a:focus-visible { outline-color: var(--ink); outline-offset: -6px; }
+.kit-indice .kit-resto { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--sp-5); }
+.kit-resto a { display: flex; align-items: center; min-height: var(--tap); color: var(--text); text-decoration: none; line-height: 20px; }
+.kit-resto a:hover, .kit-resto a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.kit-indice > p { margin-top: var(--sp-3); font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+.kit-indice > .kit-resto__t { margin-top: var(--sp-6); }
+/* La plantilla completa: la hoja es la pieza, sin caja alrededor */
+.kit-piece#gdd { padding: 0; background: none; border: 0; }
+.kit-gdd { gap: var(--sp-5); padding: var(--sp-6); }
+.kit-gdd__cabeza { display: grid; gap: var(--sp-2); }
+.kit-gdd h2 { color: var(--ink); }
+.kit-gdd__cabeza p { max-width: 44rem; }
+.kit-gdd ol { display: block; columns: 2; column-gap: var(--sp-7); padding: 0; }
+.kit-gdd li { margin: 0 0 var(--sp-3) 1.8em; padding-left: 4px; break-inside: avoid; }
 .kit-estado { font-size: 14px; line-height: 20px; color: var(--text-secondary); }
 .kit-dos { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--sp-7); }
 .kit-via { display: grid; gap: var(--sp-3); align-content: start; justify-items: start; min-width: 0; }
@@ -1441,12 +1452,27 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
 .kit-via .ia-form--inline { width: 100%; margin-top: 0; }
 .kit-via .ia-form__status { flex-basis: 100%; }
 @media (max-width: 860px) {
-  .kit-hero { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); padding-block: var(--sp-6) var(--sp-7); }
-  .kit-indice li { margin-inline: calc(var(--n) * 4px); }
   .kit-dos { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); }
   .kit-via + .kit-via { padding: var(--sp-6) 0 0; border-left: 0; border-top: 1px solid rgba(138,126,112,.4); }
 }
-@media (max-width: 580px) { .kit-hero__accion .btn { width: 100%; } .kit-indice__cabeza b { font-size: 24px; line-height: 30px; } }
+@media (max-width: 1040px) {
+  .kit-hero { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); padding-block: var(--sp-6) var(--sp-7); }
+  .kit-pila, .kit-resto { max-width: 640px; }
+}
+@media (max-width: 640px) {
+  .kit-hero__accion .btn { width: 100%; }
+  /* En celular la hoja del GDD va primero y las otras dos salen por debajo */
+  .kit-pila { grid-template-columns: minmax(0, 1fr); }
+  .kit-hoja--gdd { grid-area: 1 / 1; margin: 0; }
+  .kit-hoja--tienda { grid-area: 2 / 1; z-index: 2; margin: -12px var(--sp-2) 0 0; transform: rotate(1deg); }
+  .kit-hoja--trailer { grid-area: 3 / 1; z-index: 1; margin: -12px 0 0 var(--sp-2); transform: rotate(-1deg); }
+  .kit-hoja--tienda a, .kit-hoja--trailer a { padding-block: 36px var(--sp-5); }
+  .kit-hoja__puntos span:nth-child(n+3), .kit-hoja__tiempos > span:nth-child(n+5) { display: none; }
+  .kit-hoja__cabeza b { font-size: 24px; line-height: 30px; }
+  .kit-indice .kit-resto { grid-template-columns: minmax(0, 1fr); }
+  .kit-gdd { padding: var(--sp-5) var(--sp-4); }
+  .kit-gdd ol { columns: 1; }
+}
 @media print { .kit-hero { display: none; } }
 
 /* ---------- Portada de plantillas: un GDD lleno, con un juego inventado ---------- */
@@ -1933,7 +1959,7 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
       <article class="ia-featured__card">
         <div class="ia-featured__copy">
           <h2 id="productos-band-title" data-es="Productos" data-en="Products">Productos</h2>
-          <p class="ia-featured__seen" data-es="Diseñador para sitios y CheatCode1k: mide tu sitio, tu logo o tu gameplay contra lo que ya funciona." data-en="Diseñador for sites and CheatCode1k: measure your site, logo or gameplay against what already works.">Diseñador para sitios y CheatCode1k: mide tu sitio, tu logo o tu gameplay contra lo que ya funciona.</p>
+          <p class="ia-featured__seen" data-es="El Diseñador revisa tu sitio. CheatCode1k te enseña 1000 juegos que sí pegaron." data-en="The Designer reviews your site. CheatCode1k shows you 1000 games that hit.">El Diseñador revisa tu sitio. CheatCode1k te enseña 1000 juegos que sí pegaron.</p>
         </div>
         <a class="btn btn--ghost" href="https://gamedev.jorgesuarez.com.mx/productos/" target="_blank" data-es="Ver productos" data-en="See products">Ver productos</a>
       </article>
