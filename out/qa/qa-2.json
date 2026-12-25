@@ -1,0 +1,329 @@
+{
+ "mpb": {
+  "url": "https://mpb.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "MPB - Master Prompt Builder",
+   "lang": "es",
+   "h1": [
+    "No más chats vacíos.\nTu IA por fin te conoce."
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 4241,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "PAPACITO-BARRA. \"Saltar al contenido Papacito OS Jorg\" 0,0 1440x65"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 13,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [
+   "A \"Cómo funciona\"",
+   "BUTTON \"Acceso VIP\"",
+   "BUTTON \"Crear mi Master Prompt gratis\"",
+   "BUTTON \"Comenzar Gratis\""
+  ],
+  "m": {
+   "titulo": "MPB - Master Prompt Builder",
+   "lang": "es",
+   "h1": [
+    "No más chats vacíos.\nTu IA por fin te conoce."
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 6237,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "PAPACITO-BARRA. \"Saltar al contenido JorgeSuarez.com.\" 0,0 360x93"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 10,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "MPB - Master Prompt Builder",
+   "txt": "Skip to content JorgeSuarez.com.mx Master Prompt Builder ES 🔇 ✨ ⚡ MPB For people already using AI No more empty chats. Your AI finally knows you. Answer a few questions about yourself once and get your Master Prompt: a text you paste into ChatGPT, Claude or Gemini so it already knows who you are, what you do and how you like your answers. Create my free Master Prompt my_master_prompt.md · example # Who I am I run events. I deal with clients and vendors all day. # How I want you to answer Short "
+  },
+  "ligas": 26,
+  "ligasMal": []
+ },
+ "gamedev-noticias": {
+  "url": "https://gamedev.jorgesuarez.com.mx/noticias/",
+  "d": {
+   "titulo": "Noticias de gamedev en México y Latinoamérica, cada semana | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Noticias gamedev MX y LATAM"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 3397,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx Empezar Hacer Ve\" 0,0 1440x72"
+   ],
+   "sinNombre": [
+    "<a href=\"https://pressover.news/noticias/tenebris-somnia-es-el-mejor-videojuego-latinoamer",
+    "<a href=\"https://www.alertageekchile.cl/2026/12/09/lags-awards-2026-tenebris-somnia-gana-j",
+    "<a href=\"https://maisesports.com.br/cs2-furia-vence-navi-e-conquista-o-major-de-singapura-",
+    "<a href=\"https://www.incaa.gob.ar/abrimos-el-concurso-de-desarrollo-de-proyectos-de-videoj",
+    "<a href=\"https://www.prochile.gob.cl/noticias/detalle-noticia/2026/12/10/prochile-biob%C3%",
+    "<a href=\"https://gamingera.biz/softex-caixa-amazonia-geek-games-jovens-vulnerabilidade/\" t",
+    "<a href=\"https://pressover.news/newsletter/gta-vi-es-el-goty-2026-y-el-argentino-marcos-ra",
+    "<a href=\"https://www.cronica.com.mx/jalisco/innovacion/2026/12/02/invitan-a-encuentro-grat"
+   ],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 17,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Noticias de gamedev en México y Latinoamérica, cada semana | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Noticias gamedev MX y LATAM"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 7087,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx ES EN\" 0,0 360x72"
+   ],
+   "sinNombre": [
+    "<a href=\"https://pressover.news/noticias/tenebris-somnia-es-el-mejor-videojuego-latinoamer",
+    "<a href=\"https://www.alertageekchile.cl/2026/12/09/lags-awards-2026-tenebris-somnia-gana-j",
+    "<a href=\"https://maisesports.com.br/cs2-furia-vence-navi-e-conquista-o-major-de-singapura-",
+    "<a href=\"https://www.incaa.gob.ar/abrimos-el-concurso-de-desarrollo-de-proyectos-de-videoj",
+    "<a href=\"https://www.prochile.gob.cl/noticias/detalle-noticia/2026/12/10/prochile-biob%C3%",
+    "<a href=\"https://gamingera.biz/softex-caixa-amazonia-geek-games-jovens-vulnerabilidade/\" t",
+    "<a href=\"https://pressover.news/newsletter/gta-vi-es-el-goty-2026-y-el-argentino-marcos-ra",
+    "<a href=\"https://www.cronica.com.mx/jalisco/innovacion/2026/12/02/invitan-a-encuentro-grat"
+   ],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 13,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Noticias de gamedev en México y Latinoamérica, cada semana | Jorge Suárez",
+   "txt": "Skip to resources JorgeSuarez .com.mx ES EN Weekly Gamedev news from Mexico and LATAM One digest a week with what actually moves the industry in the region. Every item with its source. No filler. See the radar Next pulse Latest digest Week 2026-W52 · published Dec 21 2026. MX Big Monster Games wins the Conecta Challenge with Patchwork Heart, a game about teen mental health Pending from last edition, now resolved: La Crónica de Hoy Jalisco published on December 19 that the Conecta Challenge, awar"
+  },
+  "ligas": 81,
+  "ligasMal": [
+   "sin respuesta https://radixanimacion.com/noticias/pixelatl-ganadores-2026/"
+  ],
+  "ligasDuda": [
+   "429 https://paulomelo.blog.br/2026/12/jogo-brasiliense-inspirado-no-folclore.html",
+   "403 https://www.alertageekchile.cl/2026/12/09/lags-awards-2026-tenebris-somnia-gana-juego-del-",
+   "403 https://maisesports.com.br/cs2-furia-vence-navi-e-conquista-o-major-de-singapura-2026",
+   "403 https://www.keengamer.com/es/articulos/noticias/cuatro-videojuegos-con-presencia-mexicana-",
+   "403 https://www.sportskeeda.com/free-fire/news-fluxo-w7m-crowned-champion-ffws-2026-global-fin",
+   "403 https://neutralgame.com.mx/industria-mexicana-de-videojuegos/"
+  ]
+ },
+ "disenador": {
+  "url": "https://disenador.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "Modo Diseñador · Sube tu pieza y te digo qué arreglar",
+   "lang": "es",
+   "h1": [
+    "Sube tu sitio, post o video y en 2 minutos te digo qué está mal de diseño y cómo"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 9133,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "INPUT.hp \"\" 8x6",
+    "INPUT.hp \"\" 8x6",
+    "INPUT.hp \"\" 8x6"
+   ],
+   "fijo": [
+    "HEADER.topbar \"Modo Diseñador Ejemplo real Cómo fun\" 0,0 1440x73"
+   ],
+   "sinNombre": [
+    "<input class=\"hp\" name=\"company\" tabindex=\"-1\" autocomplete=\"off\">",
+    "<input class=\"hp\" name=\"company\" tabindex=\"-1\" autocomplete=\"off\">",
+    "<input class=\"hp\" name=\"company\" tabindex=\"-1\" autocomplete=\"off\">"
+   ],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [
+    "401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6f6b2ac8fc0a1ef/1798189673167/7c6b7e5152570ed53020",
+    "401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6f6b2ac8fbfa1ef/1798189673041/df81f4467c6da629f196"
+   ],
+   "clics": 14,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]",
+    "✨ Juice: Discreto"
+   ],
+   "rompen": [
+    "Precio -> 401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6f6b331e984502f/1798189694490/6cb53bba48a1c4f92c5a"
+   ]
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Modo Diseñador · Sube tu pieza y te digo qué arreglar",
+   "lang": "es",
+   "h1": [
+    "Sube tu sitio, post o video y en 2 minutos te digo qué está mal de diseño y cómo"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 17216,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "INPUT.hp \"\" 8x6",
+    "INPUT.hp \"\" 8x6",
+    "INPUT.hp \"\" 8x6"
+   ],
+   "fijo": [
+    "HEADER.topbar \"Modo Diseñador ✨\" 0,0 360x73"
+   ],
+   "sinNombre": [
+    "<input class=\"hp\" name=\"company\" tabindex=\"-1\" autocomplete=\"off\">",
+    "<input class=\"hp\" name=\"company\" tabindex=\"-1\" autocomplete=\"off\">",
+    "<input class=\"hp\" name=\"company\" tabindex=\"-1\" autocomplete=\"off\">"
+   ],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [
+    "401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6f6b3ee4e4ea1ca/1798189724593/363157b0305d32ebf663",
+    "401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6f6b3ee4e4ba1ca/1798189724612/d602add3d0aa9351883b"
+   ],
+   "clics": 7,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]",
+    "✨"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "es",
+   "t": "Modo Diseñador · Sube tu pieza y te digo qué arreglar",
+   "txt": "Saltar al contenido Modo Diseñador ✨ Primera auditoría gratis Sube tu sitio, post o video y en 2 minutos te digo qué está mal de diseño y cómo arreglarlo. Es como tener un diseñador de confianza que mira tu pieza y te devuelve una tarea corta: qué cambiar, con un ejemplo real al lado. Auditar gratis ↓ Ver una auditoría real La primera es gratis Sin cuenta ni tarjeta Después, 100 MXN Auditoría real 3 cambios 1 2 3 1 El título no decía qué te llevas 2 Había que bajar para poder probar 3 Links muy "
+  },
+  "ligas": 13,
+  "ligasMal": [],
+  "ligasDuda": [
+   "429 https://www.siteinspire.com/"
+  ]
+ },
+ "richlife": {
+  "url": "https://richlife.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "RichLife · Vista previa 2026-10-10.3",
+   "lang": "es",
+   "h1": [
+    "Administra tu dinero.\nDecide antes de gastar."
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 3386,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "A. \"Cómo funcionará\" 105x21",
+    "A. \"Primeras pruebas\" 108x21",
+    "A. \"ES Español\" 14x20",
+    "A. \"EN English\" 15x20",
+    "A. \"Fuente del enfoque\" 100x18",
+    "A. \"Privacidad\" 55x18",
+    "A. \"Contacto →\" 62x18"
+   ],
+   "fijo": [],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 12,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]",
+    "Ingreso del mes $30,000 MXN"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "RichLife · Vista previa 2026-10-10.3",
+   "lang": "es",
+   "h1": [
+    "Administra tu dinero.\nDecide antes de gastar."
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 4668,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "A. \"ES Español\" 14x20",
+    "A. \"EN English\" 15x20",
+    "A. \"Fuente del enfoque\" 100x18",
+    "A. \"Privacidad\" 55x18",
+    "A. \"Contacto →\" 62x18"
+   ],
+   "fijo": [],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 10,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "RichLife · Vista previa 2026-10-10.3",
+   "txt": "Skip to content richlife A proposal by Jorge Suárez ES Español / EN English PERSONAL MONEY MANAGEMENT Manage your money. Decide before spending. RichLife is a web app in development for people paid a salary or per project who do not know how much they can spend after covering their commitments. The proposal: bring income, fixed costs and priorities into a monthly plan. See an example with numbers → Today: a fictional demonstration. The app for creating and saving your plan is still in developmen"
+  },
+  "ligas": 10,
+  "ligasMal": []
+ }
+}
