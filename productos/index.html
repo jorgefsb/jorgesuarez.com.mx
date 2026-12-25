@@ -44,9 +44,9 @@
   <link rel="stylesheet" href="/css/jz-aa.css">
   <style>
     .hud{position:fixed;inset:0 0 auto 0;height:72px;z-index:40}
-    .productos{padding: calc(72px + var(--sp-8, 64px)) 0 var(--sp-9, 80px);}
+    .productos{padding: calc(72px + var(--sp-8, 64px)) 0 calc(var(--sp-9, 80px)*var(--tema-espacio,1));}
     .productos > .wrap{display:block;max-width:760px;}
-    .productos .sec-head{margin-bottom:var(--sp-7, 40px);}
+    .productos .sec-head{margin-bottom:calc(var(--sp-7, 40px)*var(--tema-espacio,1));}
     @media (prefers-reduced-motion: reduce){
       .row{transition:none;}
     }
