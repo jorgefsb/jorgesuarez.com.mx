@@ -1,6 +1,6 @@
 [
  {
-  "id": "gs2",
+  "id": "gs3",
   "url": "https://gamestory.jorgesuarez.com.mx",
   "path": "/",
   "rapido": true,
@@ -12,7 +12,7 @@
   ]
  },
  {
-  "id": "cheat2",
+  "id": "cheat3",
   "url": "https://cheatcode1k.jorgesuarez.com.mx",
   "path": "/",
   "rapido": true,
@@ -24,13 +24,13 @@
   ]
  },
  {
-  "id": "cheat2-guia",
+  "id": "cheat3-guia",
   "url": "https://cheatcode1k.jorgesuarez.com.mx",
   "path": "/guia/",
   "rapido": true
  },
  {
-  "id": "cheat2-rec",
+  "id": "cheat3-rec",
   "url": "https://cheatcode1k.jorgesuarez.com.mx",
   "path": "/recorrido.html",
   "rapido": true,
