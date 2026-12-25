@@ -1,0 +1,315 @@
+{
+ "gamedev-kit": {
+  "url": "https://gamedev.jorgesuarez.com.mx/kit",
+  "d": {
+   "titulo": "Plantillas gratis para tu videojuego: GDD, tienda y pitch | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Paga con un post"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 4660,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx Empezar Hacer Ve\" 0,0 1440x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 25,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Plantillas gratis para tu videojuego: GDD, tienda y pitch | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Paga con un post"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 7081,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx ES EN 🎮 Sonido \" 0,0 360x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 20,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Plantillas gratis para tu videojuego: GDD, tienda y pitch | Jorge Suárez",
+   "txt": "Skip to resources JorgeSuarez .com.mx ES EN 🎮 Sound and play Starter kit · a new piece every week Pay with a post Templates to move your game forward today. The first one is open. The rest unlock when you share the map. OPEN One-page GDD If it doesn't fit on one page, you don't know yet what game you're making. Fill it in before opening the engine and come back to it every time you want to add something. Template Working title. The one you use today. It can change. The game in one sentence. Who"
+  },
+  "ligas": 40,
+  "ligasMal": [
+   "400 https://www.facebook.com/jorgesuarez.com.mx/"
+  ],
+  "ligasDuda": [
+   "403 https://x.com/jorgefsb",
+   "429 https://instagram.com/jorgefsb"
+  ]
+ },
+ "gamedev-database": {
+  "url": "https://gamedev.jorgesuarez.com.mx/database",
+  "d": {
+   "titulo": "Estudios de videojuegos en Latinoamérica | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "LATAM STUDIOS DB"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 3356,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx Empezar Hacer Ve\" 0,0 1440x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 21,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]",
+    "Moki está escondido aquí. Pícale. [tapado por otro elemento]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Estudios de videojuegos en Latinoamérica | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "LATAM STUDIOS DB"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 6830,
+   "des": [
+    "BUTTON.ia-chip \"Argentina\" 368",
+    "BUTTON.ia-chip \"Brasil\" 445"
+   ],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx ES EN 🎮 Sonido \" 0,0 360x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 16,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]",
+    "Moki está escondido aquí. Pícale. [tapado por otro elemento]",
+    "Todas [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Estudios de videojuegos en Latinoamérica | Jorge Suárez",
+   "txt": "Skip to resources JorgeSuarez .com.mx ES EN 🎮 Sound and play 🌎 LATAM Power LATAM STUDIOS DB Find a studio by country, tech, or hiring status. Communities and events live on Ecosystem. Open the ecosystem This directory is for finding a studio. Communities, events, and schools live on Ecosystem. The 2024-2025 services cut talks about 50+ companies; the wider scene is past 150. How we tell who is still going There is no profit formula for a private studio. They do not publish sales. A most-profit"
+  },
+  "ligas": 40,
+  "ligasMal": [
+   "sin respuesta https://www.dreamsuncorporated.com/",
+   "404 https://www.globant.com/studio/gaming-esports"
+  ],
+  "ligasDuda": [
+   "403 https://harta-firmelor.ro/firma/31273663",
+   "403 https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001557860&type=20-F"
+  ]
+ },
+ "eligebien": {
+  "url": "https://eligebien.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "Visita privada · EligeBien",
+   "lang": "es-MX",
+   "h1": [
+    "Explora EligeBien."
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 900,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 2,
+   "muertos": [],
+   "rompen": []
+  },
+  "sinFoco": [
+   "INPUT \"\"",
+   "INPUT \"\"",
+   "INPUT \"\""
+  ],
+  "m": {
+   "titulo": "Visita privada · EligeBien",
+   "lang": "es-MX",
+   "h1": [
+    "Explora EligeBien."
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 780,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 2,
+   "muertos": [],
+   "rompen": []
+  },
+  "en": {
+   "lang": "",
+   "t": "",
+   "txt": "{\"error\":{\"code\":\"VISIT_404\",\"message\":\"Esta ruta no está disponible en la visita.\"}}"
+  },
+  "ligas": 0,
+  "ligasMal": []
+ },
+ "v2": {
+  "url": "https://v2.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "Jorge Suárez | Construyendo Juegos, Escalando Estudios, Documentando el Viaje",
+   "lang": "es",
+   "h1": [
+    "Colaborando con el futuro del Gaming."
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 17905,
+   "des": [
+    "DIV.marquee-content \"\"Jorge is a visionary leader, whose \" 3954",
+    "A.kudos-card \"\"Dynamic, visionary, and inspiring. \" 1782",
+    "P.kudos-text \"\"Dynamic, visionary, and inspiring. \" 1757",
+    "DIV.kudos-author \"Mihaela Duță IT Project Manager\" 1757",
+    "SPAN.kudos-name \"Mihaela Duță\" 1757",
+    "SPAN.kudos-role \"IT Project Manager\" 1757"
+   ],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "A.client-tag \"STEAM STORE\" 578x19",
+    "A.client-tag \"ANDROID\" 69x19",
+    "A.client-tag \"IOS\" 25x19"
+   ],
+   "fijo": [
+    "A.skip-link \"Saltar al contenido\" 20,-100 173x58",
+    "NAV.career-checkpoint \"2004 - 2011 2004 - 2011 2012 - 2015 \" 92,1707 190x374"
+   ],
+   "sinNombre": [],
+   "imgRotas": [
+    "https://amberstudio.com/images/amber.svg"
+   ],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 16,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Jorge Suárez | Construyendo Juegos, Escalando Estudios, Documentando el Viaje",
+   "lang": "es",
+   "h1": [
+    "Colaborando con el futuro del Gaming."
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 22871,
+   "des": [
+    "DIV.marquee-content \"\"Jorge is a visionary leader, whose \" 3853",
+    "A.kudos-card \"\"Amazing gaming veteran who leads by\" 631",
+    "P.kudos-text \"\"Amazing gaming veteran who leads by\" 609",
+    "DIV.kudos-author \"Vlad Popovici COO | Tech Leader | Bo\" 609",
+    "SPAN.kudos-name \"Vlad Popovici\" 609",
+    "SPAN.kudos-role \"COO | Tech Leader | Board Member\" 609"
+   ],
+   "corte": [],
+   "angosto": [
+    "P.mb-md \"Participé como parte del **jurado ex\" 102px",
+    "P.mb-md \"Conecta tu marca con audiencias de a\" 103px"
+   ],
+   "toque": [
+    "A.client-tag \"STEAM STORE\" 266x17",
+    "A.client-tag \"ANDROID\" 61x17",
+    "A.client-tag \"IOS\" 23x17"
+   ],
+   "fijo": [
+    "A.skip-link \"Saltar al contenido\" 20,-100 154x54"
+   ],
+   "sinNombre": [],
+   "imgRotas": [
+    "https://amberstudio.com/images/amber.svg"
+   ],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 12,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "es",
+   "t": "Jorge Suárez | Construyendo Juegos, Escalando Estudios, Documentando el Viaje",
+   "txt": "Saltar al contenido Propuesta para revisión Comparar original ↗ JorgeSuarez.com.mx ES | EN VETERANO DE VIDEOJUEGOS & EMPRENDEDOR (20+ AÑOS) Colaborando con el futuro del Gaming. Hemos pasado las últimas dos décadas fundando estudios, escalando equipos de 20 a 200+ personas y buscando cómo poner una sonrisa en la cara del jugador. No somos gurús, estamos documentando el viaje. Acceso VIP Mi Historia FORBES 30 PROMESAS SHARK TANK MÉXICO CINÉPOLIS SEEDCAMP WINNER MBA 2023 · CREDENCIAL ADICIONAL POR"
+  },
+  "ligas": 54,
+  "ligasMal": [
+   "sin respuesta http://177.241.73.168:8080/",
+   "sin respuesta https://gameartshirt.com/",
+   "400 http://comunidad.karaokulta.com/",
+   "400 https://facebook.jorgesuarez.com.mx/"
+  ],
+  "ligasDuda": [
+   "999 https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0",
+   "403 https://www.marvel.com/",
+   "403 https://www.epicgames.com/",
+   "403 https://x.com/jorgefsb",
+   "429 https://instagram.com/jorgefsb"
+  ]
+ }
+}
