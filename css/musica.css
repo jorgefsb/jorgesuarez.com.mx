@@ -38,3 +38,24 @@
 @media (max-width: 400px) {
   .musica__texto .kicker { font-size: 11px; letter-spacing: .15em; }
 }
+
+/* La cabecera conserva el club y el selector de idioma en pantallas medianas. */
+@media (min-width: 1041px) and (max-width: 1240px) {
+  .hud__burger { display: block; }
+  .hud__nav {
+    position: absolute; inset: var(--nav-h) 0 auto;
+    display: none; justify-content: center;
+    background: var(--bg); color: var(--text);
+    border-block: 1px solid var(--border);
+    padding: 8px var(--gutter);
+  }
+  .hud__nav.is-open { display: flex; }
+}
+@media (min-width: 1241px) and (max-width: 1560px) {
+  .hud { gap: 16px; padding-inline: clamp(20px, (100vw - 1190px) / 4, 64px); }
+  .hud__nav { gap: clamp(10px, 6vw - 63px, 22px); margin-left: 0; }
+  .hud__nav a, .hud__grpbtn { font-size: 14px; }
+  .hud__right { gap: 12px; }
+  .hud .juice-sfx { width: 44px; min-width: 44px; padding: 0; }
+  .hud .juice-sfx__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+}
