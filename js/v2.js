@@ -7,9 +7,11 @@
   var small = window.matchMedia('(max-width: 860px)').matches;
 
   /* 1. Actos marcados data-small="flow" no caben pineados en pantallas chicas:
-        pasan a lectura normal con entrada suave, mismo contenido. */
-  if (small) {
-    document.querySelectorAll('[data-small="flow"]').forEach(function (sec) {
+        pasan a lectura normal con entrada suave, mismo contenido.
+        El cierre trae el pie adentro: en pantallas de menos de 1100 px de alto tampoco cabe. */
+  var flow = small ? '[data-small="flow"]' : window.innerHeight < 1100 ? '.finale[data-small="flow"]' : '';
+  if (flow) {
+    document.querySelectorAll(flow).forEach(function (sec) {
       sec.removeAttribute('data-sc-act');
       sec.removeAttribute('data-sc-span');
       sec.classList.add('is-flow');
@@ -77,8 +79,47 @@
   /* Juice puede cargar después: repintar cuando ya exista. */
   window.addEventListener('load', function () { if (window.JZ && window.JZ.paint) { try { window.JZ.paint(); } catch (_) {} } });
 
-  /* 4. Motor. */
+  /* 4. Motor. En celular el video de fondo espera a que la página termine de cargar:
+        sin dirección, el motor no lo pide y se queda el fondo fijo; al ponerla, lo pide solo. */
+  var engines = function (fn) { if (window.ScrollCraft) window.ScrollCraft.instances.forEach(fn); };
+  if (window.ScrollCraft && document.readyState !== 'complete' &&
+      (small || window.matchMedia('(hover: none) and (pointer: coarse)').matches)) {
+    document.querySelectorAll('video[data-sc-src]').forEach(function (v) {
+      var src = v.getAttribute('data-sc-src'), srcM = v.getAttribute('data-sc-src-mobile');
+      v.removeAttribute('data-sc-src');
+      v.removeAttribute('data-sc-src-mobile');
+      window.addEventListener('load', function () {
+        v.setAttribute('data-sc-src', src);
+        if (srcM) v.setAttribute('data-sc-src-mobile', srcM);
+        engines(function (i) { i.read(); });
+      });
+    });
+  }
   if (window.ScrollCraft) window.ScrollCraft.mount(document.body);
+
+  /* El motor mide una vez y en celular ignora los cambios que no son de ancho. Si la página crece
+     después (Lo último, fuentes, imágenes, idioma), aquí se le actualiza dónde empieza cada acto.
+     No se llama a layout(): en celular recalcula los altos con la barra del navegador y la página brinca. */
+  var measureRail = function () {};
+  function remeasure() {
+    engines(function (i) {
+      i.acts.forEach(function (a) {
+        var r = a.el.getBoundingClientRect();
+        a.top = r.top + window.scrollY;
+        a.height = r.height;
+      });
+      i.read();
+    });
+    measureRail();
+  }
+  if (window.ResizeObserver) {
+    var growing = false;
+    new ResizeObserver(function () {
+      if (growing) return;
+      growing = true;
+      requestAnimationFrame(function () { growing = false; remeasure(); });
+    }).observe(document.body);
+  }
 
   /* 5. HUD. */
   var hud = document.querySelector('[data-hud]');
@@ -153,6 +194,20 @@
     update();
   }
 
+  measureRail = measure;
+
+  /* La pastilla no recibe clics; además se quita si abajo tiene un botón, una liga o un título. */
+  function labelCovers() {
+    if (!document.elementFromPoint) return false;
+    var r = label.getBoundingClientRect();
+    return [0.04, 0.5, 0.96].some(function (fx) {
+      return [1, r.height - 1].some(function (dy) {
+        var el = document.elementFromPoint(r.left + r.width * fx, r.top + dy);
+        return !!(el && el.closest('a, button, h1, h2, h3'));
+      });
+    });
+  }
+
   function update() {
     var y = window.scrollY;
     var q = Math.min(1, Math.max(0, y / max));
@@ -175,7 +230,7 @@
       if (y > 4) {
         quest.classList.add('is-announcing');
         clearTimeout(announceT);
-        announceT = setTimeout(function () { quest.classList.remove('is-announcing'); }, 1700);
+        announceT = setTimeout(function () { quest.classList.remove('is-announcing'); }, 1100);
       }
       var id = chapters[idx].id;
       nav.querySelectorAll('a').forEach(function (a) {
@@ -183,6 +238,7 @@
       });
       hud.dataset.ground = chapters[idx].getAttribute('data-theme') === 'papel' ? 'papel' : 'oscuro';
     }
+    if (quest.classList.contains('is-announcing') && labelCovers()) quest.classList.remove('is-announcing');
     if (q > 0.985) quest.classList.add('is-done');
     else if (q < 0.95) quest.classList.remove('is-done');
 
@@ -272,7 +328,7 @@
         render();
         section.hidden = false;
         onLang.push(render);
-        measure();
+        remeasure();
       })
       .catch(function () {}); });
   })();
