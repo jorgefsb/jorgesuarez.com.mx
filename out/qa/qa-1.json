@@ -1,0 +1,326 @@
+{
+ "productos": {
+  "url": "https://jorgesuarez.com.mx/productos/",
+  "d": {
+   "titulo": "Productos | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Tres herramientas para mejorar tu juego hoy"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 2352,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "HEADER.hud.is-scrolled \"JorgeSuarez.com.mx Trayectoria Amber\" 0,0 1440x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 5,
+   "muertos": [],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Productos | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Tres herramientas para mejorar tu juego hoy"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 2999,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "HEADER.hud.is-scrolled \"JorgeSuarez ES | EN 🎮 Sonido y jueg\" 0,0 360x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 4,
+   "muertos": [],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Products | Jorge Suárez",
+   "txt": "JorgeSuarez.com.mx ES | EN 🎮 Sound and play Three tools to improve your game today Check your design, get your game video and learn from the ones that hit. They are from my own brand and you can use them now. El Diseñador Upload your site, post, logo, capsule or trailer and get what to change, with an example next to it. The first audit is free, no account or card needed. Get a free audit GameStory Paste your Steam, App Store or Play link and we cut the 20-second video of your game. 19 USD. If "
+  },
+  "ligas": 20,
+  "ligasMal": [],
+  "ligasDuda": [
+   "429 https://instagram.com/jorgefsb",
+   "403 https://x.com/jorgefsb"
+  ]
+ },
+ "gamedev-guias": {
+  "url": "https://gamedev.jorgesuarez.com.mx/guias/",
+  "d": {
+   "titulo": "Guías para hacer y vender tu videojuego desde Latinoamérica | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Guías para hacer y vender tu juego desde Latinoamérica"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 1857,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx Empezar Hacer Ve\" 0,0 1440x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 12,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Guías para hacer y vender tu videojuego desde Latinoamérica | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Guías para hacer y vender tu juego desde Latinoamérica"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 2924,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx ES EN 🎮 Sonido \" 0,0 360x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 7,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Guías para hacer y vender tu videojuego desde Latinoamérica | Jorge Suárez",
+   "txt": "Skip to resources JorgeSuarez .com.mx ES EN 🎮 Sound and play Guides Guides to make and sell your game from Latin America One question per guide, answered in full: steps, costs and timelines, every fact with its official source and the date we checked it. A new one lands every Friday. All guides DEC 18, 2026 How to pitch your game to a publisher: what they ask for and what to send We read the pitch pages of six publishers. This is what all of them ask for, what changes from one to the next and h"
+  },
+  "ligas": 37,
+  "ligasMal": [
+   "400 https://www.facebook.com/jorgesuarez.com.mx/"
+  ],
+  "ligasDuda": [
+   "403 https://x.com/jorgefsb",
+   "429 https://instagram.com/jorgefsb"
+  ]
+ },
+ "cheatcode1k": {
+  "url": "https://cheatcode1k.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "CheatCode1k · CC1K · Jorge Suárez",
+   "lang": "es-MX",
+   "h1": [
+    "Hacer un hit es una apuesta. Aquí abrimos las mil que sí pegaron."
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 28574,
+   "des": [
+    "DIV.sw-sky__grad \"\" 1584",
+    "DIV.sw-particles \"\" 1469",
+    "IMG.sw-scene__still \"\" 1490",
+    "IMG.sw-scene__still \"\" 1490",
+    "IMG.sw-scene__still \"\" 1490",
+    "IMG.sw-scene__still \"\" 1490"
+   ],
+   "corte": [],
+   "angosto": [
+    "A. \"Catálogo de información de juegos el\" 97px",
+    "A. \"Base de datos de videojuegos con API\" 100px",
+    "A. \"Estimaciones de cuánto tarda complet\" 106px",
+    "A. \"Plataforma de video oficial de GDC: \" 99px",
+    "A. \"Recurso libre de referencia de inter\" 87px",
+    "A. \"339675 juegos, 347 plataformas, 9252\" 103px"
+   ],
+   "toque": [
+    "BUTTON.sw-route__dot.is-active \"Apuesta\" 14x14",
+    "BUTTON.sw-route__dot \"Las mil\" 14x14",
+    "BUTTON.sw-route__dot \"Corte\" 14x14",
+    "BUTTON.sw-route__dot \"Agentes\" 14x14",
+    "BUTTON.sw-route__dot \"Criterio\" 14x14",
+    "BUTTON.sw-route__dot \"Lista\" 14x14",
+    "INPUT. \"\" 185x21"
+   ],
+   "fijo": [
+    "DIV.sw-scrollbar \"\" 0,0 1440x3",
+    "DIV.sw-topbar \"CC1K Apuesta Las mil Corte Agentes C\" 0,65 1440x106",
+    "DIV.sw-route \"Apuesta Las mil Corte Agentes Criter\" 1376,335 34x230",
+    "DIV.sw-hint \"BAJA PARA VOLAR\" 653,802 134x72",
+    "ASIDE.moki-guide \"Baja conmigo. La apuesta está en la \" 1184,562 220x302",
+    "PAPACITO-BARRA. \"Saltar al contenido PapacitoOS Jorge\" 0,0 1440x65"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 29,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]",
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "CheatCode1k · CC1K · Jorge Suárez",
+   "lang": "es-MX",
+   "h1": [
+    "Hacer un hit es una apuesta. Aquí abrimos las mil que sí pegaron."
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 34072,
+   "des": [
+    "DIV.sw-sky__grad \"\" 396",
+    "DIV.sw-particles \"\" 367",
+    "P.kicker \"CATÁLOGO\" 606",
+    "H2. \"Las mil, para hojearlas.\" 428",
+    "P. \"Busca por nombre. Filtra por platafo\" 730",
+    "P.example-flag \"El banco lleva 1000 juegos. Cada fic\" 1378"
+   ],
+   "corte": [],
+   "angosto": [
+    "A. \"Catálogo de información de juegos el\" 97px",
+    "A. \"Base de datos de videojuegos con API\" 94px",
+    "A. \"Estimaciones de cuánto tarda complet\" 106px",
+    "A. \"Plataforma de video oficial de GDC: \" 99px",
+    "A. \"Recurso libre de referencia de inter\" 85px",
+    "A. \"339675 juegos, 347 plataformas, 9252\" 84px"
+   ],
+   "toque": [
+    "INPUT. \"\" 185x21"
+   ],
+   "fijo": [
+    "DIV.sw-scrollbar \"\" 0,0 360x3",
+    "DIV.sw-topbar \"CC1K\" 0,93 360x56",
+    "DIV.sw-route \"\" 314,252 40x276",
+    "DIV.sw-hint \"BAJA PARA VOLAR\" 121,712 117x64",
+    "ASIDE.moki-guide \"Baja conmigo. La apuesta está en la \" 258,140 96x206",
+    "PAPACITO-BARRA. \"Saltar al contenido JorgeSuarez.com.\" 0,0 360x93"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 20,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]",
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "CheatCode1k · CC1K · Jorge Suárez",
+   "txt": "Saltar al contenido CC1K 01 / 06 CHEATCODE1K · LE DECIMOS CC1K Hacer un hit es una apuesta. Aquí abrimos las mil que sí pegaron. Cortadas en partes que se pueden leer y pegar a un modelo. Creadoras Estudios Agentes 02 / 06 EL BANCO Las desarmamos. Una por una. No es un ranking. Es un banco de trabajo. Si no hay fuente, se escribe SIN DATO. No hospedamos arte de los juegos. 1000 fichas SIN DATO 03 / 06 LA FIRMA Hook, loop, logo, game feel. Cuatro cortes. Los mismos en las mil fichas, para que un "
+  },
+  "ligas": 53,
+  "ligasMal": [
+   "404 https://github.com/jorgefsb/diseccion-juegos/blob/main/methodology/METHODOLOGY.md"
+  ],
+  "ligasDuda": [
+   "429 https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_4_video_games",
+   "429 https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_360_video_games",
+   "429 https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_5_video_games",
+   "429 https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_3DS_video_games",
+   "403 https://www.mobygames.com/info/about/",
+   "403 https://howlongtobeat.com/",
+   "403 https://www.gameuidatabase.com/",
+   "403 https://www.mobygames.com/stats/",
+   "403 https://www.mobygames.com/info/api/",
+   "429 https://github.com/jorgefsb/diseccion-juegos/blob/main/schema/game.schema.json"
+  ]
+ },
+ "talacha": {
+  "url": "https://talacha.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "Talacha · propuesta en dos versiones",
+   "lang": "es",
+   "h1": [
+    "Talacha"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 1264,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "HEADER.hud \"JorgeSuarez.com.mx ES | EN 🔊 Sonido\" 0,0 1440x61"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 18,
+   "muertos": [
+    "Saltar a la lista [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Talacha · propuesta en dos versiones",
+   "lang": "es",
+   "h1": [
+    "Talacha"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 1509,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "HEADER.hud \"JorgeSuarez ES EN 🎮 Sonido y juego\" 0,0 360x57"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 16,
+   "muertos": [
+    "Saltar a la lista [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Talacha · a proposal in two versions",
+   "txt": "Skip to the list JorgeSuarez ES EN 🎮 Sound and play Proposal · in the works Talacha One page, two versions. Open both on your phone and rate them. Version A ScrollWorld: the week in little squares, a headline that sinks and a 24-hour clock in 3D. Open version A ☆ ☆ ☆ ☆ ☆ Version B ScrollCraft: a typographic poster. One giant word, and your scroll crosses it out. Open version B ☆ ☆ ☆ ☆ ☆ Your rating stays in this browser only. Copy my rating Made with love ❤️🎮 by JorgeSuarez.com.mx ← JorgeSuare"
+  },
+  "ligas": 8,
+  "ligasMal": []
+ }
+}
