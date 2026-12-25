@@ -1,0 +1,270 @@
+{
+ "gamedev-presupuesto": {
+  "url": "https://gamedev.jorgesuarez.com.mx/presupuesto",
+  "d": {
+   "titulo": "¿Cuánto cuesta hacer un videojuego? Calculadora de presupuesto | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "¿Cuánto cuesta tu juego?"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 2534,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx Empezar Hacer Ve\" 0,0 1440x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 20,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "¿Cuánto cuesta hacer un videojuego? Calculadora de presupuesto | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "¿Cuánto cuesta tu juego?"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 4518,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx ES EN 🎮 Sonido \" 0,0 360x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 15,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "¿Cuánto cuesta hacer un videojuego? Calculadora de presupuesto | Jorge Suárez",
+   "txt": "Skip to resources JorgeSuarez .com.mx ES EN 🎮 Sound and play Tool · free, no sign-up What does your game cost? Enter your team, the months and your expenses. We give you the total and how many copies you need to sell to earn it back. 1. Team Count your own time too. If you don't pay yourself today, enter what you'd need to earn to live. Currency MXN USD Role People Monthly cost each Months × Role People Monthly cost each Months × Role People Monthly cost each Months × Add a role 2. Other expens"
+  },
+  "ligas": 36,
+  "ligasMal": [
+   "400 https://www.facebook.com/jorgesuarez.com.mx/"
+  ],
+  "ligasDuda": [
+   "403 https://x.com/jorgefsb",
+   "429 https://instagram.com/jorgefsb"
+  ]
+ },
+ "gamedev-tools": {
+  "url": "https://gamedev.jorgesuarez.com.mx/tools",
+  "d": {
+   "titulo": "Herramientas y plantillas para producir videojuegos | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "PRODUCTION TOOLS"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 2215,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx Empezar Hacer Ve\" 0,0 1440x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 16,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Herramientas y plantillas para producir videojuegos | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "PRODUCTION TOOLS"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 3252,
+   "des": [
+    "IMG.moki__img \"\" 390"
+   ],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx ES EN 🎮 Sonido \" 0,0 360x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 11,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Herramientas y plantillas para producir videojuegos | Jorge Suárez",
+   "txt": "Skip to resources JorgeSuarez .com.mx ES EN 🎮 Sound and play 🛠️ Production Ready PRODUCTION TOOLS Tested templates from AA/AAA studios. Don't reinvent the wheel, use what works professionally. 🕹️ See the resources Community The cycle, no fluff Before you download a GDD, know which stage you are walking into. Pre, production, or post. Each one asks for a different team. Pre-production Pitch, GDD, scope, vertical slice. Few people, many decisions. Production Art, code, design, audio, and QA at "
+  },
+  "ligas": 26,
+  "ligasMal": []
+ },
+ "pepeteayuda": {
+  "url": "https://pepeteayuda.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "PepeTeAyuda: Tu Drive en orden, con un status privado que sí se entiende",
+   "lang": "es-MX",
+   "h1": [
+    "Tu Drive es un desastre.\nPepe te ayuda a leerlo."
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 3294,
+   "des": [
+    "IMG.moki__img \"\" 1515"
+   ],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "A.lang-switch__item \"ES\" 35x22",
+    "A.lang-switch__item \"EN\" 37x22"
+   ],
+   "fijo": [
+    "HEADER.topbar \"PepeTeAyuda ES EN ← Volver a jorgesu\" 0,0 1440x62"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 9,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "PepeTeAyuda: Tu Drive en orden, con un status privado que sí se entiende",
+   "lang": "es-MX",
+   "h1": [
+    "Tu Drive es un desastre.\nPepe te ayuda a leerlo."
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 5728,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "A.lang-switch__item \"ES\" 31x22",
+    "A.lang-switch__item \"EN\" 33x22"
+   ],
+   "fijo": [
+    "HEADER.topbar \"PepeTeAyuda ES EN ← Volver a jorgesu\" 0,0 360x116"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 9,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "es-MX",
+   "t": "PepeTeAyuda: Tu Drive en orden, con un status privado que sí se entiende",
+   "txt": "Saltar al contenido PepeTeAyuda ES EN ← Volver a jorgesuarez.com.mx 🔇 Sonido 🎮 Juega: Poquito Lista de espera abierta · uno de mis proyectos Tu Drive es un desastre. Pepe te ayuda a leerlo. Metes todo a un folder de Drive. Pepe corre SOLES y te devuelve un status privado: qué hay, qué falta, qué sigue. Sin ERP, sin DevOps, sin que aprendas otra herramienta. Nada de números inventados. Donde no hay información, dice SIN DATO. Quiero entrar a la fila Así se ve el trabajo: Moki toma el reguero de"
+  },
+  "ligas": 6,
+  "ligasMal": []
+ },
+ "descargar": {
+  "url": "https://descargar.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "JorgeSuarezOS · Descargar",
+   "lang": "es",
+   "h1": [
+    "Tu JorgeSuarezOS, en tu compu y tu celular."
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 1579,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "A.marca \"JorgeSuarezOS\" 157x22"
+   ],
+   "fijo": [],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 4,
+   "muertos": [],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "JorgeSuarezOS · Descargar",
+   "lang": "es",
+   "h1": [
+    "Tu JorgeSuarezOS, en tu compu y tu celular."
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 3123,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [
+    "A.marca \"JorgeSuarezOS\" 157x22"
+   ],
+   "fijo": [],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 4,
+   "muertos": [],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "JorgeSuarezOS · Download",
+   "txt": "JorgeSuarezOS ES EN Your JorgeSuarezOS, on your computer and phone. My workspace: content, community and agents in one place. Install on Linux Open in the browser Mac Windows Linux Android iPhone Installing doesn't grant access. Your account does. When you open JorgeSuarezOS you sign in with your account. You only see JorgeSuarezOS if your account has a role in it; otherwise you'll see “no access” and nothing else. Need access? Ask your team's admin. Pick your device Linux YOUR DEVICE Open Jorge"
+  },
+  "ligas": 8,
+  "ligasMal": []
+ }
+}
