@@ -36,7 +36,7 @@
   .musica__texto h2 { max-width: 23ch; }
 }
 @media (max-width: 400px) {
-  .musica__texto .kicker { font-size: 11px; letter-spacing: .15em; }
+  .musica__texto .kicker { font-size: 12px; letter-spacing: .12em; }
 }
 
 /* La cabecera conserva el club y el selector de idioma en pantallas medianas. */
