@@ -1,1 +1,51 @@
-[{"id": "mpb-vivo", "url": "https://mpb.jorgesuarez.com.mx", "path": "/", "rapido": true}, {"id": "mpb-vivo-en", "url": "https://mpb.jorgesuarez.com.mx", "path": "/?lang=en", "rapido": true, "solo": "m"}]
+[
+ {
+  "id": "gs2",
+  "url": "https://gamestory.jorgesuarez.com.mx",
+  "path": "/",
+  "rapido": true,
+  "abred": [
+   ".jz-lvl"
+  ],
+  "abrem": [
+   ".jz-feel"
+  ]
+ },
+ {
+  "id": "cheat2",
+  "url": "https://cheatcode1k.jorgesuarez.com.mx",
+  "path": "/",
+  "rapido": true,
+  "abred": [
+   ".jz-lvl"
+  ],
+  "abrem": [
+   ".jz-lvl"
+  ]
+ },
+ {
+  "id": "cheat2-guia",
+  "url": "https://cheatcode1k.jorgesuarez.com.mx",
+  "path": "/guia/",
+  "rapido": true
+ },
+ {
+  "id": "cheat2-rec",
+  "url": "https://cheatcode1k.jorgesuarez.com.mx",
+  "path": "/recorrido.html",
+  "rapido": true,
+  "solo": "m"
+ },
+ {
+  "id": "mpb3",
+  "url": "https://mpb.jorgesuarez.com.mx",
+  "path": "/",
+  "rapido": true,
+  "abred": [
+   ".jz-lvl"
+  ],
+  "abrem": [
+   ".jz-lvl"
+  ]
+ }
+]
