@@ -1,0 +1,599 @@
+{
+ "d": {
+  "cortados": [],
+  "pie": 0,
+  "alto": 2421,
+  "ancho": 1440,
+  "perf": {
+   "lcp": 220,
+   "el": "H1.h2 ",
+   "cls": 0.009027117091049383,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "chapter productos",
+    "y": 0,
+    "h": 1892,
+    "palabras": 245,
+    "titulo": "Three tools to improve your game"
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 1892,
+    "h": 529,
+    "palabras": 49,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    1535,
+    "180x44",
+    "JorgeSuarez.com.mx",
+    "/"
+   ],
+   [
+    1535,
+    "59x44",
+    "Journey",
+    "/#journey"
+   ],
+   [
+    1535,
+    "104x44",
+    "Amber Mexico",
+    "/#amber"
+   ],
+   [
+    1535,
+    "65x44",
+    "Products",
+    "/productos/"
+   ],
+   [
+    1535,
+    "88x44",
+    "Frameworks",
+    "/#frameworks"
+   ],
+   [
+    1535,
+    "39x44",
+    "Lab",
+    ""
+   ],
+   [
+    1594,
+    "302x64",
+    "Moki Studio AI agents make Moki games, in public",
+    "https://moki.jorgesuarez.com.mx/"
+   ],
+   [
+    1660,
+    "302x64",
+    "Moki Method My method to make games with AI",
+    "/#frameworks"
+   ],
+   [
+    1726,
+    "302x82",
+    "Music I am making my first song and you tell me ho",
+    "https://music.jorgesuarez.com.mx/?ref=jorge&lang=en"
+   ],
+   [
+    1810,
+    "302x82",
+    "Music diary Hear every version, what failed and wh",
+    "https://music.jorgesuarez.com.mx/diario/?ref=jorge&lang=en"
+   ],
+   [
+    1895,
+    "302x64",
+    "GameStory The 20-second video of your game",
+    "https://gamestory.jorgesuarez.com.mx/"
+   ],
+   [
+    1961,
+    "302x64",
+    "Gamedev Resources for LATAM game devs",
+    "https://gamedev.jorgesuarez.com.mx/"
+   ],
+   [
+    2027,
+    "302x64",
+    "PapacitoOS The AI system I run my life with",
+    "https://os.jorgesuarez.com.mx/"
+   ],
+   [
+    1535,
+    "61x44",
+    "Connect",
+    "/#contact"
+   ],
+   [
+    1535,
+    "32x44",
+    "ES",
+    "?lang=es"
+   ],
+   [
+    1535,
+    "32x44",
+    "EN",
+    "?lang=en"
+   ],
+   [
+    1535,
+    "150x44",
+    "Club Access",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    1535,
+    "87x44",
+    "🔇 Sound",
+    ""
+   ],
+   [
+    1535,
+    "44x44",
+    "🎮 Play: A little",
+    ""
+   ],
+   [
+    644,
+    "158x48",
+    "Get a free audit",
+    "https://disenador.jorgesuarez.com.mx/"
+   ],
+   [
+    1640,
+    "156x48",
+    "Order my video",
+    "https://gamestory.jorgesuarez.com.mx/"
+   ],
+   [
+    1640,
+    "118x48",
+    "See the list",
+    "https://cheatcode1k.jorgesuarez.com.mx/#catalogo"
+   ],
+   [
+    1768,
+    "229x44",
+    "See everything I have built",
+    "https://productos.jorgesuarez.com.mx/"
+   ],
+   [
+    2016,
+    "44x44",
+    "Home",
+    "/"
+   ],
+   [
+    2060,
+    "53x44",
+    "Journey",
+    "/#journey"
+   ],
+   [
+    2104,
+    "96x44",
+    "Amber Mexico",
+    "/#amber"
+   ],
+   [
+    2148,
+    "59x44",
+    "Products",
+    "/productos/"
+   ],
+   [
+    2192,
+    "80x44",
+    "Frameworks",
+    "/#frameworks"
+   ],
+   [
+    2236,
+    "55x44",
+    "Connect",
+    "/#contact"
+   ],
+   [
+    2016,
+    "78x44",
+    "Moki Studio",
+    "https://moki.jorgesuarez.com.mx/"
+   ],
+   [
+    2060,
+    "87x44",
+    "Moki Method",
+    "/#frameworks"
+   ],
+   [
+    2104,
+    "44x44",
+    "Music",
+    "https://music.jorgesuarez.com.mx/?ref=jorge&lang=en"
+   ],
+   [
+    2148,
+    "73x44",
+    "GameStory",
+    "https://gamestory.jorgesuarez.com.mx/"
+   ],
+   [
+    2192,
+    "63x44",
+    "Gamedev",
+    "https://gamedev.jorgesuarez.com.mx/"
+   ],
+   [
+    2236,
+    "78x44",
+    "PapacitoOS",
+    "https://os.jorgesuarez.com.mx/"
+   ],
+   [
+    2016,
+    "82x44",
+    "Club Access",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    2060,
+    "149x44",
+    "Substack and podcast",
+    "https://jorgesuarez.substack.com/?r=43ucq&utm_campaign=pub-share-checklist"
+   ],
+   [
+    2104,
+    "56x44",
+    "Press kit",
+    "https://presskit.jorgesuarez.com.mx/"
+   ],
+   [
+    2016,
+    "66x44",
+    "Instagram",
+    "https://instagram.com/jorgefsb"
+   ],
+   [
+    2060,
+    "56x44",
+    "LinkedIn",
+    "https://linkedin.com/in/yorgenmeister"
+   ],
+   [
+    2104,
+    "44x44",
+    "X",
+    "https://x.com/jorgefsb"
+   ]
+  ],
+  "kb": 274,
+  "archivos": 17,
+  "pesados": [
+   "80 KB /productos/img/gamestory-escena.webp",
+   "38 KB /juice/1.2.0/moki/moki-verifica.webp",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "31 KB /productos/",
+   "29 KB /fonts/Inter-Regular.woff2",
+   "20 KB /juice/1.2.0/moki/moki-saluda.webp",
+   "14 KB /fonts/Outfit-Bold.woff2",
+   "13 KB /css/v2.css",
+   "6 KB /js/v2.js",
+   "4 KB /juice/1.2.0/juice.js",
+   "2 KB https://pulso.jorgesuarez.com.mx/pulso.js",
+   "2 KB /juice/1.2.0/juice-menu.js",
+   "1 KB /juice/1.2.0/juice.css",
+   "1 KB /juice/1.2.0/juice-menu.css",
+   "0 KB /brand/0.3/tokens.css",
+   "0 KB /css/jz-aa.css",
+   "0 KB /cdn-cgi/rum"
+  ],
+  "err": []
+ },
+ "m": {
+  "cortados": [],
+  "pie": 0,
+  "alto": 3519,
+  "ancho": 390,
+  "perf": {
+   "lcp": 156,
+   "el": "P.lead ",
+   "cls": 0,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "chapter productos",
+    "y": 0,
+    "h": 2824,
+    "palabras": 245,
+    "titulo": "Three tools to improve your game"
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 2824,
+    "h": 695,
+    "palabras": 49,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    2689,
+    "156x44",
+    "JorgeSuarez.com.mx",
+    "/"
+   ],
+   [
+    2755,
+    "350x44",
+    "Journey",
+    "/#journey"
+   ],
+   [
+    2799,
+    "350x44",
+    "Amber Mexico",
+    "/#amber"
+   ],
+   [
+    2843,
+    "350x44",
+    "Products",
+    "/productos/"
+   ],
+   [
+    2887,
+    "350x44",
+    "Frameworks",
+    "/#frameworks"
+   ],
+   [
+    2931,
+    "350x44",
+    "LAB",
+    ""
+   ],
+   [
+    2975,
+    "350x65",
+    "Moki Studio AI agents make Moki games, in public",
+    "https://moki.jorgesuarez.com.mx/"
+   ],
+   [
+    3040,
+    "350x65",
+    "Moki Method My method to make games with AI",
+    "/#frameworks"
+   ],
+   [
+    3105,
+    "350x65",
+    "Music I am making my first song and you tell me ho",
+    "https://music.jorgesuarez.com.mx/?ref=jorge&lang=en"
+   ],
+   [
+    3171,
+    "350x65",
+    "Music diary Hear every version, what failed and wh",
+    "https://music.jorgesuarez.com.mx/diario/?ref=jorge&lang=en"
+   ],
+   [
+    3236,
+    "350x65",
+    "GameStory The 20-second video of your game",
+    "https://gamestory.jorgesuarez.com.mx/"
+   ],
+   [
+    3301,
+    "350x65",
+    "Gamedev Resources for LATAM game devs",
+    "https://gamedev.jorgesuarez.com.mx/"
+   ],
+   [
+    3366,
+    "350x65",
+    "PapacitoOS The AI system I run my life with",
+    "https://os.jorgesuarez.com.mx/"
+   ],
+   [
+    3437,
+    "350x44",
+    "Connect",
+    "/#contact"
+   ],
+   [
+    2689,
+    "32x44",
+    "ES",
+    "?lang=es"
+   ],
+   [
+    2689,
+    "32x44",
+    "EN",
+    "?lang=en"
+   ],
+   [
+    2689,
+    "44x44",
+    "Menu",
+    ""
+   ],
+   [
+    2689,
+    "44x44",
+    "🎮 Sound and play",
+    ""
+   ],
+   [
+    1162,
+    "302x48",
+    "Get a free audit",
+    "https://disenador.jorgesuarez.com.mx/"
+   ],
+   [
+    1910,
+    "302x48",
+    "Order my video",
+    "https://gamestory.jorgesuarez.com.mx/"
+   ],
+   [
+    2612,
+    "302x48",
+    "See the list",
+    "https://cheatcode1k.jorgesuarez.com.mx/#catalogo"
+   ],
+   [
+    2724,
+    "229x44",
+    "See everything I have built",
+    "https://productos.jorgesuarez.com.mx/"
+   ],
+   [
+    2917,
+    "44x44",
+    "Home",
+    "/"
+   ],
+   [
+    2961,
+    "53x44",
+    "Journey",
+    "/#journey"
+   ],
+   [
+    3005,
+    "96x44",
+    "Amber Mexico",
+    "/#amber"
+   ],
+   [
+    3049,
+    "59x44",
+    "Products",
+    "/productos/"
+   ],
+   [
+    3093,
+    "80x44",
+    "Frameworks",
+    "/#frameworks"
+   ],
+   [
+    3137,
+    "55x44",
+    "Connect",
+    "/#contact"
+   ],
+   [
+    2917,
+    "78x44",
+    "Moki Studio",
+    "https://moki.jorgesuarez.com.mx/"
+   ],
+   [
+    2961,
+    "87x44",
+    "Moki Method",
+    "/#frameworks"
+   ],
+   [
+    3005,
+    "44x44",
+    "Music",
+    "https://music.jorgesuarez.com.mx/?ref=jorge&lang=en"
+   ],
+   [
+    3049,
+    "73x44",
+    "GameStory",
+    "https://gamestory.jorgesuarez.com.mx/"
+   ],
+   [
+    3093,
+    "63x44",
+    "Gamedev",
+    "https://gamedev.jorgesuarez.com.mx/"
+   ],
+   [
+    3137,
+    "78x44",
+    "PapacitoOS",
+    "https://os.jorgesuarez.com.mx/"
+   ],
+   [
+    3237,
+    "82x44",
+    "Club Access",
+    "https://vip.jorgesuarez.com.mx/"
+   ],
+   [
+    3281,
+    "139x45",
+    "Substack and podcast",
+    "https://jorgesuarez.substack.com/?r=43ucq&utm_campaign=pub-share-checklist"
+   ],
+   [
+    3326,
+    "56x44",
+    "Press kit",
+    "https://presskit.jorgesuarez.com.mx/"
+   ],
+   [
+    3237,
+    "66x44",
+    "Instagram",
+    "https://instagram.com/jorgefsb"
+   ],
+   [
+    3281,
+    "56x44",
+    "LinkedIn",
+    "https://linkedin.com/in/yorgenmeister"
+   ],
+   [
+    3325,
+    "44x44",
+    "X",
+    "https://x.com/jorgefsb"
+   ]
+  ],
+  "kb": 236,
+  "archivos": 16,
+  "pesados": [
+   "80 KB /productos/img/gamestory-escena.webp",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "31 KB /productos/",
+   "29 KB /fonts/Inter-Regular.woff2",
+   "20 KB /juice/1.2.0/moki/moki-saluda.webp",
+   "14 KB /fonts/Outfit-Bold.woff2",
+   "13 KB /css/v2.css",
+   "6 KB /js/v2.js",
+   "4 KB /juice/1.2.0/juice.js",
+   "2 KB https://pulso.jorgesuarez.com.mx/pulso.js",
+   "2 KB /juice/1.2.0/juice-menu.js",
+   "1 KB /juice/1.2.0/juice.css",
+   "1 KB /juice/1.2.0/juice-menu.css",
+   "0 KB /brand/0.3/tokens.css",
+   "0 KB /css/jz-aa.css",
+   "0 KB /cdn-cgi/rum"
+  ],
+  "err": []
+ }
+}
