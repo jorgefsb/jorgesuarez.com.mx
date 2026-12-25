@@ -1,0 +1,542 @@
+{
+ "d": {
+  "cortados": [],
+  "pie": 97,
+  "alto": 5327,
+  "ancho": 1440,
+  "perf": {
+   "lcp": 464,
+   "el": "H1. ",
+   "cls": 0.0046828444325220766,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "hero wrap",
+    "y": 94,
+    "h": 616,
+    "palabras": 80,
+    "titulo": "Hasta 1000 juegos que más jalan, abiertos en piezas."
+   },
+   {
+    "t": "SECTION",
+    "id": "que-es",
+    "c": "wrap",
+    "y": 710,
+    "h": 416,
+    "palabras": 57,
+    "titulo": "Un instructivo de los juegos que ya funcionaron."
+   },
+   {
+    "t": "SECTION",
+    "id": "desarme",
+    "c": "wrap",
+    "y": 1126,
+    "h": 1416,
+    "palabras": 144,
+    "titulo": "El juego, abierto como un juguete de cartón."
+   },
+   {
+    "t": "SECTION",
+    "id": "usar",
+    "c": "wrap",
+    "y": 2542,
+    "h": 931,
+    "palabras": 154,
+    "titulo": "Lo usas platicando, leyendo o mandando a tu asistente."
+   },
+   {
+    "t": "SECTION",
+    "id": "gratis",
+    "c": "wrap",
+    "y": 3473,
+    "h": 715,
+    "palabras": 121,
+    "titulo": "Pruebas gratis. El estadio completo pide pase."
+   },
+   {
+    "t": "SECTION",
+    "id": "palabras",
+    "c": "wrap",
+    "y": 4188,
+    "h": 853,
+    "palabras": 171,
+    "titulo": "Tres palabras raras, explicadas con peras y manzanas."
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 5041,
+    "h": 189,
+    "palabras": 30,
+    "titulo": ""
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "papacito-footer",
+    "y": 5230,
+    "h": 97,
+    "palabras": 15,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    -65,
+    "187x48",
+    "Saltar al contenido",
+    "#contenido"
+   ],
+   [
+    4367,
+    "161x39",
+    "Saltar al contenido",
+    "#contenido"
+   ],
+   [
+    4437,
+    "154x44",
+    "PapacitoOS",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    4437,
+    "118x44",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    4437,
+    "74x44",
+    "CheatCode1k",
+    "https://cheatcode1k.jorgesuarez.com.mx/"
+   ],
+   [
+    4437,
+    "55x44",
+    "Guía",
+    "/guia/"
+   ],
+   [
+    4437,
+    "60x44",
+    "Inicio",
+    "/"
+   ],
+   [
+    4437,
+    "160x44",
+    "Buscar Ctrl K",
+    ""
+   ],
+   [
+    4437,
+    "87x44",
+    "Apps",
+    ""
+   ],
+   [
+    4440,
+    "40x38",
+    "ES",
+    ""
+   ],
+   [
+    4440,
+    "40x38",
+    "EN",
+    ""
+   ],
+   [
+    4437,
+    "90x44",
+    "🔊 Sonido",
+    ""
+   ],
+   [
+    4437,
+    "144x44",
+    "🎮 Juega: Poquito",
+    ""
+   ],
+   [
+    568,
+    "185x74",
+    "Ver el juego abierto",
+    "#desarme"
+   ],
+   [
+    591,
+    "99x28",
+    "Cómo se usa",
+    "#usar"
+   ],
+   [
+    672,
+    "46x18",
+    "Qué es",
+    "#que-es"
+   ],
+   [
+    672,
+    "118x18",
+    "Cómo se desarma",
+    "#desarme"
+   ],
+   [
+    672,
+    "122x18",
+    "3 formas de usarlo",
+    "#usar"
+   ],
+   [
+    672,
+    "128x18",
+    "Gratis o suscripción",
+    "#gratis"
+   ],
+   [
+    672,
+    "94x18",
+    "Palabras raras",
+    "#palabras"
+   ],
+   [
+    4105,
+    "96x17",
+    "lista de espera",
+    "/#lista"
+   ],
+   [
+    5147,
+    "88x17",
+    "Jorge Suárez",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    5251,
+    "156x44",
+    "← JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    5251,
+    "60x44",
+    "Mis apps",
+    "https://productos.jorgesuarez.com.mx/"
+   ],
+   [
+    5251,
+    "55x44",
+    "Brandkit",
+    "https://brandkit.jorgesuarez.com.mx/"
+   ],
+   [
+    5251,
+    "150x44",
+    "Privacidad: sin cookies",
+    "https://pulso.jorgesuarez.com.mx/"
+   ],
+   [
+    5251,
+    "45x44",
+    "Buscar",
+    "#"
+   ],
+   [
+    5264,
+    "140x17",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 1411,
+  "archivos": 15,
+  "pesados": [
+   "1218 KB /assets/moki/moki-parche-derecho.png",
+   "43 KB /papacito-shell/1.1.0/papacito-shell.js",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "30 KB /guia/",
+   "23 KB /fonts/inter-400-latin.woff2",
+   "15 KB /papacito-shell/1.1.0/papacito-shell.css",
+   "14 KB /fonts/outfit-700-latin.woff2",
+   "11 KB /juice/1.2.1/juice.js",
+   "11 KB /guia/guia.css",
+   "5 KB /juice/1.2.1/juice-menu.js",
+   "4 KB /juice/1.2.1/juice.css",
+   "3 KB /juice/1.2.1/juice-menu.css",
+   "2 KB /brand.css",
+   "1 KB /papacito-shell-puente.css",
+   "0 KB /cdn-cgi/rum"
+  ],
+  "err": []
+ },
+ "m": {
+  "cortados": [],
+  "pie": 177,
+  "alto": 8513,
+  "ancho": 390,
+  "perf": {
+   "lcp": 152,
+   "el": "P.lead ",
+   "cls": 0,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "hero wrap",
+    "y": 144,
+    "h": 672,
+    "palabras": 80,
+    "titulo": "Hasta 1000 juegos que más jalan, abiertos en piezas."
+   },
+   {
+    "t": "SECTION",
+    "id": "que-es",
+    "c": "wrap",
+    "y": 816,
+    "h": 448,
+    "palabras": 57,
+    "titulo": "Un instructivo de los juegos que ya funcionaron."
+   },
+   {
+    "t": "SECTION",
+    "id": "desarme",
+    "c": "wrap",
+    "y": 1264,
+    "h": 1682,
+    "palabras": 144,
+    "titulo": "El juego, abierto como un juguete de cartón."
+   },
+   {
+    "t": "SECTION",
+    "id": "usar",
+    "c": "wrap",
+    "y": 2946,
+    "h": 2062,
+    "palabras": 158,
+    "titulo": "Lo usas platicando, leyendo o mandando a tu asistente."
+   },
+   {
+    "t": "SECTION",
+    "id": "gratis",
+    "c": "wrap",
+    "y": 5008,
+    "h": 1254,
+    "palabras": 121,
+    "titulo": "Pruebas gratis. El estadio completo pide pase."
+   },
+   {
+    "t": "SECTION",
+    "id": "palabras",
+    "c": "wrap",
+    "y": 6262,
+    "h": 1866,
+    "palabras": 171,
+    "titulo": "Tres palabras raras, explicadas con peras y manzanas."
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 8127,
+    "h": 209,
+    "palabras": 30,
+    "titulo": ""
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "papacito-footer",
+    "y": 8336,
+    "h": 177,
+    "palabras": 15,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    -65,
+    "187x48",
+    "Saltar al contenido",
+    "#contenido"
+   ],
+   [
+    7609,
+    "161x39",
+    "Saltar al contenido",
+    "#contenido"
+   ],
+   [
+    7673,
+    "44x44",
+    "Menú",
+    ""
+   ],
+   [
+    7673,
+    "34x44",
+    "",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    7721,
+    "118x36",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    7721,
+    "74x36",
+    "CheatCode1k",
+    "https://cheatcode1k.jorgesuarez.com.mx/"
+   ],
+   [
+    7673,
+    "44x44",
+    "Buscar",
+    ""
+   ],
+   [
+    7673,
+    "44x44",
+    "Apps",
+    ""
+   ],
+   [
+    7673,
+    "44x44",
+    "EN",
+    ""
+   ],
+   [
+    7673,
+    "44x44",
+    "🔊",
+    ""
+   ],
+   [
+    7673,
+    "44x44",
+    "🎮",
+    ""
+   ],
+   [
+    586,
+    "366x74",
+    "Ver el juego abierto",
+    "#desarme"
+   ],
+   [
+    684,
+    "99x28",
+    "Cómo se usa",
+    "#usar"
+   ],
+   [
+    742,
+    "46x18",
+    "Qué es",
+    "#que-es"
+   ],
+   [
+    742,
+    "118x18",
+    "Cómo se desarma",
+    "#desarme"
+   ],
+   [
+    742,
+    "122x18",
+    "3 formas de usarlo",
+    "#usar"
+   ],
+   [
+    778,
+    "128x18",
+    "Gratis o suscripción",
+    "#gratis"
+   ],
+   [
+    778,
+    "94x18",
+    "Palabras raras",
+    "#palabras"
+   ],
+   [
+    6179,
+    "96x17",
+    "lista de espera",
+    "/#lista"
+   ],
+   [
+    8253,
+    "88x17",
+    "Jorge Suárez",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    8357,
+    "156x44",
+    "← JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    8409,
+    "60x44",
+    "Mis apps",
+    "https://productos.jorgesuarez.com.mx/"
+   ],
+   [
+    8409,
+    "55x44",
+    "Brandkit",
+    "https://brandkit.jorgesuarez.com.mx/"
+   ],
+   [
+    8409,
+    "150x44",
+    "Privacidad: sin cookies",
+    "https://pulso.jorgesuarez.com.mx/"
+   ],
+   [
+    8409,
+    "45x44",
+    "Buscar",
+    "#"
+   ],
+   [
+    8462,
+    "140x17",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 1411,
+  "archivos": 15,
+  "pesados": [
+   "1218 KB /assets/moki/moki-parche-derecho.png",
+   "43 KB /papacito-shell/1.1.0/papacito-shell.js",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "30 KB /guia/",
+   "23 KB /fonts/inter-400-latin.woff2",
+   "15 KB /papacito-shell/1.1.0/papacito-shell.css",
+   "14 KB /fonts/outfit-700-latin.woff2",
+   "11 KB /juice/1.2.1/juice.js",
+   "11 KB /guia/guia.css",
+   "5 KB /juice/1.2.1/juice-menu.js",
+   "4 KB /juice/1.2.1/juice.css",
+   "3 KB /juice/1.2.1/juice-menu.css",
+   "2 KB /brand.css",
+   "1 KB /papacito-shell-puente.css",
+   "0 KB /cdn-cgi/rum"
+  ],
+  "err": []
+ }
+}

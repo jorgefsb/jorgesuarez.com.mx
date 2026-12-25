@@ -4,9 +4,9 @@
   "alto": 2799,
   "ancho": 1440,
   "perf": {
-   "lcp": 240,
+   "lcp": 488,
    "el": "H1. ",
-   "cls": 0.005603566529492456,
+   "cls": 0,
    "larga": 0
   },
   "secciones": [
@@ -171,7 +171,7 @@
   "alto": 4177,
   "ancho": 390,
   "perf": {
-   "lcp": 252,
+   "lcp": 236,
    "el": "P.mpb-lead ",
    "cls": 0,
    "larga": 0
