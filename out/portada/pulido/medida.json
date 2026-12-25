@@ -5,10 +5,10 @@
   "alto": 25099,
   "ancho": 1440,
   "perf": {
-   "lcp": 280,
+   "lcp": 272,
    "el": "IMG. https://jorgesuarez.com.mx/assets/v2/hero-jorge-moki-v3.webp",
-   "cls": 0.0017011811181841562,
-   "larga": 58
+   "cls": 0.0003161710176611797,
+   "larga": 74
   },
   "secciones": [
    {
@@ -1082,7 +1082,7 @@
     "https://www.facebook.com/jorgesuarez.com.mx/"
    ]
   ],
-  "kb": 4036,
+  "kb": 4022,
   "archivos": 77,
   "pesados": [
    "1383 KB /assets/v2/hero.mp4",
@@ -1112,10 +1112,10 @@
   "alto": 31605,
   "ancho": 390,
   "perf": {
-   "lcp": 316,
+   "lcp": 120,
    "el": "IMG. https://jorgesuarez.com.mx/assets/v2/hero-jorge-moki-v3-m.webp",
-   "cls": 0.0006186332848759357,
-   "larga": 338
+   "cls": 0,
+   "larga": 0
   },
   "secciones": [
    {
@@ -2147,7 +2147,7 @@
     "https://www.facebook.com/jorgesuarez.com.mx/"
    ]
   ],
-  "kb": 3428,
+  "kb": 3403,
   "archivos": 77,
   "pesados": [
    "818 KB /assets/v2/hero-m.mp4",
