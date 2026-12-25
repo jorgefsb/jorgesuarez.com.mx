@@ -2,13 +2,13 @@
  "d": {
   "cortados": [],
   "pie": 0,
-  "alto": 25049,
+  "alto": 25099,
   "ancho": 1440,
   "perf": {
-   "lcp": 428,
+   "lcp": 280,
    "el": "IMG. https://jorgesuarez.com.mx/assets/v2/hero-jorge-moki-v3.webp",
-   "cls": 0.001671375600137174,
-   "larga": 241
+   "cls": 0.0017011811181841562,
+   "larga": 58
   },
   "secciones": [
    {
@@ -79,7 +79,7 @@
     "id": "ecosystem",
     "c": "chapter ecosystem",
     "y": 11487,
-    "h": 3793,
+    "h": 3795,
     "palabras": 613,
     "titulo": "Productos & Iniciativas"
    },
@@ -97,7 +97,7 @@
     "id": "",
     "c": "group sc-in",
     "y": 13066,
-    "h": 1399,
+    "h": 1401,
     "palabras": 224,
     "titulo": "Marca personal & intereses"
    },
@@ -106,7 +106,7 @@
     "id": "",
     "c": "group sc-in",
     "y": 13066,
-    "h": 1399,
+    "h": 1401,
     "palabras": 36,
     "titulo": "Tecnología para marcas"
    },
@@ -114,8 +114,8 @@
     "t": "SECTION",
     "id": "media",
     "c": "chapter media",
-    "y": 15280,
-    "h": 3969,
+    "y": 15282,
+    "h": 4017,
     "palabras": 359,
     "titulo": "Impacto & Media Hub"
    },
@@ -123,7 +123,7 @@
     "t": "SECTION",
     "id": "frameworks",
     "c": "chapter frameworks sc-act--pinned",
-    "y": 19249,
+    "y": 19299,
     "h": 2340,
     "palabras": 126,
     "titulo": "Mis Frameworks"
@@ -132,7 +132,7 @@
     "t": "SECTION",
     "id": "preguntas",
     "c": "chapter faq",
-    "y": 21589,
+    "y": 21639,
     "h": 941,
     "palabras": 263,
     "titulo": "Preguntas sobre mi trabajo"
@@ -141,7 +141,7 @@
     "t": "SECTION",
     "id": "contact",
     "c": "chapter connect",
-    "y": 22529,
+    "y": 22579,
     "h": 449,
     "palabras": 26,
     "titulo": "Conecta con el Viaje"
@@ -150,7 +150,7 @@
     "t": "SECTION",
     "id": "lo-ultimo",
     "c": "latest",
-    "y": 22978,
+    "y": 23028,
     "h": 799,
     "palabras": 78,
     "titulo": "Lo último"
@@ -159,7 +159,7 @@
     "t": "SECTION",
     "id": "contact-cta",
     "c": "chapter finale is-flow",
-    "y": 23778,
+    "y": 23828,
     "h": 1271,
     "palabras": 109,
     "titulo": "¿Listo para el Siguiente Nivel?"
@@ -168,7 +168,7 @@
     "t": "FOOTER",
     "id": "",
     "c": "foot",
-    "y": 24551,
+    "y": 24601,
     "h": 498,
     "palabras": 74,
     "titulo": ""
@@ -176,139 +176,139 @@
   ],
   "ligas": [
    [
-    23934,
+    24139,
     "189x49",
     "Saltar al contenido",
     "#journey"
    ],
    [
-    24008,
+    24213,
     "180x44",
     "JorgeSuarez.com.mx",
     "#home"
    ],
    [
-    24008,
+    24213,
     "73x44",
     "Trayectoria",
     "#journey"
    ],
    [
-    24008,
+    24213,
     "95x44",
     "Amber México",
     "#amber"
    ],
    [
-    24008,
+    24213,
     "66x44",
     "Productos",
     "#ecosystem"
    ],
    [
-    24008,
+    24213,
     "79x44",
     "Frameworks",
     "#frameworks"
    ],
    [
-    24008,
+    24213,
     "89x44",
     "Laboratorio",
     ""
    ],
    [
-    24008,
+    24213,
     "54x44",
     "Conecta",
     "#contact"
    ],
    [
-    24008,
+    24213,
     "32x44",
     "ES",
     "#"
    ],
    [
-    24008,
+    24213,
     "32x44",
     "EN",
     "#"
    ],
    [
-    24008,
+    24213,
     "44x44",
     "🔊 Sonido",
     ""
    ],
    [
-    24008,
+    24213,
     "44x44",
     "🎮 Juega: Mucho",
     ""
    ],
    [
-    24008,
+    24213,
     "166x44",
     "Acceso al Club",
     "https://vip.jorgesuarez.com.mx/"
    ],
    [
-    24830,
+    25035,
     "28x44",
     "Colaborando con el futuro del Gaming.",
     ""
    ],
    [
-    24830,
+    25035,
     "28x44",
     "La Trayectoria",
     ""
    ],
    [
-    24830,
+    25035,
     "28x44",
     "Documentando el Camino",
     ""
    ],
    [
-    24830,
+    25035,
     "28x44",
     "Evolucionando la ciencia y el arte de jugar.",
     ""
    ],
    [
-    24830,
+    25035,
     "28x44",
     "Nuestro Impacto en Amber Studio",
     ""
    ],
    [
-    24830,
+    25035,
     "28x44",
     "Productos & Iniciativas",
     ""
    ],
    [
-    24830,
+    25035,
     "28x44",
     "Impacto & Media Hub",
     ""
    ],
    [
-    24830,
+    25035,
     "28x44",
     "Mis Frameworks",
     ""
    ],
    [
-    24830,
+    25035,
     "28x44",
     "Conecta con el Viaje",
     ""
    ],
    [
-    24830,
+    25035,
     "28x44",
     "¿Listo para el Siguiente Nivel?",
     ""
@@ -632,7 +632,7 @@
     "https://gamedev.jorgesuarez.com.mx/"
    ],
    [
-    12765,
+    12767,
     "571x36",
     "Ver El Motor en YouTube →",
     "https://www.youtube.com/@JorgeSuarezGM?sub_confirmation=1"
@@ -674,37 +674,37 @@
     "https://moki.jorgesuarez.com.mx/"
    ],
    [
-    13530,
+    13532,
     "676x36",
     "Conoce Rich Life →",
     "https://richlife.jorgesuarez.com.mx"
    ],
    [
-    13710,
+    13712,
     "676x36",
     "Crear mi Prompt →",
     "https://mpb.jorgesuarez.com.mx"
    ],
    [
-    13889,
+    13891,
     "676x36",
     "Suscribirse en YouTube →",
     "https://www.youtube.com/@jorgefsb/shorts?sub_confirmation=1"
    ],
    [
-    14069,
+    14071,
     "676x36",
     "Explorar Repositorios →",
     "https://github.com/jorgefsb"
    ],
    [
-    14225,
+    14227,
     "676x36",
     "Obtener Acceso al Club →",
     "https://vip.jorgesuarez.com.mx/"
    ],
    [
-    14405,
+    14407,
     "676x36",
     "Ver Talacha →",
     "https://talacha.jorgesuarez.com.mx/"
@@ -716,373 +716,373 @@
     "https://www.sparkchatbots.com"
    ],
    [
-    15101,
+    15103,
     "158x44",
     "Website Oficial",
     "https://brandcade.com"
    ],
    [
-    15101,
+    15103,
     "124x44",
     "Ver Planes",
     "https://brandcade.com/#plans"
    ],
    [
-    15163,
+    15165,
     "48x19",
     "Logrus",
     "https://logrus.jorgesuarez.com.mx"
    ],
    [
-    14736,
+    14738,
     "656x368",
     "Brandcade Roblox Experience",
     ""
    ],
    [
-    15280,
+    15282,
     "93x96",
     "Moki está escondido aquí. Pícale.",
     ""
    ],
    [
-    15844,
+    15846,
     "232x44",
     "Únete a la Comunidad →",
     "https://www.youtube.com/@jorgefsb"
    ],
    [
-    16083,
+    16085,
     "664x373",
     "Jorge Suárez en Shark Tank México",
     ""
    ],
    [
-    16341,
+    16343,
     "212x44",
     "Contacto para Medios",
     "mailto:jorgefsb@gmail.com?cc=jorge@amberstudio.com,maria.murillo@amberstudio.com&subject=Contacto de Medios - jorgesuarez.com.mx&body=Hola Jorge,%0D%0A%0D%0AMe pongo en contacto para [Motivo de la entrevista/artículo].%0D%0A%0D%0ASaludos."
    ],
    [
-    16341,
+    16343,
     "145x44",
     "Kit de prensa",
     "https://presskit.jorgesuarez.com.mx/"
    ],
    [
-    16505,
+    16507,
     "103x48",
     "Moki está escondido aquí. Pícale.",
     ""
    ],
    [
-    16554,
+    16556,
     "664x373",
     "Supernova Devs Challenge - Episodio 1",
     ""
    ],
    [
-    16800,
+    16802,
     "242x44",
     "Ver todos los episodios →",
     "https://www.youtube.com/channel/UCpbL_UkaU85RiLhr8xABcHA/search?query=SUPERNOVA%20DEVS%20CHALLENGE"
    ],
    [
-    17025,
+    17027,
     "664x373",
     "Jorge Suárez @ Indie Games Super Nova Festival",
     ""
    ],
    [
-    17495,
+    17497,
     "664x373",
     "Q&A Premio Emprendedor Jalisco 2023",
     ""
    ],
    [
-    17730,
+    17732,
     "187x44",
     "Ver Q&A Completo",
     "https://youtu.be/S8eRBgu1Qds"
    ],
    [
-    17966,
+    17968,
     "664x373",
     "Content Partnership - Xzeal & Brandcade",
     ""
    ],
    [
-    18281,
+    18283,
     "195x44",
     "Inicia una Alianza →",
     "mailto:jorgefsb@gmail.com?cc=jorge@amberstudio.com&subject=Alianza de Contenido / Sponsorship - jorgesuarez.com.mx&body=Hola Jorge,%0D%0A%0D%0AHe visto tu trayectoria y el ecosistema que has construido. Me gustaría explorar cómo mi marca puede colaborar como partner de contenido o patrocinador.%0D%0A%0D%0AQuedo atento para agendar una breve charla.%0D%0A%0D%0ASaludos."
    ],
    [
-    18437,
+    18439,
     "664x373",
     "KaraOkulta Documentary 2016",
     ""
    ],
    [
-    18698,
+    18700,
     "249x44",
     "Ver Retrospectiva Histórica",
     "https://www.youtube.com/watch?v=v7Xr6w4M36I"
    ],
    [
-    18940,
+    18942,
     "238x36",
     "Kit de prensa: bio, fotos y logos ↗",
     "https://presskit.jorgesuarez.com.mx/"
    ],
    [
-    19081,
+    19083,
     "193x36",
     "Reporte KaraOkulta 2025 ↗",
     "https://static.metricool.com/report-engine-v2/reports/oneshot/202601/5357487-20250101-KaraOkulta-ntrxynme.pdf"
    ],
    [
-    19117,
+    19083,
     "260x36",
     "Reporte jorgesuarez.com.mx 2025 ↗",
     "https://static.metricool.com/report-engine-v2/reports/oneshot/202601/5357288-20250101-JorgeSurezBasezPage-epeoagnr.pdf"
    ],
    [
-    19081,
+    19167,
     "213x36",
     "Jugar Brandcade en Roblox →",
     "https://www.roblox.com/games/14983485047/BRANDCADE-JETPACK-SIMULATOR"
    ],
    [
-    21400,
+    21450,
     "396x44",
     "Suscribirse al Substack y Nano Podcasts →",
     "https://jorgesuarez.substack.com/?r=43ucq&utm_campaign=pub-share-checklist"
    ],
    [
-    22373,
+    22423,
     "1200x36",
     "Ver productos →",
     "/productos/"
    ],
    [
-    22530,
+    22580,
     "86x96",
     "Moki está escondido aquí. Pícale.",
     ""
    ],
    [
-    22626,
+    22676,
     "313x64",
     "LinkedIn",
     "https://linkedin.com/in/yorgenmeister"
    ],
    [
-    22626,
+    22676,
     "313x64",
     "X / Twitter",
     "https://x.com/jorgefsb"
    ],
    [
-    22690,
+    22740,
     "313x64",
     "Facebook",
     "https://www.facebook.com/jorgesuarez.com.mx/"
    ],
    [
-    22690,
+    22740,
     "313x64",
     "GitHub",
     "https://github.com/jorgefsb"
    ],
    [
-    22754,
+    22804,
     "313x64",
     "Instagram",
     "https://instagram.com/jorgefsb"
    ],
    [
-    22754,
+    22804,
     "313x64",
     "YouTube",
     "https://www.youtube.com/@jorgefsb"
    ],
    [
-    22818,
+    22868,
     "313x64",
     "TikTok",
     "https://tiktok.com/@jorgesuarez.com.mx"
    ],
    [
-    23214,
+    23264,
     "384x375",
     "TIKTOK · HACE 4 H League of Legends: amor, odio y ",
     "https://www.tiktok.com/@jorgesuarez.com.mx/video/7723128821238533383"
    ],
    [
-    23214,
+    23264,
     "384x375",
     "FACEBOOK · HACE 12 H Ahuuuu! Check it up! 🎄🎁🫶🏼",
     "https://facebook.com/1026556979094764/posts/1896027272147726"
    ],
    [
-    23214,
+    23264,
     "384x375",
-    "INSTAGRAM · HACE 19 H Growth slowed, but everyone ",
+    "INSTAGRAM · HACE 18 H Growth slowed, but everyone ",
     "https://www.instagram.com/reel/DhVr3sRAAyz/"
    ],
    [
-    23638,
+    23688,
     "191x44",
     "Ver el muro en vivo",
     "https://muro.jorgesuarez.com.mx/"
    ],
    [
-    23638,
+    23688,
     "175x44",
     "Ponerlo en la tele",
     "https://muro.jorgesuarez.com.mx/?tv=1"
    ],
    [
-    24018,
+    24068,
     "101x48",
     "Moki está escondido aquí. Pícale.",
     ""
    ],
    [
-    24394,
+    24444,
     "214x56",
     "Acceso al Club",
     "https://vip.jorgesuarez.com.mx/"
    ],
    [
-    24671,
+    24721,
     "89x32",
     "Trayectoria",
     "#journey"
    ],
    [
-    24707,
+    24757,
     "111x32",
     "Amber México",
     "#amber"
    ],
    [
-    24743,
+    24793,
     "82x32",
     "Productos",
     "#ecosystem"
    ],
    [
-    24779,
+    24829,
     "146x32",
     "Índice de productos",
     "/productos/"
    ],
    [
-    24815,
+    24865,
     "95x32",
     "Frameworks",
     "#frameworks"
    ],
    [
-    24851,
+    24901,
     "70x32",
     "Conecta",
     "#contact"
    ],
    [
-    24671,
+    24721,
     "93x32",
     "Moki Studio",
     "https://moki.jorgesuarez.com.mx/"
    ],
    [
-    24707,
+    24757,
     "102x32",
     "Método Moki",
     "#frameworks"
    ],
    [
-    24743,
+    24793,
     "62x32",
     "Música",
     "https://music.jorgesuarez.com.mx/?ref=jorge&lang=es"
    ],
    [
-    24779,
+    24829,
     "88x32",
     "GameStory",
     "https://gamestory.jorgesuarez.com.mx/"
    ],
    [
-    24815,
+    24865,
     "78x32",
     "Gamedev",
     "https://gamedev.jorgesuarez.com.mx/"
    ],
    [
-    24851,
+    24901,
     "93x32",
     "PapacitoOS",
     "https://os.jorgesuarez.com.mx/"
    ],
    [
-    24671,
+    24721,
     "113x32",
     "Acceso al Club",
     "https://vip.jorgesuarez.com.mx/"
    ],
    [
-    24707,
+    24757,
     "146x32",
     "Substack y podcast",
     "https://jorgesuarez.substack.com/?r=43ucq&utm_campaign=pub-share-checklist"
    ],
    [
-    24743,
+    24793,
     "131x32",
     "Playlist en Spotify",
     "https://open.spotify.com/playlist/1hwRvxU7lMmIXLpqLdQLAL?si=5d16031f69e34cfa"
    ],
    [
-    24779,
+    24829,
     "60x32",
     "GitHub",
     "https://github.com/jorgefsb"
    ],
    [
-    24815,
+    24865,
     "102x32",
     "Kit de prensa",
     "https://presskit.jorgesuarez.com.mx/"
    ],
    [
-    24671,
+    24721,
     "81x32",
     "Instagram",
     "https://instagram.com/jorgefsb"
    ],
    [
-    24707,
+    24757,
     "58x32",
     "TikTok",
     "https://tiktok.com/@jorgesuarez.com.mx"
    ],
    [
-    24743,
+    24793,
     "71x32",
     "LinkedIn",
     "https://linkedin.com/in/yorgenmeister"
    ],
    [
-    24779,
+    24829,
     "80x32",
     "Facebook",
     "https://www.facebook.com/jorgesuarez.com.mx/"
    ]
   ],
-  "kb": 4022,
+  "kb": 4036,
   "archivos": 77,
   "pesados": [
    "1383 KB /assets/v2/hero.mp4",
@@ -1109,13 +1109,13 @@
  "m": {
   "cortados": [],
   "pie": 0,
-  "alto": 31601,
+  "alto": 31605,
   "ancho": 390,
   "perf": {
-   "lcp": 380,
+   "lcp": 316,
    "el": "IMG. https://jorgesuarez.com.mx/assets/v2/hero-jorge-moki-v3-m.webp",
    "cls": 0.0006186332848759357,
-   "larga": 516
+   "larga": 338
   },
   "secciones": [
    {
@@ -1186,7 +1186,7 @@
     "id": "ecosystem",
     "c": "chapter ecosystem",
     "y": 13057,
-    "h": 5771,
+    "h": 5775,
     "palabras": 613,
     "titulo": "Productos & Iniciativas"
    },
@@ -1195,7 +1195,7 @@
     "id": "",
     "c": "group sc-in",
     "y": 13599,
-    "h": 2003,
+    "h": 2005,
     "palabras": 266,
     "titulo": "Industria de videojuegos"
    },
@@ -1203,8 +1203,8 @@
     "t": "SECTION",
     "id": "",
     "c": "group sc-in",
-    "y": 15650,
-    "h": 1686,
+    "y": 15652,
+    "h": 1688,
     "palabras": 224,
     "titulo": "Marca personal & intereses"
    },
@@ -1212,7 +1212,7 @@
     "t": "SECTION",
     "id": "",
     "c": "group sc-in",
-    "y": 17384,
+    "y": 17388,
     "h": 339,
     "palabras": 36,
     "titulo": "Tecnología para marcas"
@@ -1221,7 +1221,7 @@
     "t": "SECTION",
     "id": "media",
     "c": "chapter media",
-    "y": 18829,
+    "y": 18833,
     "h": 5337,
     "palabras": 359,
     "titulo": "Impacto & Media Hub"
@@ -1230,7 +1230,7 @@
     "t": "SECTION",
     "id": "frameworks",
     "c": "chapter frameworks is-flow",
-    "y": 24165,
+    "y": 24169,
     "h": 2128,
     "palabras": 126,
     "titulo": "Mis Frameworks"
@@ -1239,7 +1239,7 @@
     "t": "SECTION",
     "id": "preguntas",
     "c": "chapter faq",
-    "y": 26293,
+    "y": 26297,
     "h": 1429,
     "palabras": 263,
     "titulo": "Preguntas sobre mi trabajo"
@@ -1248,7 +1248,7 @@
     "t": "SECTION",
     "id": "contact",
     "c": "chapter connect",
-    "y": 27722,
+    "y": 27726,
     "h": 805,
     "palabras": 26,
     "titulo": "Conecta con el Viaje"
@@ -1257,7 +1257,7 @@
     "t": "SECTION",
     "id": "lo-ultimo",
     "c": "latest",
-    "y": 28527,
+    "y": 28531,
     "h": 1558,
     "palabras": 78,
     "titulo": "Lo último"
@@ -1266,7 +1266,7 @@
     "t": "SECTION",
     "id": "contact-cta",
     "c": "chapter finale is-flow",
-    "y": 30086,
+    "y": 30090,
     "h": 1516,
     "palabras": 109,
     "titulo": "¿Listo para el Siguiente Nivel?"
@@ -1275,7 +1275,7 @@
     "t": "FOOTER",
     "id": "",
     "c": "foot",
-    "y": 30783,
+    "y": 30787,
     "h": 818,
     "palabras": 74,
     "titulo": ""
@@ -1283,97 +1283,97 @@
   ],
   "ligas": [
    [
-    30697,
+    30701,
     "189x49",
     "Saltar al contenido",
     "#journey"
    ],
    [
-    30771,
+    30775,
     "156x44",
     "JorgeSuarez.com.mx",
     "#home"
    ],
    [
-    30771,
+    30775,
     "32x44",
     "ES",
     "#"
    ],
    [
-    30771,
+    30775,
     "32x44",
     "EN",
     "#"
    ],
    [
-    30771,
+    30775,
     "44x44",
     "🎮 Sonido y juego",
     ""
    ],
    [
-    30771,
+    30775,
     "44x44",
     "Menú",
     ""
    ],
    [
-    31545,
+    31549,
     "16x44",
     "Colaborando con el futuro del Gaming.",
     ""
    ],
    [
-    31545,
+    31549,
     "16x44",
     "La Trayectoria",
     ""
    ],
    [
-    31545,
+    31549,
     "16x44",
     "Documentando el Camino",
     ""
    ],
    [
-    31545,
+    31549,
     "16x44",
     "Evolucionando la ciencia y el arte de jugar.",
     ""
    ],
    [
-    31545,
+    31549,
     "16x44",
     "Nuestro Impacto en Amber Studio",
     ""
    ],
    [
-    31545,
+    31549,
     "16x44",
     "Productos & Iniciativas",
     ""
    ],
    [
-    31545,
+    31549,
     "16x44",
     "Impacto & Media Hub",
     ""
    ],
    [
-    31545,
+    31549,
     "16x44",
     "Mis Frameworks",
     ""
    ],
    [
-    31545,
+    31549,
     "16x44",
     "Conecta con el Viaje",
     ""
    ],
    [
-    31545,
+    31549,
     "16x44",
     "¿Listo para el Siguiente Nivel?",
     ""
@@ -1697,451 +1697,451 @@
     "https://gamedev.jorgesuarez.com.mx/"
    ],
    [
-    14473,
+    14475,
     "350x36",
     "Ver El Motor en YouTube →",
     "https://www.youtube.com/@JorgeSuarezGM?sub_confirmation=1"
    ],
    [
-    14723,
+    14725,
     "350x36",
     "Conoce EchoMentor AI →",
     "https://echomentor.jorgesuarez.com.mx"
    ],
    [
-    14925,
+    14927,
     "350x36",
     "Ver Canal →",
     "https://www.youtube.com/channel/UCvja7Q0AIlJO2N_lDkMLsAw?sub_confirmation=1"
    ],
    [
-    15128,
+    15130,
     "350x36",
     "Unirse en Facebook →",
     "http://comunidad.karaokulta.com/"
    ],
    [
-    15354,
+    15356,
     "350x36",
     "Unirse al Club →",
     "https://club.uetc.mx"
    ],
    [
-    15542,
+    15544,
     "350x36",
     "Escuchar en Spotify →",
     "https://open.spotify.com/playlist/1hwRvxU7lMmIXLpqLdQLAL?si=5d16031f69e34cfa"
    ],
    [
-    15953,
+    15955,
     "350x36",
     "Visitar Moki →",
     "https://moki.jorgesuarez.com.mx/"
    ],
    [
-    16254,
+    16258,
     "350x36",
     "Conoce Rich Life →",
     "https://richlife.jorgesuarez.com.mx"
    ],
    [
-    16457,
+    16461,
     "350x36",
     "Crear mi Prompt →",
     "https://mpb.jorgesuarez.com.mx"
    ],
    [
-    16636,
+    16640,
     "350x36",
     "Suscribirse en YouTube →",
     "https://www.youtube.com/@jorgefsb/shorts?sub_confirmation=1"
    ],
    [
-    16862,
+    16866,
     "350x36",
     "Explorar Repositorios →",
     "https://github.com/jorgefsb"
    ],
    [
-    17050,
+    17054,
     "350x36",
     "Obtener Acceso al Club →",
     "https://vip.jorgesuarez.com.mx/"
    ],
    [
-    17276,
+    17280,
     "350x36",
     "Ver Talacha →",
     "https://talacha.jorgesuarez.com.mx/"
    ],
    [
-    17664,
+    17668,
     "350x36",
     "Explorar Chatbots →",
     "https://www.sparkchatbots.com"
    ],
    [
-    18421,
+    18425,
     "158x44",
     "Website Oficial",
     "https://brandcade.com"
    ],
    [
-    18421,
+    18425,
     "124x44",
     "Ver Planes",
     "https://brandcade.com/#plans"
    ],
    [
-    18470,
+    18474,
     "48x45",
     "Logrus",
     "https://logrus.jorgesuarez.com.mx"
    ],
    [
-    18537,
+    18541,
     "348x195",
     "Brandcade Roblox Experience",
     ""
    ],
    [
-    18853,
+    18857,
     "70x72",
     "Moki está escondido aquí. Pícale.",
     ""
    ],
    [
-    19323,
+    19327,
     "232x44",
     "Únete a la Comunidad →",
     "https://www.youtube.com/@jorgefsb"
    ],
    [
-    19796,
+    19800,
     "348x195",
     "Jorge Suárez en Shark Tank México",
     ""
    ],
    [
-    20260,
+    20264,
     "212x44",
     "Contacto para Medios",
     "mailto:jorgefsb@gmail.com?cc=jorge@amberstudio.com,maria.murillo@amberstudio.com&subject=Contacto de Medios - jorgesuarez.com.mx&body=Hola Jorge,%0D%0A%0D%0AMe pongo en contacto para [Motivo de la entrevista/artículo].%0D%0A%0D%0ASaludos."
    ],
    [
-    20324,
+    20328,
     "145x44",
     "Kit de prensa",
     "https://presskit.jorgesuarez.com.mx/"
    ],
    [
-    20420,
+    20424,
     "77x44",
     "Moki está escondido aquí. Pícale.",
     ""
    ],
    [
-    20465,
+    20469,
     "348x195",
     "Supernova Devs Challenge - Episodio 1",
     ""
    ],
    [
-    20896,
+    20900,
     "242x44",
     "Ver todos los episodios →",
     "https://www.youtube.com/channel/UCpbL_UkaU85RiLhr8xABcHA/search?query=SUPERNOVA%20DEVS%20CHALLENGE"
    ],
    [
-    21037,
+    21041,
     "348x195",
     "Jorge Suárez @ Indie Games Super Nova Festival",
     ""
    ],
    [
-    21619,
+    21623,
     "348x195",
     "Q&A Premio Emprendedor Jalisco 2023",
     ""
    ],
    [
-    22037,
+    22041,
     "187x44",
     "Ver Q&A Completo",
     "https://youtu.be/S8eRBgu1Qds"
    ],
    [
-    22178,
+    22182,
     "348x195",
     "Content Partnership - Xzeal & Brandcade",
     ""
    ],
    [
-    22783,
+    22787,
     "195x44",
     "Inicia una Alianza →",
     "mailto:jorgefsb@gmail.com?cc=jorge@amberstudio.com&subject=Alianza de Contenido / Sponsorship - jorgesuarez.com.mx&body=Hola Jorge,%0D%0A%0D%0AHe visto tu trayectoria y el ecosistema que has construido. Me gustaría explorar cómo mi marca puede colaborar como partner de contenido o patrocinador.%0D%0A%0D%0AQuedo atento para agendar una breve charla.%0D%0A%0D%0ASaludos."
    ],
    [
-    22924,
+    22928,
     "348x195",
     "KaraOkulta Documentary 2016",
     ""
    ],
    [
-    23365,
+    23369,
     "249x44",
     "Ver Retrospectiva Histórica",
     "https://www.youtube.com/watch?v=v7Xr6w4M36I"
    ],
    [
-    23684,
+    23688,
     "238x36",
     "Kit de prensa: bio, fotos y logos ↗",
     "https://presskit.jorgesuarez.com.mx/"
    ],
    [
-    23913,
+    23917,
     "193x36",
     "Reporte KaraOkulta 2025 ↗",
     "https://static.metricool.com/report-engine-v2/reports/oneshot/202601/5357487-20250101-KaraOkulta-ntrxynme.pdf"
    ],
    [
-    23949,
+    23953,
     "260x36",
     "Reporte jorgesuarez.com.mx 2025 ↗",
     "https://static.metricool.com/report-engine-v2/reports/oneshot/202601/5357288-20250101-JorgeSurezBasezPage-epeoagnr.pdf"
    ],
    [
-    24033,
+    24037,
     "213x36",
     "Jugar Brandcade en Roblox →",
     "https://www.roblox.com/games/14983485047/BRANDCADE-JETPACK-SIMULATOR"
    ],
    [
-    25946,
+    25950,
     "76x44",
     "Moki está escondido aquí. Pícale.",
     ""
    ],
    [
-    26112,
+    26116,
     "300x60",
     "Suscribirse al Substack y Nano Podcasts →",
     "https://jorgesuarez.substack.com/?r=43ucq&utm_campaign=pub-share-checklist"
    ],
    [
-    27496,
+    27500,
     "350x36",
     "Ver productos →",
     "/productos/"
    ],
    [
-    27747,
+    27751,
     "58x72",
     "Moki está escondido aquí. Pícale.",
     ""
    ],
    [
-    27983,
+    27987,
     "350x64",
     "LinkedIn",
     "https://linkedin.com/in/yorgenmeister"
    ],
    [
-    28047,
+    28051,
     "350x64",
     "X / Twitter",
     "https://x.com/jorgefsb"
    ],
    [
-    28111,
+    28115,
     "350x64",
     "Facebook",
     "https://www.facebook.com/jorgesuarez.com.mx/"
    ],
    [
-    28175,
+    28179,
     "350x64",
     "GitHub",
     "https://github.com/jorgefsb"
    ],
    [
-    28239,
+    28243,
     "350x64",
     "Instagram",
     "https://instagram.com/jorgefsb"
    ],
    [
-    28303,
+    28307,
     "350x64",
     "YouTube",
     "https://www.youtube.com/@jorgefsb"
    ],
    [
-    28367,
+    28371,
     "350x64",
     "TikTok",
     "https://tiktok.com/@jorgesuarez.com.mx"
    ],
    [
-    28776,
+    28780,
     "350x332",
     "TIKTOK · HACE 4 H League of Legends: amor, odio y ",
     "https://www.tiktok.com/@jorgesuarez.com.mx/video/7723128821238533383"
    ],
    [
-    29132,
+    29136,
     "350x332",
     "FACEBOOK · HACE 12 H Ahuuuu! Check it up! 🎄🎁🫶🏼",
     "https://facebook.com/1026556979094764/posts/1896027272147726"
    ],
    [
-    29487,
+    29491,
     "350x354",
-    "INSTAGRAM · HACE 19 H Growth slowed, but everyone ",
+    "INSTAGRAM · HACE 18 H Growth slowed, but everyone ",
     "https://www.instagram.com/reel/DhVr3sRAAyz/"
    ],
    [
-    29890,
+    29894,
     "191x44",
     "Ver el muro en vivo",
     "https://muro.jorgesuarez.com.mx/"
    ],
    [
-    29946,
+    29950,
     "175x44",
     "Ponerlo en la tele",
     "https://muro.jorgesuarez.com.mx/?tv=1"
    ],
    [
-    30638,
+    30642,
     "214x56",
     "Acceso al Club",
     "https://vip.jorgesuarez.com.mx/"
    ],
    [
-    30871,
+    30875,
     "89x44",
     "Trayectoria",
     "#journey"
    ],
    [
-    30915,
+    30919,
     "111x44",
     "Amber México",
     "#amber"
    ],
    [
-    30959,
+    30963,
     "82x44",
     "Productos",
     "#ecosystem"
    ],
    [
-    31003,
+    31007,
     "139x45",
     "Índice de productos",
     "/productos/"
    ],
    [
-    31047,
+    31051,
     "95x44",
     "Frameworks",
     "#frameworks"
    ],
    [
-    31091,
+    31095,
     "70x44",
     "Conecta",
     "#contact"
    ],
    [
-    30871,
+    30875,
     "93x44",
     "Moki Studio",
     "https://moki.jorgesuarez.com.mx/"
    ],
    [
-    30915,
+    30919,
     "102x44",
     "Método Moki",
     "#frameworks"
    ],
    [
-    30959,
+    30963,
     "62x44",
     "Música",
     "https://music.jorgesuarez.com.mx/?ref=jorge&lang=es"
    ],
    [
-    31003,
+    31007,
     "88x44",
     "GameStory",
     "https://gamestory.jorgesuarez.com.mx/"
    ],
    [
-    31047,
+    31051,
     "78x44",
     "Gamedev",
     "https://gamedev.jorgesuarez.com.mx/"
    ],
    [
-    31091,
+    31095,
     "93x44",
     "PapacitoOS",
     "https://os.jorgesuarez.com.mx/"
    ],
    [
-    31187,
+    31191,
     "113x44",
     "Acceso al Club",
     "https://vip.jorgesuarez.com.mx/"
    ],
    [
-    31231,
+    31235,
     "139x45",
     "Substack y podcast",
     "https://jorgesuarez.substack.com/?r=43ucq&utm_campaign=pub-share-checklist"
    ],
    [
-    31275,
+    31279,
     "131x44",
     "Playlist en Spotify",
     "https://open.spotify.com/playlist/1hwRvxU7lMmIXLpqLdQLAL?si=5d16031f69e34cfa"
    ],
    [
-    31319,
+    31323,
     "60x44",
     "GitHub",
     "https://github.com/jorgefsb"
    ],
    [
-    31363,
+    31367,
     "102x44",
     "Kit de prensa",
     "https://presskit.jorgesuarez.com.mx/"
    ],
    [
-    31187,
+    31191,
     "81x44",
     "Instagram",
     "https://instagram.com/jorgefsb"
    ],
    [
-    31231,
+    31235,
     "58x44",
     "TikTok",
     "https://tiktok.com/@jorgesuarez.com.mx"
    ],
    [
-    31275,
+    31279,
     "71x44",
     "LinkedIn",
     "https://linkedin.com/in/yorgenmeister"
    ],
    [
-    31319,
+    31323,
     "80x44",
     "Facebook",
     "https://www.facebook.com/jorgesuarez.com.mx/"
