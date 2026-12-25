@@ -8,12 +8,12 @@ for(const p of pags){
     if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f=path.join(f,'index.html');
     if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
   await new Promise(k=>s.listen(0,k));const base=p.url||'http://localhost:'+s.address().port;res[p.id]={};
-  for(const [v,w,h,m] of [['d',1920,1080,false],['m',p.cel||390,844,true]]){
+  for(const [v,w,h,m] of [['d',p.dw||1920,p.dw?860:1080,false],['m',p.cel||390,844,true]]){
     const c=await b.newContext({viewport:{width:w,height:h},isMobile:m,hasTouch:m,deviceScaleFactor:1,locale:'es-MX',reducedMotion:p.quieto?'reduce':'no-preference'});
     if(p.ls)await c.addInitScript(o=>{for(const k in o)localStorage.setItem(k,o[k])},p.ls);const g=await c.newPage();const err=[];g.on('pageerror',e=>err.push(String(e).slice(0,160)));g.on('response',r=>{if(r.status()>=400&&r.url().startsWith(base))err.push(r.status()+' '+r.url().replace(base,''))});
     if(!p.url)await g.route('**/*',r=>/localhost|fonts\.g(oogleapis|static)\.com|^data:|^blob:/.test(r.request().url())?r.continue():r.abort());
     await g.goto(base+(p.path||'/'),{waitUntil:'load',timeout:30000}).catch(e=>err.push(String(e).slice(0,120)));
-    await g.waitForTimeout(p.espera||1800);await g.screenshot({path:`out/${p.id}-${v}.png`});
+    await g.waitForTimeout(p.espera||1800);for(const q of (v=='d'?p.abred:p.abrem)||[]){await g.click(q,{timeout:4000}).catch(e=>err.push('clic '+q+' '+String(e).slice(0,80)));await g.waitForTimeout(500)}await g.screenshot({path:`out/${p.id}-${v}.png`});
     const txt=await g.evaluate(()=>({titulo:document.title,lang:document.documentElement.lang,texto:document.body.innerText.replace(/\s+/g,' ').slice(0,1500)}));const med=await g.evaluate(()=>{const W=document.documentElement.clientWidth,vis=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return s.visibility!='hidden'&&s.display!='none'&&+s.opacity>.05&&r.width>1&&r.height>1};
       const lum=c=>{const a=c.map(x=>{x/=255;return x<=.03928?x/12.92:((x+.055)/1.055)**2.4});return .2126*a[0]+.7152*a[1]+.0722*a[2]};
       const rgb=s=>{const m=(s.match(/[\d.]+/g)||[]).map(Number);return m.length>3&&m[3]<.95?null:m.slice(0,3)};

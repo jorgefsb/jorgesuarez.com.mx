@@ -1,0 +1,40 @@
+/* Una invitación de Jorge entre la portada y los testimonios. */
+.musica { padding-block: clamp(38px, 5vw, 72px); }
+.musica__ficha {
+  display: grid;
+  grid-template-columns: 1.16fr 1fr;
+  align-items: stretch;
+  border: 1px solid color-mix(in srgb, var(--border) 42%, transparent);
+  border-radius: var(--r-panel);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+.musica__ficha img {
+  width: 100%; height: 100%; min-height: 0;
+  display: block; object-fit: cover; object-position: 78% center;
+  border-radius: var(--r-panel) 0 0 var(--r-panel);
+}
+.musica__texto { padding: clamp(28px, 3.4vw, 48px); align-self: center; }
+.musica__texto .kicker { font-size: 12px; letter-spacing: .2em; }
+.musica__texto h2 {
+  margin-block: var(--sp-4);
+  font-size: clamp(32px, 3.5vw, 52px);
+  line-height: 1.04; letter-spacing: -.03em; max-width: 15ch;
+}
+.musica__texto h2 + p { font-size: clamp(16px, 1.4vw, 18px); color: var(--text-secondary); max-width: 42ch; }
+.musica__texto .btn-row { align-items: center; column-gap: var(--sp-5); row-gap: var(--sp-2); }
+.musica__liga {
+  display: inline-flex; align-items: center; min-height: var(--tap);
+  color: var(--text); font-size: 15px; text-decoration: underline;
+  text-decoration-color: var(--border); text-underline-offset: .28em;
+}
+.musica__liga:hover { text-decoration-color: var(--accent); }
+@media (max-width: 880px) {
+  .musica__ficha { grid-template-columns: minmax(0, 1fr); }
+  .musica__ficha img { height: auto; border-radius: var(--r-panel) var(--r-panel) 0 0; }
+  .musica__texto { padding: clamp(20px, 5vw, 32px); }
+  .musica__texto h2 { max-width: 23ch; }
+}
+@media (max-width: 400px) {
+  .musica__texto .kicker { font-size: 11px; letter-spacing: .15em; }
+}

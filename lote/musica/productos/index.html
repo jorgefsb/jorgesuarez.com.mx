@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-es="Productos | Jorge Suárez" data-en="Products | Jorge Suárez">Productos | Jorge Suárez</title>
+  <meta name="description" content="CheatCode1k, El Diseñador y GameStory: las herramientas para gamedevs de la marca de Jorge Suárez, y qué hace hoy cada una." data-es="CheatCode1k, El Diseñador y GameStory: las herramientas para gamedevs de la marca de Jorge Suárez, y qué hace hoy cada una." data-en="CheatCode1k, El Diseñador and GameStory: game dev tools from Jorge Suárez's personal brand, and what each one does today.">
+  <meta name="author" content="Jorge Suárez">
+  <link rel="canonical" href="https://jorgesuarez.com.mx/productos/">
+  <link rel="alternate" hreflang="es" href="https://jorgesuarez.com.mx/productos/?lang=es">
+  <link rel="alternate" hreflang="en" href="https://jorgesuarez.com.mx/productos/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://jorgesuarez.com.mx/productos/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jorgesuarez.com.mx/productos/">
+  <meta property="og:title" content="Productos | Jorge Suárez" data-es="Productos | Jorge Suárez" data-en="Products | Jorge Suárez">
+  <meta property="og:description" content="CheatCode1k, El Diseñador y GameStory: herramientas para gamedevs, y qué hace hoy cada una." data-es="CheatCode1k, El Diseñador y GameStory: herramientas para gamedevs, y qué hace hoy cada una." data-en="CheatCode1k, El Diseñador and GameStory: tools for game devs, and what each one does today.">
+  <meta property="og:image" content="https://jorgesuarez.com.mx/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jorge Suárez, GM de Amber México" data-es="Jorge Suárez, GM de Amber México" data-en="Jorge Suárez, GM of Amber Mexico">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Jorge Suárez">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://jorgesuarez.com.mx/productos/">
+  <meta name="twitter:title" content="Productos | Jorge Suárez" data-es="Productos | Jorge Suárez" data-en="Products | Jorge Suárez">
+  <meta name="twitter:description" content="CheatCode1k, El Diseñador y GameStory: herramientas para gamedevs, y qué hace hoy cada una." data-es="CheatCode1k, El Diseñador y GameStory: herramientas para gamedevs, y qué hace hoy cada una." data-en="CheatCode1k, El Diseñador and GameStory: tools for game devs, and what each one does today.">
+  <meta name="twitter:image" content="https://jorgesuarez.com.mx/og-image.jpg">
+  <meta name="twitter:creator" content="@yorgenmeister">
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#F4E8D5">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/Outfit-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/brand/0.3/tokens.css">
+  <link rel="stylesheet" href="/css/v2.css?v=prensa0211">
+  <link rel="stylesheet" href="/juice/1.2.0/juice.css">
+  <link rel="stylesheet" href="/juice/1.2.0/juice-menu.css">
+  <link rel="stylesheet" href="/css/jz-aa.css">
+  <style>
+    /* v2.css espera el reset del motor de la portada, que aquí no se carga.
+       Sin esto .wrap mide 100% + 2 gutters y corta el texto en celular. */
+    *,*::before,*::after{box-sizing:border-box}
+    .hud{position:fixed;inset:0 0 auto 0;height:72px;z-index:40}
+    .productos{padding:calc(72px + 56px) 0 80px}
+    .productos > .wrap{display:block;max-width:1200px}
+    .productos .sec-head{margin-bottom:48px;max-width:720px}
+    .productos h1{font-size:56px;line-height:60px;margin:0;text-wrap:balance}
+    .productos .lead{font-size:18px;line-height:28px;margin-top:16px}
+    .prods{list-style:none;margin:0;padding:0;display:grid;gap:32px}
+    .prod{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#0A0A0A;color:#FFFFFF;border-radius:20px;overflow:hidden}
+    .prod:nth-child(even) .prod__img{order:2}
+    .prod__img{display:block;aspect-ratio:5/4;background:#0A0A0A;overflow:hidden}
+    .prod__img img{display:block;width:100%;height:100%;object-fit:contain}
+    .prod__img--llena img{object-fit:cover}
+    .prod__txt{padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}
+    .prod h2{font-size:40px;line-height:46px;margin:0;color:#FFFFFF}
+    .prod p{margin:0;font-size:18px;line-height:28px;color:#FFFFFF}
+    .prod .prod__dato{font-size:16px;line-height:24px;color:#B7B3AD}
+    .prod__cta{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;margin-top:8px;border-radius:12px;background:#FF6B35;color:#22211F;font:700 16px/24px Outfit,sans-serif;text-decoration:none}
+    .prod__cta::after{content:"";position:absolute;inset:0}
+    .prod__cta:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
+    .prods__mas{margin:40px 0 0;font-size:18px;line-height:28px;color:#22211F}
+    .prods__mas .prods__liga{display:inline-flex;align-items:center;min-height:44px;color:#22211F;text-decoration:underline;text-underline-offset:4px}
+    .foot{padding-inline:var(--gutter,20px);text-align:center}
+    @media (hover:hover) and (prefers-reduced-motion:no-preference){
+      .prod__img img{transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+      .prod:hover .prod__img img{transform:scale(1.03)}
+    }
+    @media (max-width:860px){
+      .productos{padding:calc(72px + 32px) 0 56px}
+      .productos .sec-head{margin-bottom:32px}
+      .productos h1{font-size:36px;line-height:40px}
+      .prod{grid-template-columns:minmax(0,1fr)}
+      .prod:nth-child(even) .prod__img{order:0}
+      .prod__txt{padding:24px}
+      .prod h2{font-size:28px;line-height:34px}
+      .prod__cta{width:100%;justify-content:center}
+    }
+  </style>
+<script type="application/ld+json" id="productos-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Productos de la marca de Jorge Suárez",
+  "url": "https://jorgesuarez.com.mx/productos/",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Product",
+        "name": "El Diseñador",
+        "url": "https://disenador.jorgesuarez.com.mx/",
+        "description": "Sube tu sitio, post, logo, cápsula o tráiler y recibe qué cambiar, con un ejemplo al lado. La primera auditoría es gratis.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Jorge Suárez"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Product",
+        "name": "GameStory",
+        "url": "https://gamestory.jorgesuarez.com.mx/",
+        "description": "Pegas la liga de Steam, App Store o Play. Te armamos un corte de 20 segundos: el nombre, una jugada, el botón. 19 USD. Si no hay video, no hay cobro.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Jorge Suárez"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "19",
+          "priceCurrency": "USD",
+          "url": "https://gamestory.jorgesuarez.com.mx/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "CheatCode1k",
+        "url": "https://cheatcode1k.jorgesuarez.com.mx/",
+        "description": "Banco en construcción que desarma los 1000 juegos más exitosos de la historia. Hoy tiene 3 ejemplos y lista de espera.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Jorge Suárez"
+        }
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="hud is-scrolled" data-hud data-ground="papel">
+  <a class="hud__brand" href="/" aria-label="JorgeSuarez.com.mx">
+    <span class="js-wordmark" translate="no">JorgeSuarez<span>.com.mx</span></span>
+  </a>
+  <nav class="hud__nav" id="hud-nav" aria-label="Principal" data-i18n data-es-attr-aria-label="Principal" data-en-attr-aria-label="Main">
+    <a data-es="Trayectoria" data-en="Journey" href="/#journey">Trayectoria</a>
+    <a data-es="Amber México" data-en="Amber Mexico" href="/#amber">Amber México</a>
+    <a data-es="Productos" data-en="Products" href="/productos/" aria-current="page">Productos</a>
+    <a data-es="Frameworks" data-en="Frameworks" href="/#frameworks">Frameworks</a>
+    <div class="hud__grp">
+      <button type="button" class="hud__grpbtn" aria-expanded="false" aria-controls="hud-lab"><span data-es="Laboratorio" data-en="Lab">Laboratorio</span><i class="hud__car" aria-hidden="true"></i></button>
+      <div class="hud__sub" id="hud-lab">
+        <a class="hud__subitem" href="https://moki.jorgesuarez.com.mx/" target="_blank" rel="noopener"><span class="hud__subt" data-es="Moki Studio" data-en="Moki Studio">Moki Studio</span><span class="hud__subd" data-es="Agentes de IA hacen juegos de Moki, en público" data-en="AI agents make Moki games, in public">Agentes de IA hacen juegos de Moki, en público</span></a>
+        <a class="hud__subitem" href="/#frameworks"><span class="hud__subt" data-es="Método Moki" data-en="Moki Method">Método Moki</span><span class="hud__subd" data-es="Mi método para hacer juegos con IA" data-en="My method to make games with AI">Mi método para hacer juegos con IA</span></a>
+        <a class="hud__subitem" href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=es" data-i18n data-es-attr-href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=es" data-en-attr-href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=en" referrerpolicy="no-referrer"><span class="hud__subt" data-es="Música" data-en="Music">Música</span><span class="hud__subd" data-es="Hago mi primera rola y tú me dices cómo suena" data-en="I am making my first song and you tell me how it sounds">Hago mi primera rola y tú me dices cómo suena</span></a>
+        <a class="hud__subitem" href="https://gamestory.jorgesuarez.com.mx/" target="_blank" rel="noopener"><span class="hud__subt" data-es="GameStory" data-en="GameStory">GameStory</span><span class="hud__subd" data-es="El video de 20 segundos de tu juego" data-en="The 20-second video of your game">El video de 20 segundos de tu juego</span></a>
+        <a class="hud__subitem" href="https://gamedev.jorgesuarez.com.mx/" target="_blank" rel="noopener"><span class="hud__subt" data-es="Gamedev" data-en="Gamedev">Gamedev</span><span class="hud__subd" data-es="Recursos para game devs de LATAM" data-en="Resources for LATAM game devs">Recursos para game devs de LATAM</span></a>
+        <a class="hud__subitem" href="https://os.jorgesuarez.com.mx/" target="_blank" rel="noopener"><span class="hud__subt" data-es="PapacitoOS" data-en="PapacitoOS">PapacitoOS</span><span class="hud__subd" data-es="El sistema con el que opero mi vida con IA" data-en="The AI system I run my life with">El sistema con el que opero mi vida con IA</span></a>
+      </div>
+    </div>
+    <a data-es="Conecta" data-en="Connect" href="/#contact">Conecta</a>
+  </nav>
+  <div class="hud__right">
+    <div class="lang-switcher" role="group" aria-label="Idioma"><a href="?lang=es" class="es-btn" lang="es">ES</a><span aria-hidden="true">|</span><a href="?lang=en" class="en-btn" lang="en">EN</a></div>
+    <a class="btn btn--primary btn--sm hud__cta" href="https://vip.jorgesuarez.com.mx/" target="_blank" rel="noopener"><span data-es="Acceso al Club" data-en="Club Access">Acceso al Club</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></a>
+    <button class="hud__burger" type="button" aria-expanded="false" aria-controls="hud-nav" aria-label="Menú" data-i18n data-es-attr-aria-label="Menú" data-en-attr-aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="chapter productos" data-theme="papel">
+    <div class="wrap">
+      <header class="sec-head">
+        <h1 class="h2" data-es="Tres herramientas para mejorar tu juego" data-en="Three tools to improve your game">Tres herramientas para mejorar tu juego</h1>
+        <p class="lead" data-es="Revisa tu diseño, consigue el video de tu juego y aprende de los que sí pegaron. Son de mi marca, y la tercera apenas empieza." data-en="Check your design, get your game video and learn from the ones that hit. They are from my own brand, and the third one is just starting.">Revisa tu diseño, consigue el video de tu juego y aprende de los que sí pegaron. Son de mi marca, y la tercera apenas empieza.</p>
+      </header>
+
+      <ul class="prods">
+        <li class="prod">
+          <div class="prod__img"><img src="/productos/img/disenador.webp" width="610" height="600" alt="Una auditoría real: la captura de un sitio con tres cambios marcados" data-i18n data-es-attr-alt="Una auditoría real: la captura de un sitio con tres cambios marcados" data-en-attr-alt="A real audit: a site screenshot with three changes marked"></div>
+          <div class="prod__txt">
+            <h2>El Diseñador</h2>
+            <p data-es="Sube tu sitio, post, logo, cápsula o tráiler y recibe qué cambiar, con un ejemplo al lado." data-en="Upload your site, post, logo, capsule or trailer and get what to change, with an example next to it.">Sube tu sitio, post, logo, cápsula o tráiler y recibe qué cambiar, con un ejemplo al lado.</p>
+            <p class="prod__dato" data-es="La primera auditoría es gratis, sin cuenta ni tarjeta." data-en="The first audit is free, no account or card needed.">La primera auditoría es gratis, sin cuenta ni tarjeta.</p>
+            <a class="prod__cta" href="https://disenador.jorgesuarez.com.mx/"><span data-es="Hacer una auditoría gratis" data-en="Get a free audit">Hacer una auditoría gratis</span></a>
+          </div>
+        </li>
+        <li class="prod">
+          <div class="prod__img"><img src="/productos/img/gamestory.webp" width="556" height="532" alt="Moki arma un video de juego en tres partes: el nombre, una jugada y el botón" data-i18n data-es-attr-alt="Moki arma un video de juego en tres partes: el nombre, una jugada y el botón" data-en-attr-alt="Moki builds a game video in three parts: the name, one play and the button"></div>
+          <div class="prod__txt">
+            <h2>GameStory</h2>
+            <p data-es="Pegas la liga de Steam, App Store o Play y te armamos un video de 20 segundos de tu juego." data-en="Paste your Steam, App Store or Play link and we cut a 20-second video of your game.">Pegas la liga de Steam, App Store o Play y te armamos un video de 20 segundos de tu juego.</p>
+            <p class="prod__dato" data-es="19 USD. Si no hay video, no hay cobro." data-en="19 USD. If there is no video, there is no charge.">19 USD. Si no hay video, no hay cobro.</p>
+            <a class="prod__cta" href="https://gamestory.jorgesuarez.com.mx/"><span data-es="Pedir mi video" data-en="Order my video">Pedir mi video</span></a>
+          </div>
+        </li>
+        <li class="prod">
+          <div class="prod__img prod__img--llena"><img src="/productos/img/cheatcode1k.webp" width="864" height="540" alt="El tablero 3D de CheatCode1k con las piezas de un juego" data-i18n data-es-attr-alt="El tablero 3D de CheatCode1k con las piezas de un juego" data-en-attr-alt="The CheatCode1k 3D board with the pieces of a game"></div>
+          <div class="prod__txt">
+            <h2>CheatCode1k</h2>
+            <p data-es="Vamos a desarmar los 1000 juegos más exitosos de la historia para que copies lo que sí funcionó." data-en="We are taking apart the 1,000 most successful games in history so you can copy what worked.">Vamos a desarmar los 1000 juegos más exitosos de la historia para que copies lo que sí funcionó.</p>
+            <p class="prod__dato" data-es="Hoy hay 3 ejemplos. Deja tu correo ahí y te aviso cuando crezca." data-en="There are 3 examples today. Leave your email there and I will let you know as it grows.">Hoy hay 3 ejemplos. Deja tu correo ahí y te aviso cuando crezca.</p>
+            <a class="prod__cta" href="https://cheatcode1k.jorgesuarez.com.mx/"><span data-es="Ver los 3 ejemplos" data-en="See the 3 examples">Ver los 3 ejemplos</span></a>
+          </div>
+        </li>
+      </ul>
+      <p class="prods__mas"><a class="prods__liga" href="https://productos.jorgesuarez.com.mx/"><span data-es="Ver todo lo que he construido" data-en="See everything I have built">Ver todo lo que he construido</span></a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__love" data-es="Hecho con amor ❤️🎮 por JorgeSuarez.com.mx" data-en="Made with love ❤️🎮 by JorgeSuarez.com.mx">Hecho con amor ❤️🎮 por JorgeSuarez.com.mx</p>
+  <nav class="foot__map" aria-label="Mapa del sitio" data-i18n data-es-attr-aria-label="Mapa del sitio" data-en-attr-aria-label="Site map">
+    <div class="foot__col">
+      <p class="foot__h" data-es="Sitio" data-en="Site">Sitio</p>
+      <ul>
+        <li><a class="foot__link" href="/" data-es="Inicio" data-en="Home">Inicio</a></li>
+        <li><a class="foot__link" href="/#journey" data-es="Trayectoria" data-en="Journey">Trayectoria</a></li>
+        <li><a class="foot__link" href="/#amber" data-es="Amber México" data-en="Amber Mexico">Amber México</a></li>
+        <li><a class="foot__link" href="/productos/" aria-current="page" data-es="Productos" data-en="Products">Productos</a></li>
+        <li><a class="foot__link" href="/#frameworks" data-es="Frameworks" data-en="Frameworks">Frameworks</a></li>
+        <li><a class="foot__link" href="/#contact" data-es="Conecta" data-en="Connect">Conecta</a></li>
+      </ul>
+    </div>
+    <div class="foot__col">
+      <p class="foot__h" data-es="Laboratorio" data-en="Lab">Laboratorio</p>
+      <ul>
+        <li><a class="foot__link" href="https://moki.jorgesuarez.com.mx/" target="_blank" rel="noopener" data-es="Moki Studio" data-en="Moki Studio">Moki Studio</a></li>
+        <li><a class="foot__link" href="/#frameworks" data-es="Método Moki" data-en="Moki Method">Método Moki</a></li>
+        <li><a class="foot__link" href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=es" data-i18n data-es-attr-href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=es" data-en-attr-href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=en" referrerpolicy="no-referrer" data-es="Música" data-en="Music">Música</a></li>
+        <li><a class="foot__link" href="https://gamestory.jorgesuarez.com.mx/" target="_blank" rel="noopener" data-es="GameStory" data-en="GameStory">GameStory</a></li>
+        <li><a class="foot__link" href="https://gamedev.jorgesuarez.com.mx/" target="_blank" rel="noopener" data-es="Gamedev" data-en="Gamedev">Gamedev</a></li>
+        <li><a class="foot__link" href="https://os.jorgesuarez.com.mx/" target="_blank" rel="noopener" data-es="PapacitoOS" data-en="PapacitoOS">PapacitoOS</a></li>
+      </ul>
+    </div>
+    <div class="foot__col">
+      <p class="foot__h" data-es="Comunidad" data-en="Community">Comunidad</p>
+      <ul>
+        <li><a class="foot__link" href="https://vip.jorgesuarez.com.mx/" target="_blank" rel="noopener" data-es="Acceso al Club" data-en="Club Access">Acceso al Club</a></li>
+        <li><a class="foot__link" href="https://jorgesuarez.substack.com/?r=43ucq&amp;utm_campaign=pub-share-checklist" target="_blank" rel="noopener" data-es="Substack y podcast" data-en="Substack and podcast">Substack y podcast</a></li>
+        <li><a class="foot__link" href="https://presskit.jorgesuarez.com.mx/" target="_blank" rel="noopener" data-es="Kit de prensa" data-en="Press kit">Kit de prensa</a></li>
+      </ul>
+    </div>
+    <div class="foot__col">
+      <p class="foot__h" data-es="Redes" data-en="Social">Redes</p>
+      <ul>
+        <li><a class="foot__link" href="https://instagram.com/jorgefsb" target="_blank" rel="noopener" data-es="Instagram" data-en="Instagram">Instagram</a></li>
+        <li><a class="foot__link" href="https://linkedin.com/in/yorgenmeister" target="_blank" rel="noopener" data-es="LinkedIn" data-en="LinkedIn">LinkedIn</a></li>
+        <li><a class="foot__link" href="https://x.com/jorgefsb" target="_blank" rel="noopener" data-es="X" data-en="X">X</a></li>
+      </ul>
+    </div>
+  </nav>
+  <p class="foot__values" data-es="Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego." data-en="Jorge Suárez | © 2026 | Built on our values of Kaizen &amp; Play.">Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego.</p>
+</footer>
+
+<script src="/juice/1.2.0/juice.js" defer></script>
+<script src="/juice/1.2.0/juice-menu.js" defer></script>
+<script src="/js/v2.js?v=i18n1207" defer></script>
+<script src="https://pulso.jorgesuarez.com.mx/pulso.js" defer></script>
+</body>
+</html>
