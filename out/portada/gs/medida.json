@@ -1,0 +1,488 @@
+{
+ "d": {
+  "cortados": [],
+  "pie": 0,
+  "alto": 3654,
+  "ancho": 1440,
+  "perf": {
+   "lcp": 520,
+   "el": "IMG.jz-moki https://gamestory.jorgesuarez.com.mx/moki/08-moki-gamedev-negro.webp",
+   "cls": 0,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "hero",
+    "y": 105,
+    "h": 661,
+    "palabras": 65,
+    "titulo": "El video de tu juego,\nen 20 segundos."
+   },
+   {
+    "t": "SECTION",
+    "id": "ejemplos",
+    "c": "section",
+    "y": 766,
+    "h": 757,
+    "palabras": 87,
+    "titulo": "Dos juegos y cómo abriría su corte."
+   },
+   {
+    "t": "SECTION",
+    "id": "como",
+    "c": "section",
+    "y": 1603,
+    "h": 261,
+    "palabras": 66,
+    "titulo": "De tu tienda a tu próximo post."
+   },
+   {
+    "t": "DIV",
+    "id": "",
+    "c": "order-layout section",
+    "y": 1944,
+    "h": 837,
+    "palabras": 73,
+    "titulo": "Precio"
+   },
+   {
+    "t": "SECTION",
+    "id": "precio",
+    "c": "price-section",
+    "y": 2009,
+    "h": 461,
+    "palabras": 33,
+    "titulo": "Precio"
+   },
+   {
+    "t": "SECTION",
+    "id": "pedir",
+    "c": "order-section",
+    "y": 2009,
+    "h": 772,
+    "palabras": 40,
+    "titulo": "Pedir GameStory"
+   },
+   {
+    "t": "SECTION",
+    "id": "preguntas",
+    "c": "section questions",
+    "y": 2861,
+    "h": 504,
+    "palabras": 34,
+    "titulo": "Antes del corte."
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 3445,
+    "h": 209,
+    "palabras": 25,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    36,
+    "142x32",
+    "GameStory.",
+    "#inicio"
+   ],
+   [
+    30,
+    "58x44",
+    "Ejemplos",
+    "#ejemplos"
+   ],
+   [
+    30,
+    "98x44",
+    "Cómo funciona",
+    "#como"
+   ],
+   [
+    30,
+    "41x44",
+    "Precio",
+    "#precio"
+   ],
+   [
+    30,
+    "120x44",
+    "Pedir un corte ↗",
+    "#pedir"
+   ],
+   [
+    30,
+    "44x44",
+    "ES",
+    ""
+   ],
+   [
+    30,
+    "44x44",
+    "EN",
+    ""
+   ],
+   [
+    506,
+    "211x56",
+    "Pedir un corte ↗",
+    "#pedir"
+   ],
+   [
+    1339,
+    "62x44",
+    "Steam",
+    "https://store.steampowered.com/app/3764970/Mexican_Ninja/"
+   ],
+   [
+    1339,
+    "55x44",
+    "Xbox",
+    "https://www.xbox.com/games/store/mexican-ninja/9png370lktv1"
+   ],
+   [
+    1339,
+    "62x44",
+    "Steam",
+    "https://store.steampowered.com/app/3757660/Station_58/"
+   ],
+   [
+    1455,
+    "130x44",
+    "Vamos a cortarla ↗",
+    "#pedir"
+   ],
+   [
+    2461,
+    "72x48",
+    "16:9",
+    ""
+   ],
+   [
+    2461,
+    "72x48",
+    "9:16",
+    ""
+   ],
+   [
+    2461,
+    "72x48",
+    "1:1",
+    ""
+   ],
+   [
+    2689,
+    "585x56",
+    "Pedir GameStory",
+    ""
+   ],
+   [
+    3478,
+    "144x44",
+    "GameStory .",
+    "#inicio"
+   ],
+   [
+    3546,
+    "55x44",
+    "Brandkit",
+    "https://brandkit.jorgesuarez.com.mx/"
+   ],
+   [
+    3546,
+    "74x44",
+    "Ecosistema",
+    "https://jorgesuarez.com.mx/#ecosystem"
+   ],
+   [
+    3546,
+    "211x44",
+    "luna.vega@jorgesuarez.com.mx",
+    "mailto:luna.vega@jorgesuarez.com.mx"
+   ],
+   [
+    3478,
+    "117x44",
+    "Sonido: no",
+    ""
+   ],
+   [
+    3478,
+    "177x44",
+    "Animación: discreta",
+    ""
+   ],
+   [
+    3538,
+    "137x44",
+    "JorgeSuarez .com.mx",
+    "https://jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 574,
+  "archivos": 19,
+  "pesados": [
+   "201 KB /moki/08-moki-gamedev-negro.webp",
+   "167 KB https://jorgesuarez.com.mx/assets/ext/mexican-ninja.webp",
+   "60 KB https://jorgesuarez.com.mx/assets/ext/station-58.webp",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "29 KB /fonts/Inter-Regular.woff2",
+   "19 KB /",
+   "16 KB /app.css",
+   "14 KB /fonts/Outfit-Bold.woff2",
+   "11 KB /juice/1.0.0/juice.js",
+   "6 KB https://moki.jorgesuarez.com.mx/eco/barra.js",
+   "4 KB /juice/1.0.0/juice.css",
+   "3 KB /juice/1.0.0/juice-menu.js",
+   "3 KB /controles.js",
+   "3 KB /lang.js",
+   "2 KB https://pulso.jorgesuarez.com.mx/pulso.js",
+   "2 KB /app.js",
+   "2 KB /juice/1.0.0/juice-menu.css",
+   "1 KB /brand/0.3/tokens.css"
+  ],
+  "err": []
+ },
+ "m": {
+  "cortados": [],
+  "pie": 0,
+  "alto": 5061,
+  "ancho": 390,
+  "perf": {
+   "lcp": 220,
+   "el": "IMG.jz-moki https://gamestory.jorgesuarez.com.mx/moki/08-moki-gamedev-negro.webp",
+   "cls": 0,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "hero",
+    "y": 113,
+    "h": 793,
+    "palabras": 65,
+    "titulo": "El video de tu juego,\nen 20 segundos."
+   },
+   {
+    "t": "SECTION",
+    "id": "ejemplos",
+    "c": "section",
+    "y": 906,
+    "h": 1149,
+    "palabras": 87,
+    "titulo": "Dos juegos y cómo abriría su corte."
+   },
+   {
+    "t": "SECTION",
+    "id": "como",
+    "c": "section",
+    "y": 2111,
+    "h": 459,
+    "palabras": 66,
+    "titulo": "De tu tienda a tu próximo post."
+   },
+   {
+    "t": "DIV",
+    "id": "",
+    "c": "order-layout section",
+    "y": 2626,
+    "h": 1300,
+    "palabras": 73,
+    "titulo": "Precio"
+   },
+   {
+    "t": "SECTION",
+    "id": "precio",
+    "c": "price-section",
+    "y": 2667,
+    "h": 435,
+    "palabras": 33,
+    "titulo": "Precio"
+   },
+   {
+    "t": "SECTION",
+    "id": "pedir",
+    "c": "order-section",
+    "y": 3150,
+    "h": 776,
+    "palabras": 40,
+    "titulo": "Pedir GameStory"
+   },
+   {
+    "t": "SECTION",
+    "id": "preguntas",
+    "c": "section questions",
+    "y": 3982,
+    "h": 586,
+    "palabras": 34,
+    "titulo": "Antes del corte."
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 4624,
+    "h": 437,
+    "palabras": 24,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    22,
+    "123x32",
+    "GameStory.",
+    "#inicio"
+   ],
+   [
+    60,
+    "69x44",
+    "Ejemplos",
+    "#ejemplos"
+   ],
+   [
+    60,
+    "48x44",
+    "Precio",
+    "#precio"
+   ],
+   [
+    60,
+    "127x44",
+    "Pedir un corte ↗",
+    "#pedir"
+   ],
+   [
+    16,
+    "44x44",
+    "ES",
+    ""
+   ],
+   [
+    16,
+    "44x44",
+    "EN",
+    ""
+   ],
+   [
+    365,
+    "216x56",
+    "Pedir un corte ↗",
+    "#pedir"
+   ],
+   [
+    1450,
+    "62x44",
+    "Steam",
+    "https://store.steampowered.com/app/3764970/Mexican_Ninja/"
+   ],
+   [
+    1450,
+    "55x44",
+    "Xbox",
+    "https://www.xbox.com/games/store/mexican-ninja/9png370lktv1"
+   ],
+   [
+    1810,
+    "62x44",
+    "Steam",
+    "https://store.steampowered.com/app/3757660/Station_58/"
+   ],
+   [
+    1987,
+    "138x44",
+    "Vamos a cortarla ↗",
+    "#pedir"
+   ],
+   [
+    3606,
+    "72x48",
+    "16:9",
+    ""
+   ],
+   [
+    3606,
+    "72x48",
+    "9:16",
+    ""
+   ],
+   [
+    3606,
+    "72x48",
+    "1:1",
+    ""
+   ],
+   [
+    3834,
+    "342x56",
+    "Pedir GameStory",
+    ""
+   ],
+   [
+    4657,
+    "125x44",
+    "GameStory .",
+    "#inicio"
+   ],
+   [
+    4757,
+    "55x44",
+    "Brandkit",
+    "https://brandkit.jorgesuarez.com.mx/"
+   ],
+   [
+    4757,
+    "74x44",
+    "Ecosistema",
+    "https://jorgesuarez.com.mx/#ecosystem"
+   ],
+   [
+    4801,
+    "211x44",
+    "luna.vega@jorgesuarez.com.mx",
+    "mailto:luna.vega@jorgesuarez.com.mx"
+   ],
+   [
+    4869,
+    "179x44",
+    "Sonido y animación",
+    ""
+   ],
+   [
+    4937,
+    "137x44",
+    "JorgeSuarez .com.mx",
+    "https://jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 574,
+  "archivos": 19,
+  "pesados": [
+   "201 KB /moki/08-moki-gamedev-negro.webp",
+   "167 KB https://jorgesuarez.com.mx/assets/ext/mexican-ninja.webp",
+   "60 KB https://jorgesuarez.com.mx/assets/ext/station-58.webp",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "29 KB /fonts/Inter-Regular.woff2",
+   "19 KB /",
+   "16 KB /app.css",
+   "14 KB /fonts/Outfit-Bold.woff2",
+   "11 KB /juice/1.0.0/juice.js",
+   "6 KB https://moki.jorgesuarez.com.mx/eco/barra.js",
+   "4 KB /juice/1.0.0/juice.css",
+   "3 KB /juice/1.0.0/juice-menu.js",
+   "3 KB /controles.js",
+   "3 KB /lang.js",
+   "2 KB https://pulso.jorgesuarez.com.mx/pulso.js",
+   "2 KB /app.js",
+   "2 KB /juice/1.0.0/juice-menu.css",
+   "1 KB /brand/0.3/tokens.css"
+  ],
+  "err": []
+ }
+}
