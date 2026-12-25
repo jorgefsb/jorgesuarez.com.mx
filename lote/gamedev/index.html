@@ -936,7 +936,7 @@ a.home-card {
   font: 700 18px/1 var(--display);
 }
 .rv-route h2 { font-size: clamp(22px, 2.2vw, 28px); letter-spacing: -.02em; color: var(--ink); }
-.rv-route__who { font-size: 15px; line-height: 1.5; color: var(--ink); }
+.rv-route__who { font-size: 16px; line-height: 24px; color: var(--ink); }
 .rv-route ol { list-style: none; margin: 0; padding: 0; display: grid; counter-reset: paso; border-top: 2px dashed rgba(34,33,31,.35); }
 .rv-route li { counter-increment: paso; border-bottom: 2px dashed rgba(34,33,31,.35); }
 .rv-route li a {
@@ -947,8 +947,8 @@ a.home-card {
 .rv-route li a::after { content: "→"; font-size: 18px; transition: transform 160ms var(--ease); }
 .rv-route li a:hover::after, .rv-route li a:focus-visible::after { transform: translateX(4px); }
 .rv-route li a:hover b, .rv-route li a:focus-visible b { text-decoration: underline; text-underline-offset: 4px; }
-.rv-route li b { display: block; font: 700 16px/1.25 var(--display); }
-.rv-route li small { display: block; font-size: 14px; line-height: 1.4; color: var(--ink); opacity: .82; }
+.rv-route li b { display: block; font: 700 16px/24px var(--display); }
+.rv-route li small { display: block; font-size: 14px; line-height: 20px; color: var(--ink); opacity: .82; }
 .rv-route :focus-visible { outline-color: var(--ink); }
 @media (max-width: 980px) {
   .rv-routes__grid { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); max-width: 560px; margin-inline: auto; }
@@ -1172,6 +1172,7 @@ a.home-card {
 #news .inner-card .ia-badge { position: static; align-self: flex-start; }
 
 /* Boletín en la portada y abrir el kit con correo (11-nov-2026) */
+.rv-mail-lugar { position: relative; } /* Moki se asoma por el borde de esta tarjeta */
 .rv-mail {
   display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--sp-6); align-items: center;
   background: var(--surface, #161616); border: 1px solid var(--border); border-radius: var(--r-card, 14px); padding: var(--sp-6);
@@ -1546,7 +1547,7 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
 
   <main id="main">
     <header class="wrap rv-hero">
-      <div class="rv-hero__copy"><span data-moki="arriba" data-moki-id="gamedev-home-hero" style="--moki-r:4%"></span>
+      <div class="rv-hero__copy">
         <p class="eyebrow" data-es="Recursos gratis para gamedevs de LATAM" data-en="Free resources for LATAM game devs">Recursos gratis para gamedevs de LATAM</p>
         <h1 class="hero__title"><span data-es="¿Dónde estás" data-en="Where are you">¿Dónde estás</span> <span class="home-accent" data-es="hoy?" data-en="today?">hoy?</span></h1>
         <p class="lead" data-es="Elige tu ruta. Cada una te deja en el siguiente paso para vivir de hacer videojuegos." data-en="Pick your route. Each one drops you at the next step toward making games for a living.">Elige tu ruta. Cada una te deja en el siguiente paso para vivir de hacer videojuegos.</p>
@@ -1623,6 +1624,7 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
     </section>
 
     <section class="wrap rv-section" id="boletin" aria-labelledby="boletin-title">
+      <div class="rv-mail-lugar"><span data-moki="arriba" data-moki-id="gamedev-home-hero" style="--moki-r:4%"></span>
       <article class="rv-mail">
         <div class="rv-mail__copy">
           <p class="rv-mail__kicker" data-es="Boletín" data-en="Newsletter">Boletín</p>
@@ -1644,6 +1646,7 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
           <p class="rv-mail__note" data-es="En español. Estamos por mandar el primer número. Solo guardamos tu correo y te das de baja cuando quieras." data-en="In Spanish. The first issue is about to go out. We only keep your email and you can unsubscribe anytime.">En español. Estamos por mandar el primer número. Solo guardamos tu correo y te das de baja cuando quieras.</p>
         </div>
       </article>
+      </div>
     </section>
 
     <section class="wrap rv-section" id="kit" aria-labelledby="kit-title">

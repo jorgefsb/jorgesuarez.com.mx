@@ -1059,6 +1059,20 @@ img {
     border: 1px solid #FF6B35;
 }
 
+.landing-hero .hero-title {
+    max-width: 950px;
+    font-size: 36px;
+    line-height: 40px;
+    font-weight: 700;
+}
+
+@media (min-width: 800px) {
+    .landing-hero .hero-title {
+        font-size: 56px;
+        line-height: 60px;
+    }
+}
+
 .hero-lead {
     font-size: 1.05rem;
     max-width: 750px;
@@ -1668,23 +1682,23 @@ footer.papacito-footer {
 
 /* Animation Classes */
 .animate-fade-in {
-    animation: fadeIn 0.5s ease forwards;
+    animation: fadeIn 0.5s ease both;
 }
 
 .animate-fade-in-up {
-    animation: fadeInUp 0.5s ease forwards;
+    animation: fadeInUp 0.5s ease both;
 }
 
 .animate-fade-in-down {
-    animation: fadeInDown 0.5s ease forwards;
+    animation: fadeInDown 0.5s ease both;
 }
 
 .animate-slide-in-left {
-    animation: slideInLeft 0.5s ease forwards;
+    animation: slideInLeft 0.5s ease both;
 }
 
 .animate-slide-in-right {
-    animation: slideInRight 0.5s ease forwards;
+    animation: slideInRight 0.5s ease both;
 }
 
 .animate-scale-in {
@@ -1702,32 +1716,26 @@ footer.papacito-footer {
 /* Staggered Animation Delays */
 .stagger-1 {
     animation-delay: 0.1s;
-    opacity: 0;
 }
 
 .stagger-2 {
     animation-delay: 0.2s;
-    opacity: 0;
 }
 
 .stagger-3 {
     animation-delay: 0.3s;
-    opacity: 0;
 }
 
 .stagger-4 {
     animation-delay: 0.4s;
-    opacity: 0;
 }
 
 .stagger-5 {
     animation-delay: 0.5s;
-    opacity: 0;
 }
 
 .stagger-6 {
     animation-delay: 0.6s;
-    opacity: 0;
 }
 
 /* Page Transitions */
@@ -4047,7 +4055,7 @@ class MPBApp {
             .single();
 
         if (profile && profile.dna_content) {
-            // Usuario con DNA guardado
+            // Usuario con Master Prompt guardado
             this.showLanding(); // O dashboard
         } else {
             this.showLanding();
@@ -4060,13 +4068,13 @@ class MPBApp {
                 <div class="animate-fade-in-up">
                     <div style="font-size: 4rem; margin-bottom: 24px;">⚡</div>
                     <h1 class="mb-4"><span data-lang="es">Acceso VIP</span><span data-lang="en" hidden>VIP Access</span></h1>
-                    <p class="text-secondary mb-12"><span data-lang="es">Ingresa tu email para guardar tu DNA Digital y recibir actualizaciones exclusivas.</span><span data-lang="en" hidden>Enter your email to save your Digital DNA and get exclusive updates.</span></p>
+                    <p class="text-secondary mb-12"><span data-lang="es">Deja tu correo para guardar tu Master Prompt y recibir novedades.</span><span data-lang="en" hidden>Leave your email to save your Master Prompt and get updates.</span></p>
                     
                     <div class="flex flex-col gap-4" style="max-width: 400px; margin: 0 auto;">
                         <input type="email" class="input" id="vip-email" placeholder="tu@email.com" data-placeholder-es="tu@email.com" data-placeholder-en="you@email.com" style="padding: 16px 20px; font-size: 1.1rem; text-align: center; border-radius: 12px;">
                         <div id="vip-error" class="jz-err" role="status" aria-live="polite" style="color: var(--brand-accent, #FF6B35); font-size: 0.9rem; display: none;"></div>
                         <button class="btn btn-cta btn-lg w-full jz-antic" id="vip-submit" type="button" data-jz="jz-tap" style="padding: 16px; font-size: 1.1rem;">
-                            <span data-lang="es">🚀 Crear mi DNA Digital</span><span data-lang="en" hidden>🚀 Create my Digital DNA</span>
+                            <span data-lang="es">Crear mi Master Prompt</span><span data-lang="en" hidden>Create my Master Prompt</span>
                         </button>
                         <button class="btn btn-sm mt-4" id="back-from-login" style="background: transparent; opacity: 0.6;"><span data-lang="es">← Volver al inicio</span><span data-lang="en" hidden>← Back to home</span></button>
                     </div>
@@ -4132,20 +4140,20 @@ class MPBApp {
                         </span>
                     </div>
                     
-                    <h1 class="animate-fade-in-up stagger-2 mb-4" style="max-width: 950px; line-height: 1.1; font-size: clamp(2.25rem, 6vw, 4.2rem); font-weight: 700;">
+                    <h1 class="hero-title animate-fade-in-up stagger-2 mb-4">
                         <span data-lang="es">No más chats vacíos. <br> Tu IA por fin <span class="text-gradient">te conoce.</span></span>
                         <span data-lang="en" hidden>No more empty chats. <br> Your AI finally <span class="text-gradient">knows you.</span></span>
                     </h1>
                     
                     <p class="hero-lead animate-fade-in-up stagger-3 mb-10">
-                        <span data-lang="es">Diseña tu <strong>Master Prompt</strong> en minutos. Un motor de identidad digital que inyecta tu DNA profesional en cada sesión de ChatGPT, Claude o Gemini.</span>
-                        <span data-lang="en" hidden>Design your <strong>Master Prompt</strong> in minutes. A digital identity engine that injects your professional DNA into every ChatGPT, Claude or Gemini session.</span>
+                        <span data-lang="es">Contestas una sola vez unas preguntas sobre ti y te llevas tu Master Prompt: un texto que pegas en ChatGPT, Claude o Gemini para que ya sepa quién eres, qué haces y cómo te gusta que te respondan.</span>
+                        <span data-lang="en" hidden>Answer a few questions about yourself once and get your Master Prompt: a text you paste into ChatGPT, Claude or Gemini so it already knows who you are, what you do and how you like your answers.</span>
                     </p>
                     
                     <div class="hero-cta-row animate-fade-in-up stagger-4 mb-8">
-                        <button class="btn btn-cta btn-lg jz-antic" id="start-btn" type="button" data-jz="jz-tap" style="padding: 20px 48px; font-size: 1.3rem;">
-                            <span data-lang="es">⚡ Crear mi DNA Digital Gratis</span>
-                            <span data-lang="en" hidden>⚡ Create my Digital DNA for free</span>
+                        <button class="btn btn-cta btn-lg jz-antic" id="start-btn" type="button" data-jz="jz-tap" style="padding: 20px 24px; font-size: 1.25rem;">
+                            <span data-lang="es">Crear mi Master Prompt gratis</span>
+                            <span data-lang="en" hidden>Create my free Master Prompt</span>
                         </button>
                     </div>
 
@@ -4167,16 +4175,16 @@ class MPBApp {
                                 <div style="width: 12px; height: 12px; border-radius: 50%; background: var(--brand-border, #8A7E70);"></div>
                                 <div style="width: 12px; height: 12px; border-radius: 50%; background: var(--brand-accent, #FF6B35);"></div>
                                 <div style="width: 12px; height: 12px; border-radius: 50%; background: var(--brand-text-muted, #B7B3AD);"></div>
-                                <span style="margin-left: 10px; font-size: 0.75rem; color: var(--color-text-tertiary); font-family: var(--brand-font-body, Inter, sans-serif);"><span data-lang="es">mi_identidad_profesional.md</span><span data-lang="en" hidden>my_professional_identity.md</span></span>
+                                <span style="margin-left: 10px; font-size: 0.75rem; color: var(--color-text-tertiary); font-family: var(--brand-font-body, Inter, sans-serif);"><span data-lang="es">mi_master_prompt.md · ejemplo</span><span data-lang="en" hidden>my_master_prompt.md · example</span></span>
                             </div>
                             <div style="font-family: var(--brand-font-body, Inter, sans-serif); font-size: 0.9rem; line-height: 1.8;">
-                                <span style="color: var(--color-accent-primary);"><span data-lang="es"># MI ARQUITECTURA MENTAL</span><span data-lang="en" hidden># MY MENTAL ARCHITECTURE</span></span><br>
-                                <span style="color: var(--color-text-secondary);"><span data-lang="es">Actúa como un CTO orientado a escalabilidad y seguridad.</span><span data-lang="en" hidden>Act like a CTO focused on scalability and security.</span></span><br>
-                                <span style="color: var(--color-accent-primary);"><span data-lang="es"># PREFERENCIAS DE COMUNICACIÓN</span><span data-lang="en" hidden># COMMUNICATION PREFERENCES</span></span><br>
-                                <span style="color: var(--color-text-secondary);"><span data-lang="es">Tono directo, técnico, sin introducciones ni despedidas.</span><span data-lang="en" hidden>Direct, technical tone, no intros or sign-offs.</span></span><br>
-                                <span style="color: var(--color-accent-primary);"><span data-lang="es"># REGLAS DE EJECUCIÓN</span><span data-lang="en" hidden># EXECUTION RULES</span></span><br>
-                                <span style="color: var(--color-text-secondary);"><span data-lang="es">1. Si el código no tiene tests unitarios, no lo entregues.</span><span data-lang="en" hidden>1. If the code has no unit tests, don't ship it.</span></span><br>
-                                <span style="color: var(--color-text-secondary);"><span data-lang="es">2. Optimiza para legibilidad por encima de complejidad.</span><span data-lang="en" hidden>2. Optimize for readability over complexity.</span></span>
+                                <span style="color: var(--color-accent-primary);"><span data-lang="es"># Quién soy</span><span data-lang="en" hidden># Who I am</span></span><br>
+                                <span style="color: var(--color-text-secondary);"><span data-lang="es">Coordino eventos. Todo el día trato con clientes y proveedores.</span><span data-lang="en" hidden>I run events. I deal with clients and vendors all day.</span></span><br>
+                                <span style="color: var(--color-accent-primary);"><span data-lang="es"># Cómo quiero que me respondas</span><span data-lang="en" hidden># How I want you to answer</span></span><br>
+                                <span style="color: var(--color-text-secondary);"><span data-lang="es">Corto, de tú y sin rodeos. Primero la respuesta, luego el porqué.</span><span data-lang="en" hidden>Short and friendly. The answer first, then the reason.</span></span><br>
+                                <span style="color: var(--color-accent-primary);"><span data-lang="es"># Mis reglas</span><span data-lang="en" hidden># My rules</span></span><br>
+                                <span style="color: var(--color-text-secondary);"><span data-lang="es">Siempre: ponme los pendientes en una lista con fecha.</span><span data-lang="en" hidden>Always: put my to-dos in a list with dates.</span></span><br>
+                                <span style="color: var(--color-text-secondary);"><span data-lang="es">Nunca: inventes precios. Si te falta un dato, pregúntame.</span><span data-lang="en" hidden>Never: make up prices. If something is missing, ask me.</span></span>
                             </div>
                             <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 60px; background: linear-gradient(transparent, #0A0A0A); border-radius: 0 0 20px 20px;"></div>
                         </div>
@@ -4214,11 +4222,11 @@ class MPBApp {
                         </div>
                         <div class="card animate-slide-in-right" style="flex: 1; min-width: 0; background: var(--brand-background, #0A0A0A); padding: 32px;">
                             <div style="font-family: var(--brand-font-body, Inter, sans-serif); font-size: 0.9rem;">
-                                <div class="mb-4" style="color: var(--color-text-tertiary); border-bottom: 1px solid var(--brand-border, #8A7E70); padding-bottom: 8px;"><span data-lang="es">CASO REAL: SIN MASTER PROMPT</span><span data-lang="en" hidden>REAL CASE: NO MASTER PROMPT</span></div>
-                                <div class="mb-2" style="color: var(--color-accent-primary);"><span data-lang="es">&gt; Tú: Necesito el esquema de...</span><span data-lang="en" hidden>&gt; You: I need the schema for...</span></div>
-                                <div class="mb-4" style="opacity: 0.85;"><span data-lang="es">AI: Claro, aquí tienes un ejemplo genérico usando bibliotecas que no usas...</span><span data-lang="en" hidden>AI: Sure, here's a generic example using libraries you don't use...</span></div>
-                                <div class="mb-2" style="color: var(--color-accent-primary);"><span data-lang="es">&gt;&gt; Tú: No, recuerda que uso SQL y preferimos...</span><span data-lang="en" hidden>&gt;&gt; You: No, remember I use SQL and we prefer...</span></div>
-                                <div style="color: var(--brand-accent, #FF6B35); font-weight: 700;"><span data-lang="es">[TIEMPO PERDIDO: 8 MINUTOS]</span><span data-lang="en" hidden>[TIME LOST: 8 MINUTES]</span></div>
+                                <div class="mb-4" style="color: var(--color-text-tertiary); border-bottom: 1px solid var(--brand-border, #8A7E70); padding-bottom: 8px;"><span data-lang="es">Ejemplo sin Master Prompt</span><span data-lang="en" hidden>Example without a Master Prompt</span></div>
+                                <div class="mb-2" style="color: var(--color-accent-primary);"><span data-lang="es">Tú: Avísale a un cliente que la entrega se atrasa dos días.</span><span data-lang="en" hidden>You: Tell a client the delivery is two days late.</span></div>
+                                <div class="mb-4" style="opacity: 0.85;"><span data-lang="es">IA: Estimado cliente: por medio de la presente le informamos...</span><span data-lang="en" hidden>AI: Dear valued customer, we regret to inform you...</span></div>
+                                <div class="mb-2" style="color: var(--color-accent-primary);"><span data-lang="es">Tú: No, a mis clientes les hablo de tú y les escribo corto...</span><span data-lang="en" hidden>You: No, I keep it short and casual with my clients...</span></div>
+                                <div style="color: var(--brand-accent, #FF6B35); font-weight: 700;"><span data-lang="es">Y otra vez a explicarle, en cada chat nuevo.</span><span data-lang="en" hidden>And you explain it again in every new chat.</span></div>
                             </div>
                         </div>
                     </div>
@@ -4227,25 +4235,25 @@ class MPBApp {
                 <!-- How: PROCESS -->
                 <section class="container" style="padding: 80px 20px;">
                     <div class="text-center mb-16">
-                        <h2 style="font-size: 2.5rem; margin-bottom: 20px;"><span data-lang="es">Diseña tu DNA en 3 pasos</span><span data-lang="en" hidden>Design your DNA in 3 steps</span></h2>
-                        <p style="color: var(--color-text-secondary); font-size: 1.2rem;"><span data-lang="es">Un proceso quirúrgico para extraer tu valor profesional.</span><span data-lang="en" hidden>A precise process to extract your professional value.</span></p>
+                        <h2 style="font-size: 2.5rem; margin-bottom: 20px;"><span data-lang="es">Tu Master Prompt en 3 pasos</span><span data-lang="en" hidden>Your Master Prompt in 3 steps</span></h2>
+                        <p style="color: var(--color-text-secondary); font-size: 1.2rem;"><span data-lang="es">Contestas, pones tus reglas y lo copias.</span><span data-lang="en" hidden>You answer, set your rules and copy it.</span></p>
                     </div>
 
                     <div class="features-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px;">
                         <div class="card animate-fade-in-up stagger-1" style="padding: 40px; border-radius: 24px;">
-                            <div style="font-size: 0.8rem; color: var(--color-accent-primary); font-weight: 700; margin-bottom: 16px;"><span data-lang="es">PASO 01</span><span data-lang="en" hidden>STEP 01</span></div>
-                            <h4 style="font-size: 1.5rem; margin-bottom: 12px;"><span data-lang="es">Extracción de Contexto</span><span data-lang="en" hidden>Context extraction</span></h4>
-                            <p style="color: var(--color-text-secondary); line-height: 1.6;"><span data-lang="es">Define quién eres: roles, stack, industria y manías. Lo que te hace único en tu trabajo.</span><span data-lang="en" hidden>Define who you are: roles, stack, industry and quirks. What makes you unique at work.</span></p>
+                            <div style="font-size: 0.8rem; color: var(--color-accent-primary); font-weight: 700; margin-bottom: 16px;"><span data-lang="es">Paso 1</span><span data-lang="en" hidden>Step 1</span></div>
+                            <h4 style="font-size: 1.5rem; margin-bottom: 12px;"><span data-lang="es">Cuentas quién eres</span><span data-lang="en" hidden>Say who you are</span></h4>
+                            <p style="color: var(--color-text-secondary); line-height: 1.6;"><span data-lang="es">Tu puesto, tu industria, las herramientas que usas y tus manías al trabajar.</span><span data-lang="en" hidden>Your role, your industry, the tools you use and your quirks at work.</span></p>
                         </div>
                         <div class="card animate-fade-in-up stagger-2" style="padding: 40px; border-radius: 24px;">
-                            <div style="font-size: 0.8rem; color: var(--color-accent-primary); font-weight: 700; margin-bottom: 16px;"><span data-lang="es">PASO 02</span><span data-lang="en" hidden>STEP 02</span></div>
-                            <h4 style="font-size: 1.5rem; margin-bottom: 12px;"><span data-lang="es">Reglas de Ejecución</span><span data-lang="en" hidden>Execution rules</span></h4>
-                            <p style="color: var(--color-text-secondary); line-height: 1.6;"><span data-lang="es">Establece tus "Siempre" y "Nunca". Dicta cómo debe comportarse tu IA en cada respuesta.</span><span data-lang="en" hidden>Set your "Always" and "Never". Tell your AI how to behave in every answer.</span></p>
+                            <div style="font-size: 0.8rem; color: var(--color-accent-primary); font-weight: 700; margin-bottom: 16px;"><span data-lang="es">Paso 2</span><span data-lang="en" hidden>Step 2</span></div>
+                            <h4 style="font-size: 1.5rem; margin-bottom: 12px;"><span data-lang="es">Pones tus reglas</span><span data-lang="en" hidden>Set your rules</span></h4>
+                            <p style="color: var(--color-text-secondary); line-height: 1.6;"><span data-lang="es">Qué quieres que haga siempre y qué no quieres que haga nunca.</span><span data-lang="en" hidden>What it should always do and what it should never do.</span></p>
                         </div>
                         <div class="card animate-fade-in-up stagger-3" style="padding: 40px; border-radius: 24px;">
-                            <div style="font-size: 0.8rem; color: var(--color-accent-primary); font-weight: 700; margin-bottom: 16px;"><span data-lang="es">PASO 03</span><span data-lang="en" hidden>STEP 03</span></div>
-                            <h4 style="font-size: 1.5rem; margin-bottom: 12px;"><span data-lang="es">Exportación Vital</span><span data-lang="en" hidden>Vital export</span></h4>
-                            <p style="color: var(--color-text-secondary); line-height: 1.6;"><span data-lang="es">Copia tu DNA Digital y pégalo en tus Custom Instructions o System Prompts. Listo para siempre.</span><span data-lang="en" hidden>Copy your Digital DNA and paste it into Custom Instructions or System Prompts. Ready for good.</span></p>
+                            <div style="font-size: 0.8rem; color: var(--color-accent-primary); font-weight: 700; margin-bottom: 16px;"><span data-lang="es">Paso 3</span><span data-lang="en" hidden>Step 3</span></div>
+                            <h4 style="font-size: 1.5rem; margin-bottom: 12px;"><span data-lang="es">Lo copias y lo pegas</span><span data-lang="en" hidden>Copy and paste it</span></h4>
+                            <p style="color: var(--color-text-secondary); line-height: 1.6;"><span data-lang="es">Va en las instrucciones personalizadas de tu IA. Cuando algo cambie, lo editas y lo vuelves a pegar.</span><span data-lang="en" hidden>It goes in the custom instructions of your AI. When something changes, edit it and paste it again.</span></p>
                         </div>
                     </div>
                 </section>
@@ -4299,7 +4307,7 @@ class MPBApp {
                 <!-- CTA Final -->
                 <section class="container text-center" style="padding: 100px 20px;">
                     <h2 style="font-size: 2.8rem; margin-bottom: 24px; font-weight: 700;"><span data-lang="es">Toma el control de tu <br> relación con la IA.</span><span data-lang="en" hidden>Take control of your <br> relationship with AI.</span></h2>
-                    <p style="color: var(--color-text-secondary); font-size: 1.25rem; max-width: 600px; margin: 0 auto 40px;"><span data-lang="es">No permitas que la IA olvide quién eres hoy. Construye tu DNA Digital ahora.</span><span data-lang="en" hidden>Do not let AI forget who you are today. Build your Digital DNA now.</span></p>
+                    <p style="color: var(--color-text-secondary); font-size: 1.25rem; max-width: 600px; margin: 0 auto 40px;"><span data-lang="es">Contéstalo una vez y deja de empezar de cero en cada chat.</span><span data-lang="en" hidden>Answer once and stop starting from zero in every chat.</span></p>
                     <button class="btn btn-cta btn-lg jz-antic" id="start-btn-2" type="button" data-jz="jz-tap" style="padding: 24px 60px; font-size: 1.4rem; border-radius: 20px;">
                         <span data-lang="es">Comenzar Gratis</span><span data-lang="en" hidden>Start for free</span>
                     </button>
