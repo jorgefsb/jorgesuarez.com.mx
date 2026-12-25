@@ -1,0 +1,37 @@
+# Jorge Suárez
+
+> Veterano de videojuegos y emprendedor, con más de 20 años en la industria. General Manager de Amber México, estudio de videojuegos en Guadalajara que trabaja para publishers de todo el mundo. Fundador de KaraOkulta y de Sparkplug Technologies.
+
+Sitio personal en español e inglés. Todo lo que sigue sale del propio sitio.
+
+## Páginas principales
+
+- [Inicio](https://jorgesuarez.com.mx/): trayectoria, Amber México, productos, frameworks y preguntas frecuentes.
+- [Productos](https://jorgesuarez.com.mx/productos/): CheatCode1k, El Diseñador y GameStory.
+- [Preguntas frecuentes](https://jorgesuarez.com.mx/#preguntas): quién es Jorge, Amber México, UETC, Sparkplug, GameStory y el Método Moki.
+- [Kit de prensa](https://presskit.jorgesuarez.com.mx/): fotos, bio y datos para medios.
+
+## Productos
+
+- [GameStory](https://gamestory.jorgesuarez.com.mx/): pegas la liga de Steam, App Store o Play y recibes un video de 20 segundos de tu juego. 19 USD. Si no hay video, no hay cobro.
+- [CheatCode1k](https://cheatcode1k.jorgesuarez.com.mx/): lista de 1000 juegos que sí pegaron, para buscar por nombre y filtrar por plataforma o década. El análisis a fondo de cada juego viene en camino.
+- [El Diseñador](https://disenador.jorgesuarez.com.mx/): auditoría de diseño contra 12 reglas de gusto. Una auditoría gratis, luego 100 MXN por uso o 100 MXN al mes.
+
+## Proyectos y empresas
+
+- [Amber México](https://jorgesuarez.com.mx/#amber): estudio que creció de 20 a 200+ artesanos tras la adquisición de KaraOkulta por Amber.
+- [Sparkplug Technologies](https://jorgesuarez.com.mx/#vehicles): suscripción de servicios creativos (software, arte AAA y VFX).
+- UETC (U-Echo Training Center): centro de entrenamiento en Unreal Engine, el único autorizado por Epic Games en México.
+- [Moki Studio](https://moki.jorgesuarez.com.mx/): agentes de IA hacen juegos de Moki, en público.
+- [Gamedev](https://gamedev.jorgesuarez.com.mx/): plantillas, guías, empleos y herramientas gratis para hacer carrera en videojuegos en Latinoamérica.
+- [PapacitoOS](https://os.jorgesuarez.com.mx/): el sistema con el que Jorge opera su vida con IA.
+- [El Motor](https://www.youtube.com/@jorgefsb): canal para quien hace videojuegos.
+
+## Perfiles
+
+- [LinkedIn](https://linkedin.com/in/yorgenmeister)
+- [X](https://x.com/jorgefsb)
+- [Instagram](https://instagram.com/jorgefsb)
+- [YouTube](https://www.youtube.com/@jorgefsb)
+- [Substack y podcast](https://jorgesuarez.substack.com/)
+- [GitHub](https://github.com/jorgefsb)

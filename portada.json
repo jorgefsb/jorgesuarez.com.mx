@@ -1,1 +1,21 @@
-[{"id":"hoy","url":"https://jorgesuarez.com.mx"}]
+[
+ {
+  "id": "fallas",
+  "dir": "portada",
+  "como": "https://jorgesuarez.com.mx"
+ },
+ {
+  "id": "fallas-360-en",
+  "dir": "portada",
+  "como": "https://jorgesuarez.com.mx",
+  "path": "/?lang=en",
+  "cel": 360,
+  "ch": 700,
+  "dw": 1280,
+  "dh": 720,
+  "rapido": true,
+  "abrem": [
+   ".hud__burger"
+  ]
+ }
+]
