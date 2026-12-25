@@ -1,1 +1,6 @@
-[{"id": "tala2", "url": "https://talacha.jorgesuarez.com.mx", "path": "/", "rapido": true}]
+[{"id": "f-mpb", "url": "https://mpb.jorgesuarez.com.mx", "path": "/", "rapido": true, "abred": [".jz-lvl"], "solo": "d"},
+{"id": "f-cheat", "url": "https://cheatcode1k.jorgesuarez.com.mx", "path": "/", "rapido": true, "abred": [".jz-lvl"]},
+{"id": "f-rec", "url": "https://cheatcode1k.jorgesuarez.com.mx", "path": "/recorrido.html", "rapido": true, "solo": "m"},
+{"id": "f-gs", "url": "https://gamestory.jorgesuarez.com.mx", "path": "/", "rapido": true},
+{"id": "f-muro", "url": "https://muro.jorgesuarez.com.mx", "path": "/", "rapido": true},
+{"id": "f-murotv", "url": "https://muro.jorgesuarez.com.mx", "path": "/?tv=1", "rapido": true, "solo": "d"}]
