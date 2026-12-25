@@ -51,10 +51,11 @@
     .productos h1{font-size:56px;line-height:60px;margin:0;text-wrap:balance}
     .productos .lead{font-size:18px;line-height:28px;margin-top:16px}
     .prods{list-style:none;margin:0;padding:0;display:grid;gap:32px}
-    .prod{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:#0A0A0A;color:#FFFFFF;border-radius:20px;overflow:hidden}
+    .prod{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#0A0A0A;color:#FFFFFF;border-radius:20px;overflow:hidden}
     .prod:nth-child(even) .prod__img{order:2}
-    .prod__img{display:block;aspect-ratio:16/10;background:#0A0A0A;overflow:hidden}
-    .prod__img img{display:block;width:100%;height:100%;object-fit:cover}
+    .prod__img{display:block;aspect-ratio:5/4;background:#0A0A0A;overflow:hidden}
+    .prod__img img{display:block;width:100%;height:100%;object-fit:contain}
+    .prod__img--llena img{object-fit:cover}
     .prod__txt{padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}
     .prod h2{font-size:40px;line-height:46px;margin:0;color:#FFFFFF}
     .prod p{margin:0;font-size:18px;line-height:28px;color:#FFFFFF}
@@ -63,7 +64,8 @@
     .prod__cta::after{content:"";position:absolute;inset:0}
     .prod__cta:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
     .prods__mas{margin:40px 0 0;font-size:18px;line-height:28px;color:#22211F}
-    .prods__mas a{display:inline-flex;align-items:center;min-height:44px;color:#22211F;text-underline-offset:4px}
+    .prods__mas .prods__liga{display:inline-flex;align-items:center;min-height:44px;color:#22211F;text-decoration:underline;text-underline-offset:4px}
+    .foot{padding-inline:var(--gutter,20px);text-align:center}
     @media (hover:hover) and (prefers-reduced-motion:no-preference){
       .prod__img img{transition:transform .32s cubic-bezier(.2,.8,.2,1)}
       .prod:hover .prod__img img{transform:scale(1.03)}
@@ -196,7 +198,7 @@
           </div>
         </li>
         <li class="prod">
-          <div class="prod__img"><img src="/productos/img/cheatcode1k.webp" width="960" height="600" alt="El tablero 3D de CheatCode1k con las piezas de un juego" data-i18n data-es-attr-alt="El tablero 3D de CheatCode1k con las piezas de un juego" data-en-attr-alt="The CheatCode1k 3D board with the pieces of a game"></div>
+          <div class="prod__img prod__img--llena"><img src="/productos/img/cheatcode1k.webp" width="864" height="540" alt="El tablero 3D de CheatCode1k con las piezas de un juego" data-i18n data-es-attr-alt="El tablero 3D de CheatCode1k con las piezas de un juego" data-en-attr-alt="The CheatCode1k 3D board with the pieces of a game"></div>
           <div class="prod__txt">
             <h2>CheatCode1k</h2>
             <p data-es="Los 1000 juegos más exitosos de la historia, desarmados para que copies lo que sí funcionó." data-en="The 1,000 most successful games in history, taken apart so you can copy what worked.">Los 1000 juegos más exitosos de la historia, desarmados para que copies lo que sí funcionó.</p>
@@ -205,7 +207,7 @@
           </div>
         </li>
       </ul>
-      <p class="prods__mas"><a href="https://productos.jorgesuarez.com.mx/"><span data-es="Ver todo lo que he construido" data-en="See everything I have built">Ver todo lo que he construido</span></a></p>
+      <p class="prods__mas"><a class="prods__liga" href="https://productos.jorgesuarez.com.mx/"><span data-es="Ver todo lo que he construido" data-en="See everything I have built">Ver todo lo que he construido</span></a></p>
     </div>
   </section>
 </main>
