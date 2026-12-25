@@ -41,12 +41,42 @@
   <link rel="stylesheet" href="/juice/1.2.0/juice-menu.css">
   <link rel="stylesheet" href="/css/jz-aa.css">
   <style>
+    /* v2.css espera el reset del motor de la portada, que aquí no se carga.
+       Sin esto .wrap mide 100% + 2 gutters y corta el texto en celular. */
+    *,*::before,*::after{box-sizing:border-box}
     .hud{position:fixed;inset:0 0 auto 0;height:72px;z-index:40}
-    .productos{padding: calc(72px + var(--sp-8, 64px)) 0 var(--sp-9, 80px);}
-    .productos > .wrap{display:block;max-width:760px;}
-    .productos .sec-head{margin-bottom:var(--sp-7, 40px);}
-    @media (prefers-reduced-motion: reduce){
-      .row{transition:none;}
+    .productos{padding:calc(72px + 56px) 0 80px}
+    .productos > .wrap{display:block;max-width:1200px}
+    .productos .sec-head{margin-bottom:48px;max-width:720px}
+    .productos h1{font-size:56px;line-height:60px;margin:0;text-wrap:balance}
+    .productos .lead{font-size:18px;line-height:28px;margin-top:16px}
+    .prods{list-style:none;margin:0;padding:0;display:grid;gap:32px}
+    .prod{position:relative;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:#0A0A0A;color:#FFFFFF;border-radius:20px;overflow:hidden}
+    .prod:nth-child(even) .prod__img{order:2}
+    .prod__img{display:block;aspect-ratio:16/10;background:#0A0A0A;overflow:hidden}
+    .prod__img img{display:block;width:100%;height:100%;object-fit:cover}
+    .prod__txt{padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}
+    .prod h2{font-size:40px;line-height:46px;margin:0;color:#FFFFFF}
+    .prod p{margin:0;font-size:18px;line-height:28px;color:#FFFFFF}
+    .prod .prod__dato{font-size:16px;line-height:24px;color:#B7B3AD}
+    .prod__cta{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;margin-top:8px;border-radius:12px;background:#FF6B35;color:#22211F;font:700 16px/24px Outfit,sans-serif;text-decoration:none}
+    .prod__cta::after{content:"";position:absolute;inset:0}
+    .prod__cta:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
+    .prods__mas{margin:40px 0 0;font-size:18px;line-height:28px;color:#22211F}
+    .prods__mas a{display:inline-flex;align-items:center;min-height:44px;color:#22211F;text-underline-offset:4px}
+    @media (hover:hover) and (prefers-reduced-motion:no-preference){
+      .prod__img img{transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+      .prod:hover .prod__img img{transform:scale(1.03)}
+    }
+    @media (max-width:860px){
+      .productos{padding:calc(72px + 32px) 0 56px}
+      .productos .sec-head{margin-bottom:32px}
+      .productos h1{font-size:36px;line-height:40px}
+      .prod{grid-template-columns:minmax(0,1fr)}
+      .prod:nth-child(even) .prod__img{order:0}
+      .prod__txt{padding:24px}
+      .prod h2{font-size:28px;line-height:34px}
+      .prod__cta{width:100%;justify-content:center}
     }
   </style>
 <script type="application/ld+json" id="productos-schema">
@@ -62,9 +92,9 @@
       "position": 1,
       "item": {
         "@type": "Product",
-        "name": "CheatCode1k",
-        "url": "https://cheatcode1k.jorgesuarez.com.mx/",
-        "description": "Los 1000 juegos más exitosos de la historia, desarmados para creadoras, estudios y agentes de IA.",
+        "name": "El Diseñador",
+        "url": "https://disenador.jorgesuarez.com.mx/",
+        "description": "Sube tu sitio, post, logo, cápsula o tráiler y recibe qué cambiar, con un ejemplo al lado. La primera auditoría es gratis.",
         "brand": {
           "@type": "Brand",
           "name": "Jorge Suárez"
@@ -74,36 +104,6 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "item": {
-        "@type": "Product",
-        "name": "El Diseñador",
-        "url": "https://disenador.jorgesuarez.com.mx/",
-        "description": "Auditoría de diseño contra 12 reglas de gusto. Sitio, logo, cápsula, gameplay o tráiler. Una auditoría gratis en la página para que veas el formato. Luego 100 MXN por uso, o 100 MXN al mes.",
-        "brand": {
-          "@type": "Brand",
-          "name": "Jorge Suárez"
-        },
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "Auditoría por uso",
-            "price": "100",
-            "priceCurrency": "MXN",
-            "url": "https://disenador.jorgesuarez.com.mx/"
-          },
-          {
-            "@type": "Offer",
-            "name": "Suscripción mensual",
-            "price": "100",
-            "priceCurrency": "MXN",
-            "url": "https://disenador.jorgesuarez.com.mx/"
-          }
-        ]
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
       "item": {
         "@type": "Product",
         "name": "GameStory",
@@ -118,6 +118,20 @@
           "price": "19",
           "priceCurrency": "USD",
           "url": "https://gamestory.jorgesuarez.com.mx/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "CheatCode1k",
+        "url": "https://cheatcode1k.jorgesuarez.com.mx/",
+        "description": "Los 1000 juegos más exitosos de la historia, desarmados para creadoras, estudios y agentes de IA.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Jorge Suárez"
         }
       }
     }
@@ -158,28 +172,40 @@
   <section class="chapter productos" data-theme="papel">
     <div class="wrap">
       <header class="sec-head">
-        <p class="kicker" data-es="Marca personal" data-en="Personal brand">Marca personal</p>
-        <h1 class="h2" data-es="Productos que ya puedes usar" data-en="Products you can use today">Productos que ya puedes usar</h1>
-        <p class="lead" data-es="Tres proyectos de mi marca, cada uno en su propia página. Aquí están juntos para que no tengas que adivinar la liga." data-en="Three projects from my personal brand, each on its own page. They are listed here so you don't have to guess the link.">Tres proyectos de mi marca, cada uno en su propia página. Aquí están juntos para que no tengas que adivinar la liga.</p>
+        <h1 class="h2" data-es="Tres herramientas para mejorar tu juego hoy" data-en="Three tools to improve your game today">Tres herramientas para mejorar tu juego hoy</h1>
+        <p class="lead" data-es="Revisa tu diseño, consigue el video de tu juego y aprende de los que sí pegaron. Son de mi marca y ya las puedes usar." data-en="Check your design, get your game video and learn from the ones that hit. They are from my own brand and you can use them now.">Revisa tu diseño, consigue el video de tu juego y aprende de los que sí pegaron. Son de mi marca y ya las puedes usar.</p>
       </header>
 
-      <ul class="rows">
-        <li class="row">
-          <h2 class="row__title"><span data-es="CheatCode1k" data-en="CheatCode1k">CheatCode1k</span></h2>
-          <p class="row__body" data-es="Los 1000 juegos más exitosos de la historia, desarmados para creadoras, estudios y agentes de IA." data-en="The 1,000 most successful games in history, taken apart for creators, studios and AI agents.">Los 1000 juegos más exitosos de la historia, desarmados para creadoras, estudios y agentes de IA.</p>
-          <a class="row__cta" href="https://cheatcode1k.jorgesuarez.com.mx/"><span data-es="Abrir CheatCode1k →" data-en="Open CheatCode1k →">Abrir CheatCode1k →</span></a>
+      <ul class="prods">
+        <li class="prod">
+          <div class="prod__img"><img src="/productos/img/disenador.webp" width="610" height="600" alt="Una auditoría real: la captura de un sitio con tres cambios marcados" data-i18n data-es-attr-alt="Una auditoría real: la captura de un sitio con tres cambios marcados" data-en-attr-alt="A real audit: a site screenshot with three changes marked"></div>
+          <div class="prod__txt">
+            <h2>El Diseñador</h2>
+            <p data-es="Sube tu sitio, post, logo, cápsula o tráiler y recibe qué cambiar, con un ejemplo al lado." data-en="Upload your site, post, logo, capsule or trailer and get what to change, with an example next to it.">Sube tu sitio, post, logo, cápsula o tráiler y recibe qué cambiar, con un ejemplo al lado.</p>
+            <p class="prod__dato" data-es="La primera auditoría es gratis, sin cuenta ni tarjeta." data-en="The first audit is free, no account or card needed.">La primera auditoría es gratis, sin cuenta ni tarjeta.</p>
+            <a class="prod__cta" href="https://disenador.jorgesuarez.com.mx/"><span data-es="Hacer una auditoría gratis" data-en="Get a free audit">Hacer una auditoría gratis</span></a>
+          </div>
         </li>
-        <li class="row">
-          <h2 class="row__title"><span data-es="El Diseñador" data-en="El Diseñador">El Diseñador</span></h2>
-          <p class="row__body" data-es="Auditoría de diseño contra 12 reglas de gusto. Sitio, logo, cápsula, gameplay o tráiler. Una auditoría gratis en la página para que veas el formato. Luego 100 MXN por uso, o 100 MXN al mes." data-en="A design audit against 12 taste rules. Site, logo, capsule, gameplay or trailer. One free audit on the page so you can see the format. Then 100 MXN per use, or 100 MXN a month.">Auditoría de diseño contra 12 reglas de gusto. Sitio, logo, cápsula, gameplay o tráiler. Una auditoría gratis en la página para que veas el formato. Luego 100 MXN por uso, o 100 MXN al mes.</p>
-          <a class="row__cta" href="https://disenador.jorgesuarez.com.mx/"><span data-es="Abrir El Diseñador →" data-en="Open El Diseñador →">Abrir El Diseñador →</span></a>
+        <li class="prod">
+          <div class="prod__img"><img src="/productos/img/gamestory.webp" width="556" height="532" alt="Moki arma un video de juego en tres partes: el nombre, una jugada y el botón" data-i18n data-es-attr-alt="Moki arma un video de juego en tres partes: el nombre, una jugada y el botón" data-en-attr-alt="Moki builds a game video in three parts: the name, one play and the button"></div>
+          <div class="prod__txt">
+            <h2>GameStory</h2>
+            <p data-es="Pegas la liga de Steam, App Store o Play y te armamos el video de tu juego en 20 segundos." data-en="Paste your Steam, App Store or Play link and we cut the 20-second video of your game.">Pegas la liga de Steam, App Store o Play y te armamos el video de tu juego en 20 segundos.</p>
+            <p class="prod__dato" data-es="19 USD. Si no hay video, no hay cobro." data-en="19 USD. If there is no video, there is no charge.">19 USD. Si no hay video, no hay cobro.</p>
+            <a class="prod__cta" href="https://gamestory.jorgesuarez.com.mx/"><span data-es="Pedir mi video" data-en="Order my video">Pedir mi video</span></a>
+          </div>
         </li>
-        <li class="row">
-          <h2 class="row__title"><span data-es="GameStory" data-en="GameStory">GameStory</span></h2>
-          <p class="row__body" data-es="Pegas la liga de Steam, App Store o Play. Te armamos un corte de 20 segundos: el nombre, una jugada, el botón. 19 USD. Si no hay video, no hay cobro." data-en="Paste your Steam, App Store or Play link. We cut a 20-second video: the name, a play, the button. 19 USD. If there is no video, there is no charge.">Pegas la liga de Steam, App Store o Play. Te armamos un corte de 20 segundos: el nombre, una jugada, el botón. 19 USD. Si no hay video, no hay cobro.</p>
-          <a class="row__cta" href="https://gamestory.jorgesuarez.com.mx/"><span data-es="Pedir GameStory →" data-en="Order GameStory →">Pedir GameStory →</span></a>
+        <li class="prod">
+          <div class="prod__img"><img src="/productos/img/cheatcode1k.webp" width="960" height="600" alt="El tablero 3D de CheatCode1k con las piezas de un juego" data-i18n data-es-attr-alt="El tablero 3D de CheatCode1k con las piezas de un juego" data-en-attr-alt="The CheatCode1k 3D board with the pieces of a game"></div>
+          <div class="prod__txt">
+            <h2>CheatCode1k</h2>
+            <p data-es="Los 1000 juegos más exitosos de la historia, desarmados para que copies lo que sí funcionó." data-en="The 1,000 most successful games in history, taken apart so you can copy what worked.">Los 1000 juegos más exitosos de la historia, desarmados para que copies lo que sí funcionó.</p>
+            <p class="prod__dato" data-es="Para creadoras, estudios y agentes de IA." data-en="For creators, studios and AI agents.">Para creadoras, estudios y agentes de IA.</p>
+            <a class="prod__cta" href="https://cheatcode1k.jorgesuarez.com.mx/"><span data-es="Abrir CheatCode1k" data-en="Open CheatCode1k">Abrir CheatCode1k</span></a>
+          </div>
         </li>
       </ul>
+      <p class="prods__mas"><a href="https://productos.jorgesuarez.com.mx/"><span data-es="Ver todo lo que he construido" data-en="See everything I have built">Ver todo lo que he construido</span></a></p>
     </div>
   </section>
 </main>
