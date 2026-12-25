@@ -1,0 +1,364 @@
+{
+ "home": {
+  "url": "https://jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "Jorge Suárez | Construyendo Juegos, Escalando Estudios, Documentando el Viaje",
+   "lang": "es",
+   "h1": [
+    "Colaborando con el futuro del Gaming."
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 25462,
+   "des": [
+    "DIV.hero__front \"\" 1543",
+    "IMG. \"\" 1543",
+    "UL.marquee__track \"“Jorge is a visionary leader, whose \" 8432",
+    "LI.quote \"“Persistence beats resistance. If I \" 1668",
+    "A. \"“Persistence beats resistance. If I \" 1668",
+    "BLOCKQUOTE. \"“Persistence beats resistance. If I \" 1643"
+   ],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.skip \"Saltar al contenido\" 12,-60 189x49",
+    "HEADER.hud \"JorgeSuarez.com.mx Trayectoria Amber\" 0,0 1440x72",
+    "NAV.quest \"COLABORANDO CON EL FUTURO DEL GAMING\" 340,830 760x56",
+    "P.quest__hint \"DESLIZA\" 665,781 109x33"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 45,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]",
+    "Conecta con el Viaje [tapado por otro elemento]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Jorge Suárez | Construyendo Juegos, Escalando Estudios, Documentando el Viaje",
+   "lang": "es",
+   "h1": [
+    "Colaborando con el futuro del Gaming."
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 32075,
+   "des": [
+    "DIV.hero__front \"\" 386",
+    "IMG. \"\" 386",
+    "UL.marquee__track \"“Jorge is a visionary leader, whose \" 7009",
+    "LI.quote \"“The heart and soul of Game Developm\" 497",
+    "A. \"“The heart and soul of Game Developm\" 497",
+    "BLOCKQUOTE. \"“The heart and soul of Game Developm\" 472"
+   ],
+   "corte": [
+    "P.latest-text \"El 28 de octubre mi juego era una ca\" 307>270"
+   ],
+   "angosto": [],
+   "toque": [
+    "BUTTON. \"Colaborando con el futuro del Gaming\" 16x44",
+    "BUTTON. \"La Trayectoria\" 16x44",
+    "BUTTON. \"Documentando el Camino\" 16x44",
+    "BUTTON. \"Evolucionando la ciencia y el arte d\" 16x44",
+    "BUTTON. \"Nuestro Impacto en Amber Studio\" 16x44",
+    "BUTTON. \"Productos & Iniciativas\" 16x44",
+    "BUTTON. \"Impacto & Media Hub\" 16x44",
+    "BUTTON. \"Mis Frameworks\" 16x44"
+   ],
+   "fijo": [
+    "A.skip \"Saltar al contenido\" 12,-60 189x49",
+    "HEADER.hud \"JorgeSuarez ES | EN 🎮 Sonido y jueg\" 0,0 360x72",
+    "NAV.quest \"COLABORANDO CON EL FUTURO DEL GAMING\" 12,722 336x48",
+    "P.quest__hint \"DESLIZA\" 125,673 109x33"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 38,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]",
+    "Colaborando con el futuro del Gaming. [tapado por otro elemento]",
+    "La Trayectoria [tapado por otro elemento]",
+    "Documentando el Camino [tapado por otro elemento]",
+    "Evolucionando la ciencia y el arte de jugar. [tapado por otro elemento]",
+    "Nuestro Impacto en Amber Studio [tapado por otro elemento]",
+    "Productos & Iniciativas [tapado por otro elemento]",
+    "Impacto & Media Hub [tapado por otro elemento]",
+    "Mis Frameworks [tapado por otro elemento]",
+    "Conecta con el Viaje [tapado por otro elemento]",
+    "¿Listo para el Siguiente Nivel? [tapado por otro elemento]"
+   ],
+   "rompen": [
+    "Moki cuelga de un hilo. Pícale o jálalo para mover -> desborda 6px"
+   ]
+  },
+  "en": {
+   "lang": "en",
+   "t": "Jorge Suárez | Building Games, Scaling Studios, Documenting the Journey",
+   "txt": "Saltar al contenido JorgeSuarez.com.mx ES | EN 🎮 Sound and play COLLABORATING WITH THE FUTURE OF GAMING. SCROLL GAME DEV VETERAN & ENTREPRENEUR (20+ YEARS) Collaborating with the future of Gaming. I run Amber México, a game studio in Guadalajara working with publishers worldwide, and I've spent two decades founding studios. We're not gurus, we're documenting the journey. Club Access My Story 20+ years in games 20 → 200+ people at Amber México 2.2M+ Shark Tank views Forbes 30 Promesas Shark Tank"
+  },
+  "ligas": 72,
+  "ligasMal": [
+   "400 http://comunidad.karaokulta.com/",
+   "400 https://www.facebook.com/jorgesuarez.com.mx/",
+   "400 https://facebook.com/1026556979094764/posts/1896027272147726",
+   "400 https://facebook.com/1026556979094764/posts/1896023218814798",
+   "400 https://facebook.com/1026556979094764/posts/1895981172152336"
+  ],
+  "ligasDuda": [
+   "999 https://www.linkedin.com/in/yorgenmeister/details/recommendations/?detailScreenTabIndex=0",
+   "403 https://www.marvel.com/",
+   "403 https://www.epicgames.com/",
+   "403 https://x.com/jorgefsb",
+   "429 https://instagram.com/jorgefsb"
+  ]
+ },
+ "gamedev-convocatorias": {
+  "url": "https://gamedev.jorgesuarez.com.mx/convocatorias",
+  "d": {
+   "titulo": "Fondos y convocatorias para hacer videojuegos en Latinoamérica | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Fondos, convocatorias y eventos"
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 11411,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx Empezar Hacer Ve\" 0,0 1440x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 33,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Fondos y convocatorias para hacer videojuegos en Latinoamérica | Jorge Suárez",
+   "lang": "es",
+   "h1": [
+    "Fondos, convocatorias y eventos"
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 27104,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.ia-skip \"Ir a recursos\" 16,-100 134x50",
+    "HEADER.hud \"JorgeSuarez .com.mx ES EN 🎮 Sonido \" 0,0 360x72"
+   ],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 28,
+   "muertos": [
+    "Ir a recursos [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Fondos y convocatorias para hacer videojuegos en Latinoamérica | Jorge Suárez",
+   "txt": "Skip to resources JorgeSuarez .com.mx ES EN 🎮 Sound and play Checked Dec 23, 2026 · reviewed every Wednesday Funds, open calls and events Money, programs, festivals with submissions, events and game jams for people making games in Latin America. Each one with its closing date and official page. Closing soon Everything closing within 30 days. DEC 31, 2026 GameBCN, edición 12 Program · GameBCN, incubadora de Barcelona CLOSES IN 6 DAYS JAN 3, 2027 Game Changers Coalition Bolivia Game Jam Jam · Gam"
+  },
+  "ligas": 80,
+  "ligasMal": [
+   "503 https://paraiba.pb.gov.br/noticias/governo-da-paraiba-abre-inscricoes-para-a-3a-edicao-do-game-dev-quest"
+  ],
+  "ligasDuda": [
+   "403 https://www.boletinoficial.gob.ar/detalleAviso/primera/351383/20261204",
+   "403 https://kepler-interactive.com/form",
+   "403 https://globalgamejam.org/",
+   "403 https://unity.com/unity-fellowship",
+   "403 https://events.xsolla.com/gdcscholarship2027"
+  ]
+ },
+ "presskit": {
+  "url": "https://presskit.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "Jorge Suárez · Press Kit: bios, fotos, prensa y conferencias",
+   "lang": "es",
+   "h1": [
+    "Jorge Suárez.\n\nPrensa, escenarios y materiales."
+   ],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 19686,
+   "des": [],
+   "corte": [
+    "A.btn.btn--sm \"YouTube · @JorgeSuarezGM ↗\" 227>216"
+   ],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.skip \"Saltar al contenido\" 16,-80 195x52",
+    "HEADER.topbar \"JorgeSuarez .com.mx PRESS KIT · AL D\" 0,0 1440x75"
+   ],
+   "sinNombre": [
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"UDG TV / Canal 44\"><span>UDG TV / Cana",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"Milenio\"><span>Milenio</span><span cla",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"Mural\"><span>Mural</span><span class=\"",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"Gamers Unite\"><span>Gamers Unite</span",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"El Informador\"><span>El Informador</sp",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"YouTube\"><span>YouTube</span><span cla",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"Reforma\"><span>Reforma</span><span cla",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"Sony Channel\"><span>Sony Channel</span"
+   ],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 88,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "Jorge Suárez · Press Kit: bios, fotos, prensa y conferencias",
+   "lang": "es",
+   "h1": [
+    "Jorge Suárez.\n\nPrensa, escenarios y materiales."
+   ],
+   "ancho": 360,
+   "W": 360,
+   "alto": 33408,
+   "des": [
+    "LI.hl \"CONTRARÉPLICA SUPERNOVA Devs Challen\" 561",
+    "A. \"CONTRARÉPLICA SUPERNOVA Devs Challen\" 561",
+    "SPAN.hl__m \"CONTRARÉPLICA\" 546",
+    "SPAN.hl__t \"SUPERNOVA Devs Challenge 2025: cuand\" 546",
+    "SPAN.hl__f \"6 octubre 2025 ↗\" 546",
+    "SPAN. \"6 octubre 2025\" 397"
+   ],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [
+    "A.skip \"Saltar al contenido\" 16,-80 195x52",
+    "HEADER.topbar \"JorgeSuarez ES EN 🎮\" 0,0 360x75",
+    "ASIDE.rail.js-nav \"Ir a sección Inicio\" 0,75 360x49"
+   ],
+   "sinNombre": [
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"UDG TV / Canal 44\"><span>UDG TV / Cana",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"Milenio\"><span>Milenio</span><span cla",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"Mural\"><span>Mural</span><span class=\"",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"Gamers Unite\"><span>Gamers Unite</span",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"El Informador\"><span>El Informador</sp",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"YouTube\"><span>YouTube</span><span cla",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"Reforma\"><span>Reforma</span><span cla",
+    "<button type=\"button\" class=\"medio-btn\" data-medio=\"Sony Channel\"><span>Sony Channel</span"
+   ],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [],
+   "clics": 79,
+   "muertos": [
+    "Saltar al contenido [no se pudo tocar]"
+   ],
+   "rompen": []
+  },
+  "en": {
+   "lang": "en",
+   "t": "Jorge Suárez · Press Kit: bios, photos, press and talks",
+   "txt": "Skip to content JorgeSuarez .com.mx ES EN 🎮 Go to section Home Jorge Suárez. Press, stages and materials. General Manager of Amber in Guadalajara. Building game companies since 2004. Speaker, host of League of LATAM and featured in 175 stories, interviews and talks since 2007. Here are his bios, photos and press materials, every fact with its source. Book a talk ↗ Download everything · ZIP 8.0 MB ↓ Go to the press room ↓ JORGE + MOKI · BRANDKIT COMPOSITION Editorial use. Photos and bios can be "
+  },
+  "ligas": 249,
+  "ligasMal": [
+   "500 https://innovationfest.jalisco.gob.mx/",
+   "404 https://b2b.latam.gamescom.global/talks/14/speakers/20818",
+   "502 https://conectar.plai.mx/en/detail-news/Cierra%20segunda%20edici%C3%B3n%20de%20Creativa%20GDL,%20entregan%20pr",
+   "sin respuesta https://www.eltiempo.com/tecnosfera/novedades-tecnologia/colombia-4-0-conferencistas-del-evento-666245"
+  ],
+  "ligasDuda": [
+   "403 https://adtech.com.mx/super-indie-games-2026-gaming-mexico-negocio/",
+   "429 https://www.youtube.com/watch?v=SO8tItjX94A",
+   "429 https://www.youtube.com/watch?v=8Xpb0Gynluo",
+   "403 https://jaliscotalentland2019.sched.com/event/N2zC/los-retos-de-fundar-un-estudio-de-video",
+   "429 https://www.youtube.com/watch?v=AWG5DIjWM3c",
+   "403 https://www.reforma.com/haran-videojuegos-con-unreal-en-ccd/ar2241140",
+   "429 https://www.youtube.com/watch?v=V0_McaFktrQ",
+   "429 https://www.youtube.com/watch?v=h2FC-FdRa0M",
+   "403 https://jaliscotalentland2019.sched.com/event/N2yL/karaokulta-buscando-inversion-para-nues",
+   "429 https://www.youtube.com/watch?v=7ZemiMDnneU",
+   "403 https://www.feriadellibromonterrey.mx/foro-las-mil-formas-del-libro/",
+   "403 https://jaliscotalentland2018.sched.com/event/E8tt/de-mexico-para-el-mundo-llevando-a-la-i",
+   "403 https://lopezdoriga.com/sin-categoria/adictos-al-celular-destinan-639-minutos-al-dia-a-con"
+  ]
+ },
+ "pulso": {
+  "url": "https://pulso.jorgesuarez.com.mx/",
+  "d": {
+   "titulo": "",
+   "lang": "",
+   "h1": [],
+   "ancho": 1440,
+   "W": 1440,
+   "alto": 900,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [
+    "carga Error: page.goto: net::ERR_FAILED at https://pulso.jorgesuarez.com.mx/\nCall log:\n  - navigating to \""
+   ],
+   "clics": 0,
+   "muertos": [],
+   "rompen": []
+  },
+  "sinFoco": [],
+  "m": {
+   "titulo": "",
+   "lang": "",
+   "h1": [],
+   "ancho": 980,
+   "W": 980,
+   "alto": 2123,
+   "des": [],
+   "corte": [],
+   "angosto": [],
+   "toque": [],
+   "fijo": [],
+   "sinNombre": [],
+   "imgRotas": [],
+   "sinAlt": 0,
+   "err": [
+    "carga Error: page.goto: net::ERR_FAILED at https://pulso.jorgesuarez.com.mx/\nCall log:\n  - navigating to \""
+   ],
+   "clics": 0,
+   "muertos": [],
+   "rompen": []
+  },
+  "en": {
+   "lang": "",
+   "t": "",
+   "txt": ""
+  },
+  "ligas": 0,
+  "ligasMal": []
+ }
+}
