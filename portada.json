@@ -1,2 +1,2 @@
-[{"id":"fin-es","url":"https://jorgesuarez.com.mx","path":"/","rapido":true},
-{"id":"fin-en","url":"https://jorgesuarez.com.mx","path":"/","rapido":true,"cel":360,"ch":740,"ls":{"preferred-lang":"en"}}]
+[{"id":"lab-es","url":"https://jorgesuarez.com.mx","path":"/","rapido":true,"cel":360,"ch":740,"abred":[".hud__grpbtn"],"abrem":[".hud__burger"]},
+{"id":"lab-en","url":"https://jorgesuarez.com.mx","path":"/productos/","rapido":true,"abred":[".hud__grpbtn"],"abrem":[".hud__burger"],"ls":{"preferred-lang":"en"}}]
