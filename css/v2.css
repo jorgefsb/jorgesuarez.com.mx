@@ -551,11 +551,15 @@ strong, b { font-weight: inherit; color: var(--text); }
 .vframe iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .vframe__play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: #000; cursor: pointer; }
 .vframe__play img { width: 100%; height: 100%; object-fit: cover; transition: transform 500ms var(--ease), filter 300ms var(--ease); }
-.vframe__btn { position: absolute; left: 50%; top: 50%; width: 72px; height: 50px; margin: -25px 0 0 -36px; border-radius: 14px; background: #FF0000; box-shadow: 0 8px 24px rgba(0,0,0,.45); transition: transform 200ms var(--ease); }
-.vframe__btn::after { content: ""; position: absolute; left: 29px; top: 15px; border-style: solid; border-width: 10px 0 10px 17px; border-color: transparent transparent transparent #fff; }
+/* botón de reproducir de la casa: disco de tinta con triángulo blanco; con cursor o teclado se invierte */
+.vframe__btn { position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px; border-radius: 50%; background: rgba(10,10,10,.82); color: var(--brand-text-on-dark, #FFFFFF); border: 1px solid rgba(255,255,255,.55); box-sizing: border-box; box-shadow: 0 8px 24px rgba(0,0,0,.45); transition: transform 200ms var(--ease), background-color 160ms var(--ease), color 160ms var(--ease); }
+.vframe__btn::after { content: ""; position: absolute; left: 50%; top: 50%; width: 22px; height: 26px; margin: -13px 0 0 -8px; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.vframe__play:focus-visible .vframe__btn { background: var(--brand-text-on-dark, #FFFFFF); color: var(--brand-background, #0A0A0A); box-shadow: 0 0 0 3px var(--brand-background, #0A0A0A), 0 0 0 7px var(--accent); }
+/* el marco recorta la sombra de foco de siempre: aquí el aro va por dentro */
+.vframe__play:focus-visible { box-shadow: none; border-radius: calc(var(--r-panel) - 1px); outline: 4px solid var(--accent); outline-offset: -4px; }
 @media (hover: hover) and (pointer: fine) {
   .vframe__play:hover img { transform: scale(1.03); filter: brightness(1.08); }
-  .vframe__play:hover .vframe__btn { transform: scale(1.1); }
+  .vframe__play:hover .vframe__btn { transform: scale(1.1); background: var(--brand-text-on-dark, #FFFFFF); color: var(--brand-background, #0A0A0A); }
 }
 .vframe--amber { margin: var(--sp-2) 0 var(--sp-6); }
 @media (prefers-reduced-motion: no-preference) {
