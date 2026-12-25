@@ -8,7 +8,7 @@ for(const p of pags){
     if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f=path.join(f,'index.html');
     if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
   await new Promise(k=>s.listen(0,k));const base=p.url||'http://localhost:'+s.address().port;res[p.id]={};
-  for(const [v,w,h,m] of [['d',1920,1080,false],['m',390,844,true]]){
+  for(const [v,w,h,m] of [['d',1920,1080,false],['m',p.cel||390,844,true]]){
     const c=await b.newContext({viewport:{width:w,height:h},isMobile:m,hasTouch:m,deviceScaleFactor:1,locale:'es-MX',reducedMotion:p.quieto?'reduce':'no-preference'});
     if(p.ls)await c.addInitScript(o=>{for(const k in o)localStorage.setItem(k,o[k])},p.ls);const g=await c.newPage();const err=[];g.on('pageerror',e=>err.push(String(e).slice(0,160)));g.on('response',r=>{if(r.status()>=400&&r.url().startsWith(base))err.push(r.status()+' '+r.url().replace(base,''))});
     if(!p.url)await g.route('**/*',r=>/localhost|fonts\.g(oogleapis|static)\.com|^data:|^blob:/.test(r.request().url())?r.continue():r.abort());
