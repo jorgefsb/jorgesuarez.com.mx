@@ -5,6 +5,8 @@
 (function () {
   'use strict';
   if (new URLSearchParams(location.search).get('cursor') === 'off') return;
+  // Sin mouse ni pluma no hay cursor que pintar: el teléfono se ahorra las poses y el motor no arranca.
+  if (!window.matchMedia('(any-pointer: fine)').matches) return;
   // The released profile validates core, Juega, Hardcore, Moki and all artwork
   // before the Game Feel adapter becomes the sole cursor owner.
   window.papacitoReady = window.PapacitoJuice.mount({
