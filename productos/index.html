@@ -53,9 +53,8 @@
     .prods{list-style:none;margin:0;padding:0;display:grid;gap:32px}
     .prod{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#0A0A0A;color:#FFFFFF;border-radius:20px;overflow:hidden}
     .prod:nth-child(even) .prod__img{order:2}
-    .prod__img{display:block;aspect-ratio:5/4;background:#0A0A0A;overflow:hidden}
+    .prod__img{display:block;aspect-ratio:1/1;background:#0A0A0A;overflow:hidden}
     .prod__img img{display:block;width:100%;height:100%;object-fit:contain}
-    .prod__img--llena img{object-fit:cover}
     .prod__txt{padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}
     .prod h2{font-size:40px;line-height:46px;margin:0;color:#FFFFFF}
     .prod p{margin:0;font-size:18px;line-height:28px;color:#FFFFFF}
@@ -65,7 +64,52 @@
     .prod__cta:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
     .prods__mas{margin:40px 0 0;font-size:18px;line-height:28px;color:#22211F}
     .prods__mas .prods__liga{display:inline-flex;align-items:center;min-height:44px;color:#22211F;text-decoration:underline;text-underline-offset:4px}
+    /* El Diseñador va al frente; las otras dos comparten renglón. */
+    @media (min-width:861px){
+      .productos .sec-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:end;max-width:none}
+      .productos .lead{margin:0 0 4px}
+      .prods{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .prod{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+      .prod:nth-child(even) .prod__img{order:0}
+      .prod__txt{justify-content:flex-start;padding:32px 40px 40px}
+      .prod__cta{margin-top:auto}
+      .prod--frente{grid-column:1/-1;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto}
+      .prod--frente .prod__img{aspect-ratio:61/60}
+      .prod--frente .prod__txt{justify-content:center;padding:40px 48px}
+      .prod--frente .prod__cta{margin-top:8px}
+    }
+    /* CheatCode1k apenas empieza: kraft y botón en tinta. */
+    .prod--kraft,.prod--kraft .prod__img{background:#B99168}
+    .prod--kraft h2,.prod--kraft p,.prod--kraft .prod__dato{color:#22211F}
+    .prod--kraft .prod__cta{background:#22211F;color:#FFFFFF}
+    .prod--kraft .prod__cta:focus-visible{outline-color:#22211F}
+    .prod--kraft .prod__img{position:relative;display:grid;align-items:center;padding:40px}
+    .ficha{position:relative;padding:28px 28px 32px;border-radius:6px;background:#F4E8D5;transform:rotate(-1.5deg)}
+    .ficha::before{content:"";position:absolute;top:-13px;left:50%;width:96px;height:26px;margin-left:-48px;background:#8A7E70;transform:rotate(2deg)}
+    .prod .ficha p{font-size:14px;line-height:20px}
+    .prod .ficha .ficha__juego{margin-top:12px;font:700 32px/38px Outfit,sans-serif}
+    .ficha dl{margin:16px 0 0;padding-right:112px}
+    .ficha dl div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #8A7E70}
+    .ficha dt,.ficha dd{margin:0;font-size:16px;line-height:24px;color:#22211F}
+    .ficha dd{font-family:Outfit,sans-serif;font-weight:700}
+    .prod .ficha .ficha__fuente{margin-top:8px;padding-right:112px}
+    .prod__img .ficha__moki{position:absolute;right:20px;bottom:20px;width:128px;height:auto}
     .foot{padding-inline:var(--gutter,20px);text-align:center}
+    /* Pie: títulos normales, ligas de 44 px y todas a la misma línea izquierda. */
+    .foot__map .foot__h{font-family:Outfit,sans-serif;font-size:16px;line-height:24px;letter-spacing:0;text-transform:none;color:#FFFFFF}
+    .foot__map ul{gap:0}
+    .foot__map .foot__link{min-height:44px;padding-inline:0;justify-content:flex-start;text-align:left}
+    /* Sobre papel el naranja no se lee (2.34:1): marca e idioma van en tinta. */
+    .hud[data-ground="papel"].is-scrolled .js-wordmark span{color:#22211F}
+    .lang-switcher a{opacity:1}
+    .lang-switcher a.active{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+    @media (min-width:350px){.hud .js-wordmark span{display:inline}}
+    /* En celular acostado v2.css pinta la barra oscura: ahí sí va el naranja. */
+    @media (orientation:landscape) and (max-height:500px){
+      .hud[data-ground="papel"].is-scrolled .js-wordmark span{color:#FF6B35}
+      .hud[data-ground="papel"].is-scrolled .lang-switcher a.active{color:#FFFFFF}
+    }
+    @media (max-width:1040px){.prod--kraft .prod__img{padding:28px 20px}}
     @media (hover:hover) and (prefers-reduced-motion:no-preference){
       .prod__img img{transition:transform .32s cubic-bezier(.2,.8,.2,1)}
       .prod:hover .prod__img img{transform:scale(1.03)}
@@ -79,6 +123,11 @@
       .prod__txt{padding:24px}
       .prod h2{font-size:28px;line-height:34px}
       .prod__cta{width:100%;justify-content:center}
+      .prod--kraft .prod__img{aspect-ratio:auto;padding:36px 20px 28px}
+      .ficha{padding:24px 20px 28px}
+      .ficha dl,.prod .ficha .ficha__fuente{padding-right:76px}
+      .ficha dl div{gap:8px}
+      .prod__img .ficha__moki{right:12px;bottom:12px;width:92px}
     }
   </style>
 <script type="application/ld+json" id="productos-schema">
@@ -179,7 +228,7 @@
       </header>
 
       <ul class="prods">
-        <li class="prod">
+        <li class="prod prod--frente">
           <div class="prod__img"><img src="/productos/img/disenador.webp" width="610" height="600" alt="Una auditoría real: la captura de un sitio con tres cambios marcados" data-i18n data-es-attr-alt="Una auditoría real: la captura de un sitio con tres cambios marcados" data-en-attr-alt="A real audit: a site screenshot with three changes marked"></div>
           <div class="prod__txt">
             <h2>El Diseñador</h2>
@@ -189,7 +238,7 @@
           </div>
         </li>
         <li class="prod">
-          <div class="prod__img"><img src="/productos/img/gamestory.webp" width="556" height="532" alt="Moki arma un video de juego en tres partes: el nombre, una jugada y el botón" data-i18n data-es-attr-alt="Moki arma un video de juego en tres partes: el nombre, una jugada y el botón" data-en-attr-alt="Moki builds a game video in three parts: the name, one play and the button"></div>
+          <div class="prod__img"><img src="/productos/img/gamestory-2.webp" width="529" height="532" alt="Moki arma un video de juego en tres partes: el nombre, una jugada y el botón" data-i18n data-es-attr-alt="Moki arma un video de juego en tres partes: el nombre, una jugada y el botón" data-en-attr-alt="Moki builds a game video in three parts: the name, one play and the button"></div>
           <div class="prod__txt">
             <h2>GameStory</h2>
             <p data-es="Pegas la liga de Steam, App Store o Play y te armamos un video de 20 segundos de tu juego." data-en="Paste your Steam, App Store or Play link and we cut a 20-second video of your game.">Pegas la liga de Steam, App Store o Play y te armamos un video de 20 segundos de tu juego.</p>
@@ -197,8 +246,21 @@
             <a class="prod__cta" href="https://gamestory.jorgesuarez.com.mx/"><span data-es="Pedir mi video" data-en="Order my video">Pedir mi video</span></a>
           </div>
         </li>
-        <li class="prod">
-          <div class="prod__img prod__img--llena"><img src="/productos/img/cheatcode1k.webp" width="864" height="540" alt="El tablero 3D de CheatCode1k con las piezas de un juego" data-i18n data-es-attr-alt="El tablero 3D de CheatCode1k con las piezas de un juego" data-en-attr-alt="The CheatCode1k 3D board with the pieces of a game"></div>
+        <li class="prod prod--kraft">
+          <div class="prod__img">
+            <div class="ficha">
+              <p data-es="Así se ve una ficha del catálogo" data-en="This is what a catalog entry looks like">Así se ve una ficha del catálogo</p>
+              <p class="ficha__juego" translate="no">Minecraft</p>
+              <p data-es="2011, en PC, PlayStation, Xbox y Switch" data-en="2011, on PC, PlayStation, Xbox and Switch">2011, en PC, PlayStation, Xbox y Switch</p>
+              <dl>
+                <div><dt data-es="Ventas" data-en="Sales">Ventas</dt><dd>425M</dd></div>
+                <div><dt data-es="Calificación" data-en="Rating">Calificación</dt><dd>89.7</dd></div>
+                <div><dt data-es="Premio" data-en="Award">Premio</dt><dd>GOTY</dd></div>
+              </dl>
+              <p class="ficha__fuente" data-es="Fuente de ventas: Wikipedia" data-en="Sales source: Wikipedia">Fuente de ventas: Wikipedia</p>
+            </div>
+            <img class="ficha__moki" src="/juice/1.2.0/moki/moki-saluda.webp" width="199" height="260" alt="" loading="lazy">
+          </div>
           <div class="prod__txt">
             <h2>CheatCode1k</h2>
             <p data-es="Vamos a desarmar los 1000 juegos más exitosos de la historia para que copies lo que sí funcionó." data-en="We are taking apart the 1,000 most successful games in history so you can copy what worked.">Vamos a desarmar los 1000 juegos más exitosos de la historia para que copies lo que sí funcionó.</p>
