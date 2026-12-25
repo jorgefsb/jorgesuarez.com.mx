@@ -186,6 +186,8 @@ strong, b { font-weight: inherit; color: var(--text); }
 .hud__nav a { white-space: nowrap; font-size: 15px; min-height: var(--tap); display: inline-flex; align-items: center; color: inherit; opacity: .82; transition: opacity 160ms var(--ease), color 160ms var(--ease); }
 .hud__nav a[aria-current="true"] { opacity: 1; color: var(--accent); }
 .hud[data-ground="papel"].is-scrolled .hud__nav a[aria-current="true"] { color: var(--brand-ink, #22211F); }
+/* en celular el menú abierto siempre es oscuro: la sección activa se tiene que leer */
+@media (max-width: 1040px) { .hud[data-ground="papel"].is-scrolled .hud__nav a[aria-current="true"] { color: var(--accent); } }
 @media (hover: hover) and (pointer: fine) { .hud__nav a:hover { opacity: 1; } }
 .hud__nav a.hud__club { display: none; } /* sólo donde se esconde el botón del Club (abajo) */
 @media (max-width: 760px), (orientation: landscape) and (max-height: 500px) and (max-width: 1240px) { .hud__nav a.hud__club { display: flex; } }
