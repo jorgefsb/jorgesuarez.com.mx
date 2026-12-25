@@ -1,0 +1,786 @@
+{
+ "m": {
+  "cortados": [
+   "216 CATÁLOGO",
+   "38 Las mil, para hojearlas.",
+   "340 Busca por nombre. Filtra por plataforma ",
+   "340 La lista al día, con la fuente de cada c",
+   "174 La lista al día, con la fuente de cada c",
+   "988 El banco lleva 1000 juegos. Cada ficha d",
+   "216 48 de 1000 fichas visibles (1000 en el b",
+   "988 M\nMinecraft\n\n2011 · PS4 · PS5 · XBXS · X",
+   "988 Minecraft",
+   "988 2011 · PS4 · PS5 · XBXS · XB1 · Switch ·",
+   "988 ventas 425M + calificación 89.7 + GOTY +",
+   "988 Fuente"
+  ],
+  "pie": 177,
+  "alto": 34302,
+  "ancho": 390,
+  "perf": {
+   "lcp": 640,
+   "el": "IMG.sw-scene__still https://cheatcode1k.jorgesuarez.com.mx/assets/world/mobile/mesa.svg",
+   "cls": 0.005912852922706811,
+   "larga": 127
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "inicio",
+    "c": "act act-hero",
+    "y": 8862,
+    "h": 644,
+    "palabras": 63,
+    "titulo": "Hacer un hit es una apuesta. Aquí abrimos las mil que sí pegaron."
+   },
+   {
+    "t": "SECTION",
+    "id": "problema",
+    "c": "act act-dark",
+    "y": 9506,
+    "h": 540,
+    "palabras": 79,
+    "titulo": "Se publica. Se espera. Se tira el dado."
+   },
+   {
+    "t": "SECTION",
+    "id": "mil",
+    "c": "act act-count",
+    "y": 10046,
+    "h": 584,
+    "palabras": 52,
+    "titulo": "Las desarmamos. Una por una."
+   },
+   {
+    "t": "SECTION",
+    "id": "elementos",
+    "c": "act act-layers",
+    "y": 10630,
+    "h": 1362,
+    "palabras": 115,
+    "titulo": "Hook, loop, logo, game feel."
+   },
+   {
+    "t": "SECTION",
+    "id": "agentes",
+    "c": "act act-dark",
+    "y": 11992,
+    "h": 736,
+    "palabras": 54,
+    "titulo": "El agente no juega. Lee el banco."
+   },
+   {
+    "t": "SECTION",
+    "id": "catalogo",
+    "c": "act act-paper",
+    "y": 12752,
+    "h": 13918,
+    "palabras": 1476,
+    "titulo": "Las mil, para hojearlas."
+   },
+   {
+    "t": "SECTION",
+    "id": "por-que",
+    "c": "act act-paper",
+    "y": 26694,
+    "h": 1436,
+    "palabras": 125,
+    "titulo": "Cuatro criterios. Cada uno con fuente."
+   },
+   {
+    "t": "SECTION",
+    "id": "metodo",
+    "c": "act act-paper",
+    "y": 28154,
+    "h": 1056,
+    "palabras": 102,
+    "titulo": "Se juega. Se anota. Se cita."
+   },
+   {
+    "t": "SECTION",
+    "id": "diferencia",
+    "c": "act act-paper",
+    "y": 29234,
+    "h": 748,
+    "palabras": 83,
+    "titulo": "Mil cortes. No trescientas mil fichas."
+   },
+   {
+    "t": "SECTION",
+    "id": "comparativa",
+    "c": "act act-paper",
+    "y": 30006,
+    "h": 2376,
+    "palabras": 579,
+    "titulo": "Al lado de quien ya existe."
+   },
+   {
+    "t": "SECTION",
+    "id": "acceso",
+    "c": "act act-dark",
+    "y": 32406,
+    "h": 680,
+    "palabras": 52,
+    "titulo": "Gratis para arrancar. Completo con llave."
+   },
+   {
+    "t": "SECTION",
+    "id": "lista",
+    "c": "act act-wait",
+    "y": 33110,
+    "h": 679,
+    "palabras": 24,
+    "titulo": "Te aviso cuando se pueda leer."
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 33813,
+    "h": 312,
+    "palabras": 47,
+    "titulo": ""
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "papacito-footer",
+    "y": 34125,
+    "h": 177,
+    "palabras": 15,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    -65,
+    "187x48",
+    "Saltar al contenido",
+    "#contenido"
+   ],
+   [
+    33336,
+    "161x39",
+    "Saltar al contenido",
+    "#contenido"
+   ],
+   [
+    33400,
+    "44x44",
+    "Menú",
+    ""
+   ],
+   [
+    33400,
+    "34x44",
+    "",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    33448,
+    "140x36",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    33448,
+    "90x36",
+    "CheatCode1k",
+    "https://cheatcode1k.jorgesuarez.com.mx/"
+   ],
+   [
+    33400,
+    "44x44",
+    "Buscar",
+    ""
+   ],
+   [
+    33400,
+    "44x44",
+    "Apps",
+    ""
+   ],
+   [
+    33400,
+    "44x44",
+    "EN",
+    ""
+   ],
+   [
+    33400,
+    "44x44",
+    "🔊",
+    ""
+   ],
+   [
+    33400,
+    "44x44",
+    "🎮",
+    ""
+   ],
+   [
+    9278,
+    "187x48",
+    "Apúntame a la lista",
+    "#lista"
+   ],
+   [
+    9288,
+    "127x28",
+    "Ver el catálogo",
+    "#catalogo"
+   ],
+   [
+    12997,
+    "516x21",
+    "La lista al día, con la fuente de cada cifra, está",
+    "/#catalogo"
+   ],
+   [
+    13684,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    13958,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    14232,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    14506,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    14780,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    15054,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    15328,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    15868,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    16142,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    16416,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    16690,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    16964,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    17238,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    17512,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    17786,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    18060,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    18334,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    18608,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    18882,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    19156,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_4_video_games"
+   ],
+   [
+    19430,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    19704,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_video_games"
+   ],
+   [
+    19978,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    20252,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    20526,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_4_video_games"
+   ],
+   [
+    21066,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_4_video_games"
+   ],
+   [
+    21606,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PC_games"
+   ],
+   [
+    21880,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    22154,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PC_games"
+   ],
+   [
+    22428,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    22702,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+   ],
+   [
+    22976,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+   ],
+   [
+    23250,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_360_video_games"
+   ],
+   [
+    23524,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_Wii_video_games"
+   ],
+   [
+    23798,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_360_video_games"
+   ],
+   [
+    24072,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    24346,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_5_video_games"
+   ],
+   [
+    24620,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_video_games"
+   ],
+   [
+    24894,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_Xbox_360_video_games"
+   ],
+   [
+    25168,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PC_games"
+   ],
+   [
+    25442,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PC_games"
+   ],
+   [
+    25716,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_2_video_games"
+   ],
+   [
+    25990,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    26264,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_3_video_games"
+   ],
+   [
+    26538,
+    "1330x28",
+    "Fuente",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_3DS_video_games"
+   ],
+   [
+    26590,
+    "138x48",
+    "Mostrar más",
+    ""
+   ],
+   [
+    27238,
+    "246x56",
+    "List of best-selling video games",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    27526,
+    "246x28",
+    "OpenCritic",
+    "https://opencritic.com/"
+   ],
+   [
+    27786,
+    "246x28",
+    "GDC Vault",
+    "https://www.gdcvault.com/"
+   ],
+   [
+    28046,
+    "246x28",
+    "Steam stats",
+    "https://store.steampowered.com/stats/"
+   ],
+   [
+    30366,
+    "87x18",
+    "CheatCode1k",
+    "https://diseccion.jorgesuarez.com.mx"
+   ],
+   [
+    30366,
+    "80x18",
+    "MobyGames",
+    "https://www.mobygames.com/info/about/"
+   ],
+   [
+    30366,
+    "35x18",
+    "IGDB",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    30366,
+    "107x18",
+    "HowLongToBeat",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    30366,
+    "70x18",
+    "GDC Vault",
+    "https://gdcvault.com/"
+   ],
+   [
+    30366,
+    "63x38",
+    "Game UI Database",
+    "https://www.gameuidatabase.com/"
+   ],
+   [
+    30427,
+    "97x237",
+    "Catálogo de información de juegos electrónicos (co",
+    "https://www.mobygames.com/info/about/"
+   ],
+   [
+    30427,
+    "94x117",
+    "Base de datos de videojuegos con API para sitios, ",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    30427,
+    "106x137",
+    "Estimaciones de cuánto tarda completar un juego, s",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    30427,
+    "99x137",
+    "Plataforma de video oficial de GDC: charlas, audio",
+    "https://gdcvault.com/"
+   ],
+   [
+    30427,
+    "85x177",
+    "Recurso libre de referencia de interfaces de video",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    30688,
+    "84x137",
+    "339675 juegos, 347 plataformas, 92522 add-ons (con",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    30688,
+    "100x157",
+    "Más de 12000 videos, audios y presentaciones sincr",
+    "https://gdcvault.com/help.php"
+   ],
+   [
+    30688,
+    "84x137",
+    "Más de 55000 screenshots, más de 1700 videos, 1341",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    30869,
+    "199x57",
+    "API de lectura /v1 y MCP /mcp en diseccion.jorgesu",
+    "https://diseccion.jorgesuarez.com.mx/health"
+   ],
+   [
+    30869,
+    "76x137",
+    "API v2 con api_key. v1 deprecada. Acceso por suscr",
+    "https://www.mobygames.com/info/api/"
+   ],
+   [
+    30869,
+    "98x297",
+    "API v4 documentada en api-docs.igdb.com (base POST",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    31190,
+    "92x177",
+    "Charlas de Game Design, Programming, Visual Arts, ",
+    "https://gdcvault.com/"
+   ],
+   [
+    31190,
+    "85x217",
+    "El video se ofrece como referencia de animaciones,",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    31532,
+    "88x77",
+    "726356 critic reviews (consultado 2026-11-14).",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    31633,
+    "101x137",
+    "Main Story, Main Story + extras, Completionist y C",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    31794,
+    "94x97",
+    "1433858 people, 65231 companies (consultado 2026-1",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    31794,
+    "91x77",
+    "Endpoints de companies y games en API v4.",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    31794,
+    "98x97",
+    "Speakers y paneles seleccionados por el advisory b",
+    "https://gdcvault.com/help.php"
+   ],
+   [
+    31915,
+    "92x137",
+    "1108545 screenshots, 931409 cover art, 1371115 pro",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    31915,
+    "96x97",
+    "La API expone covers, screenshots, artworks y vide",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    31915,
+    "98x137",
+    "Slides de speakers: descarga libre, según el help.",
+    "https://gdcvault.com/help.php"
+   ],
+   [
+    31915,
+    "79x137",
+    "Más de 55000 screenshots de UI y más de 1700 video",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    32076,
+    "105x77",
+    "Accuracy Guide en la home para saber qué tiempos c",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    33685,
+    "294x48",
+    "Apúntame",
+    ""
+   ],
+   [
+    34038,
+    "88x17",
+    "Jorge Suárez",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    34146,
+    "156x44",
+    "← JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    34198,
+    "60x44",
+    "Mis apps",
+    "https://productos.jorgesuarez.com.mx/"
+   ],
+   [
+    34198,
+    "55x44",
+    "Brandkit",
+    "https://brandkit.jorgesuarez.com.mx/"
+   ],
+   [
+    34198,
+    "150x44",
+    "Privacidad: sin cookies",
+    "https://pulso.jorgesuarez.com.mx/"
+   ],
+   [
+    34198,
+    "45x44",
+    "Buscar",
+    "#"
+   ],
+   [
+    34251,
+    "140x17",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 1843,
+  "archivos": 30,
+  "pesados": [
+   "654 KB /vendor/three/three.min.js",
+   "561 KB /data/games.csv",
+   "184 KB https://moki.jorgesuarez.com.mx/assets/banco/cc-c-cheatcode1k-1215x1295.webp",
+   "162 KB /assets/moki/moki-vuela-derecho.webp",
+   "43 KB /papacito-shell/1.1.0/papacito-shell.js",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "28 KB /vendor/scroll-world/scrub-engine.js",
+   "23 KB /fonts/inter-400-latin.woff2",
+   "21 KB /styles.css",
+   "17 KB /recorrido.html",
+   "16 KB /app.js",
+   "15 KB /papacito-shell/1.1.0/papacito-shell.css",
+   "14 KB /data/comparativa.json",
+   "14 KB /fonts/outfit-700-latin.woff2",
+   "12 KB /js/flight-engine.js",
+   "11 KB /juice/1.2.1/juice.js",
+   "8 KB /assets/world/mobile/banco.svg",
+   "5 KB /juice/1.2.1/juice-menu.js"
+  ],
+  "err": []
+ }
+}
