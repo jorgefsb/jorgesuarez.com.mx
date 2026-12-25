@@ -505,14 +505,16 @@ strong, b { font-weight: inherit; color: var(--text); }
   .row:hover .row__title { color: var(--accent); }
 }
 .row__title { font-size: 21px; line-height: 1.25; display: flex; align-items: center; gap: 12px; }
-.row__emoji {
+.row__icon {
   flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
-  background: var(--kraft); font-size: 22px; line-height: 1;
+  background: var(--kraft); color: var(--ink); overflow: hidden;
   box-shadow: inset 0 -3px 0 rgba(34,33,31,.18), 0 6px 14px -8px rgba(34,33,31,.5);
   transition: transform 260ms var(--ease);
 }
+.row__icon .ico { width: 24px; height: 24px; }
+.row__icon--moki img { display: block; width: 44px; height: 44px; object-fit: cover; object-position: 50% 0; }
 @media (hover: hover) and (pointer: fine) {
-  .row:hover .row__emoji { transform: translateY(-3px) rotate(-8deg) scale(1.08); }
+  .row:hover .row__icon { transform: translateY(-3px) rotate(-8deg) scale(1.08); }
 }
 .row__body { font-size: 15px; line-height: 1.55; }
 .row__cta { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; font-size: 15px; }
