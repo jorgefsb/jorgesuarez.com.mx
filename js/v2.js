@@ -8,8 +8,8 @@
 
   /* 1. Actos marcados data-small="flow" no caben pineados en pantallas chicas:
         pasan a lectura normal con entrada suave, mismo contenido.
-        El cierre trae el pie adentro: en pantallas de menos de 1100 px de alto tampoco cabe. */
-  var flow = small ? '[data-small="flow"]' : window.innerHeight < 1100 ? '.finale[data-small="flow"]' : '';
+        El cierre trae el pie adentro: en pantallas de menos de 1140 px de alto tampoco cabe. */
+  var flow = small ? '[data-small="flow"]' : window.innerHeight < 1140 ? '.finale[data-small="flow"]' : '';
   if (flow) {
     document.querySelectorAll(flow).forEach(function (sec) {
       sec.removeAttribute('data-sc-act');
