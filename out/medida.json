@@ -80,12 +80,12 @@
    "des": [
     "DIV.hero__front 1543",
     "IMG. 1543",
-    "UL.marquee__track 8402",
-    "LI.quote 1638",
-    "A. 1638",
-    "BLOCKQUOTE. 1613",
-    "SPAN.quote__who 1613",
-    "B. 1613"
+    "UL.marquee__track 8396",
+    "LI.quote 1632",
+    "A. 1632",
+    "BLOCKQUOTE. 1607",
+    "SPAN.quote__who 1607",
+    "B. 1607"
    ],
    "chico": 0,
    "chicoEj": [],
@@ -97,7 +97,7 @@
    ],
    "toque": 2,
    "fam": {
-    "Inter": 12027,
+    "Inter": 12021,
     "Outfit": 1875
    },
    "h1": 1,
@@ -113,12 +113,12 @@
    "des": [
     "DIV.hero__front 418",
     "IMG. 418",
-    "UL.marquee__track 6991",
-    "LI.quote 479",
-    "A. 479",
-    "BLOCKQUOTE. 454",
-    "SPAN.quote__who 454",
-    "B. 454"
+    "UL.marquee__track 6992",
+    "LI.quote 480",
+    "A. 480",
+    "BLOCKQUOTE. 455",
+    "SPAN.quote__who 455",
+    "B. 455"
    ],
    "chico": 1,
    "chicoEj": [
@@ -139,76 +139,6 @@
    "err": []
   }
  },
- "mus-1440-en": {
-  "d": {
-   "titulo": "Jorge Suárez | Building Games, Scaling Studios, Documenting the Journey",
-   "lang": "en",
-   "texto": "Saltar al contenido JorgeSuarez.com.mx Journey Amber Mexico Products Frameworks Lab Moki Studio AI agents make Moki games, in public Moki Method My method to make games with AI Music I am making my first song and you tell me how it sounds GameStory The 20-second video of your game Gamedev Resources for LATAM game devs PapacitoOS The AI system I run my life with Connect ES | EN 🔊 Sound 🎮 Play: A lot Club Access COLLABORATING WITH THE FUTURE OF GAMING. SCROLL GAME DEV VETERAN & ENTREPRENEUR (20+ YEARS) Collaborating with the future of Gaming. I run Amber México, a game studio in Guadalajara working with publishers worldwide, and I've spent two decades founding studios. We're not gurus, we're documenting the journey. Club Access My Story 20+ years in games 20 → 200+ people at Amber México 2.2M+ Shark Tank views Forbes 30 Promesas Shark Tank México Cinépolis Seedcamp Winner MBA 2023 Tec de Monterrey MOKI STUDIO MUSIC How should my first song begin? I recorded one note on my synth. Listen to it two ways and tell me which one feels like waking up. Try episode 00 Explore the project SOCIAL PROOF & INDUSTRY RECOGNITION “Jorge is a visionary leader, whose humanity shines bright and inspires all those around him.” Mihai Pohonţu CEO of Amber “The heart and soul of Game Development in Mexico. He leads by inspiring others.” Bradd McBrearty Creative Director (Ex-Apple, Disney, EA) “Amazing gaming veteran who leads by example. Always guided by kind soul and sharp instincts.” Vlad Popovici",
-   "ancho": 1440,
-   "W": 1440,
-   "alto": 23699,
-   "des": [
-    "DIV.hero__front 1543",
-    "IMG. 1543",
-    "UL.marquee__track 8400",
-    "LI.quote 1636",
-    "A. 1636",
-    "BLOCKQUOTE. 1611",
-    "SPAN.quote__who 1611",
-    "B. 1611"
-   ],
-   "chico": 0,
-   "chicoEj": [],
-   "contraste": 3,
-   "conEj": [
-    "2.3 Initiatives",
-    "2.3 Frameworks",
-    "2.3 my work"
-   ],
-   "toque": 2,
-   "fam": {
-    "Inter": 11341,
-    "Outfit": 1856
-   },
-   "h1": 1,
-   "err": []
-  },
-  "m": {
-   "titulo": "Jorge Suárez | Building Games, Scaling Studios, Documenting the Journey",
-   "lang": "en",
-   "texto": "Saltar al contenido JorgeSuarez.com.mx Journey Amber Mexico Products Frameworks LAB Moki Studio AI agents make Moki games, in public Moki Method My method to make games with AI Music I am making my first song and you tell me how it sounds GameStory The 20-second video of your game Gamedev Resources for LATAM game devs PapacitoOS The AI system I run my life with Connect ES | EN 🎮 Sound and play COLLABORATING WITH THE FUTURE OF GAMING. SCROLL GAME DEV VETERAN & ENTREPRENEUR (20+ YEARS) Collaborating with the future of Gaming. I run Amber México, a game studio in Guadalajara working with publishers worldwide, and I've spent two decades founding studios. We're not gurus, we're documenting the journey. Club Access My Story 20+ years in games 20 → 200+ people at Amber México 2.2M+ Shark Tank views Forbes 30 Promesas Shark Tank México Cinépolis Seedcamp Winner MBA 2023 Tec de Monterrey MOKI STUDIO MUSIC How should my first song begin? I recorded one note on my synth. Listen to it two ways and tell me which one feels like waking up. Try episode 00 Explore the project SOCIAL PROOF & INDUSTRY RECOGNITION “Jorge is a visionary leader, whose humanity shines bright and inspires all those around him.” Mihai Pohonţu CEO of Amber “The heart and soul of Game Development in Mexico. He leads by inspiring others.” Bradd McBrearty Creative Director (Ex-Apple, Disney, EA) “Amazing gaming veteran who leads by example. Always guided by kind soul and sharp instincts.” Vlad Popovici COO | Tech Leader",
-   "ancho": 390,
-   "W": 390,
-   "alto": 28998,
-   "des": [
-    "DIV.hero__front 418",
-    "IMG. 418",
-    "UL.marquee__track 6991",
-    "LI.quote 479",
-    "A. 479",
-    "BLOCKQUOTE. 454",
-    "SPAN.quote__who 454",
-    "B. 454"
-   ],
-   "chico": 1,
-   "chicoEj": [
-    "11 Moki Studio Music"
-   ],
-   "contraste": 3,
-   "conEj": [
-    "2.3 Initiatives",
-    "2.3 Frameworks",
-    "2.3 my work"
-   ],
-   "toque": 2,
-   "fam": {
-    "Inter": 12163,
-    "Outfit": 1856
-   },
-   "h1": 1,
-   "err": []
-  }
- },
  "mus-1280-es": {
   "d": {
    "titulo": "Jorge Suárez | Construyendo Juegos, Escalando Estudios, Documentando el Viaje",
@@ -218,14 +148,14 @@
    "W": 1280,
    "alto": 23687,
    "des": [
-    "DIV.hud__right 1350",
-    "A.btn btn--primary btn--sm hud__cta jz-ant 1350",
-    "SPAN. 1307",
-    "svg.ico 1333",
-    "path. 1331",
     "DIV.hero__front 1371",
     "IMG. 1371",
-    "UL.marquee__track 8403"
+    "UL.marquee__track 8405",
+    "LI.quote 1285",
+    "A. 1285",
+    "LI.quote 1641",
+    "A. 1641",
+    "BLOCKQUOTE. 1616"
    ],
    "chico": 0,
    "chicoEj": [],
@@ -237,7 +167,7 @@
    ],
    "toque": 2,
    "fam": {
-    "Inter": 12027,
+    "Inter": 12021,
     "Outfit": 1875
    },
    "h1": 1,
@@ -253,12 +183,12 @@
    "des": [
     "DIV.hero__front 343",
     "IMG. 343",
-    "UL.marquee__track 6990",
-    "LI.quote 478",
-    "A. 478",
-    "BLOCKQUOTE. 453",
-    "SPAN.quote__who 453",
-    "B. 453"
+    "UL.marquee__track 6992",
+    "LI.quote 480",
+    "A. 480",
+    "BLOCKQUOTE. 455",
+    "SPAN.quote__who 455",
+    "B. 455"
    ],
    "chico": 1,
    "chicoEj": [
@@ -279,93 +209,23 @@
    "err": []
   }
  },
- "mus-1280-en": {
-  "d": {
-   "titulo": "Jorge Suárez | Building Games, Scaling Studios, Documenting the Journey",
-   "lang": "en",
-   "texto": "Saltar al contenido JorgeSuarez.com.mx Journey Amber Mexico Products Frameworks Lab Moki Studio AI agents make Moki games, in public Moki Method My method to make games with AI Music I am making my first song and you tell me how it sounds GameStory The 20-second video of your game Gamedev Resources for LATAM game devs PapacitoOS The AI system I run my life with Connect ES | EN 🔊 Sound 🎮 Play: A lot Club Access COLLABORATING WITH THE FUTURE OF GAMING. SCROLL GAME DEV VETERAN & ENTREPRENEUR (20+ YEARS) Collaborating with the future of Gaming. I run Amber México, a game studio in Guadalajara working with publishers worldwide, and I've spent two decades founding studios. We're not gurus, we're documenting the journey. Club Access My Story 20+ years in games 20 → 200+ people at Amber México 2.2M+ Shark Tank views Forbes 30 Promesas Shark Tank México Cinépolis Seedcamp Winner MBA 2023 Tec de Monterrey MOKI STUDIO MUSIC How should my first song begin? I recorded one note on my synth. Listen to it two ways and tell me which one feels like waking up. Try episode 00 Explore the project SOCIAL PROOF & INDUSTRY RECOGNITION “Jorge is a visionary leader, whose humanity shines bright and inspires all those around him.” Mihai Pohonţu CEO of Amber “The heart and soul of Game Development in Mexico. He leads by inspiring others.” Bradd McBrearty Creative Director (Ex-Apple, Disney, EA) “Amazing gaming veteran who leads by example. Always guided by kind soul and sharp instincts.” Vlad Popovici",
-   "ancho": 1280,
-   "W": 1280,
-   "alto": 23621,
-   "des": [
-    "DIV.hero__front 1371",
-    "IMG. 1371",
-    "UL.marquee__track 8404",
-    "LI.quote 1284",
-    "A. 1284",
-    "LI.quote 1640",
-    "A. 1640",
-    "BLOCKQUOTE. 1615"
-   ],
-   "chico": 0,
-   "chicoEj": [],
-   "contraste": 3,
-   "conEj": [
-    "2.3 Initiatives",
-    "2.3 Frameworks",
-    "2.3 my work"
-   ],
-   "toque": 2,
-   "fam": {
-    "Inter": 11341,
-    "Outfit": 1856
-   },
-   "h1": 1,
-   "err": []
-  },
-  "m": {
-   "titulo": "Jorge Suárez | Building Games, Scaling Studios, Documenting the Journey",
-   "lang": "en",
-   "texto": "Saltar al contenido JorgeSuarez Journey Amber Mexico Products Frameworks LAB Moki Studio AI agents make Moki games, in public Moki Method My method to make games with AI Music I am making my first song and you tell me how it sounds GameStory The 20-second video of your game Gamedev Resources for LATAM game devs PapacitoOS The AI system I run my life with Connect ES | EN 🎮 Sound and play COLLABORATING WITH THE FUTURE OF GAMING. SCROLL GAME DEV VETERAN & ENTREPRENEUR (20+ YEARS) Collaborating with the future of Gaming. I run Amber México, a game studio in Guadalajara working with publishers worldwide, and I've spent two decades founding studios. We're not gurus, we're documenting the journey. Club Access My Story 20+ years in games 20 → 200+ people at Amber México 2.2M+ Shark Tank views Forbes 30 Promesas Shark Tank México Cinépolis Seedcamp Winner MBA 2023 Tec de Monterrey MOKI STUDIO MUSIC How should my first song begin? I recorded one note on my synth. Listen to it two ways and tell me which one feels like waking up. Try episode 00 Explore the project SOCIAL PROOF & INDUSTRY RECOGNITION “Jorge is a visionary leader, whose humanity shines bright and inspires all those around him.” Mihai Pohonţu CEO of Amber “The heart and soul of Game Development in Mexico. He leads by inspiring others.” Bradd McBrearty Creative Director (Ex-Apple, Disney, EA) “Amazing gaming veteran who leads by example. Always guided by kind soul and sharp instincts.” Vlad Popovici COO | Tech Leader | Boar",
-   "ancho": 320,
-   "W": 320,
-   "alto": 30211,
-   "des": [
-    "DIV.hero__front 343",
-    "IMG. 343",
-    "UL.marquee__track 6991",
-    "LI.quote 479",
-    "A. 479",
-    "BLOCKQUOTE. 454",
-    "SPAN.quote__who 454",
-    "B. 454"
-   ],
-   "chico": 1,
-   "chicoEj": [
-    "11 Moki Studio Music"
-   ],
-   "contraste": 3,
-   "conEj": [
-    "2.3 Initiatives",
-    "2.3 Frameworks",
-    "2.3 my work"
-   ],
-   "toque": 2,
-   "fam": {
-    "Inter": 12163,
-    "Outfit": 1849
-   },
-   "h1": 1,
-   "err": []
-  }
- },
  "mus-1100-es": {
   "d": {
    "titulo": "Jorge Suárez | Construyendo Juegos, Escalando Estudios, Documentando el Viaje",
    "lang": "es",
-   "texto": "Saltar al contenido JorgeSuarez.com.mx Trayectoria Amber México Productos Frameworks Laboratorio Moki Studio Agentes de IA hacen juegos de Moki, en público Método Moki Mi método para hacer juegos con IA Música Hago mi primera rola y tú me dices cómo suena GameStory El video de 20 segundos de tu juego Gamedev Recursos para game devs de LATAM PapacitoOS El sistema con el que opero mi vida con IA Conecta ES | EN 🔊 Sonido 🎮 Juega: Mucho Acceso al Club COLABORANDO CON EL FUTURO DEL GAMING. DESLIZA VETERANO DE VIDEOJUEGOS & EMPRENDEDOR (20+ AÑOS) Colaborando con el futuro del Gaming. Dirijo Amber México, estudio de videojuegos en Guadalajara que trabaja para publishers de todo el mundo, y llevo dos décadas fundando estudios. No somos gurús, estamos documentando el viaje. Acceso al Club Mi Historia 20+ años en videojuegos 20 → 200+ personas en Amber México 2.2M+ vistas en Shark Tank Forbes 30 Promesas Shark Tank México Cinépolis Seedcamp Winner MBA 2023 Tec de Monterrey MOKI STUDIO MUSIC ¿Cómo empieza mi primera rola? Grabé una sola nota en mi sintetizador. Quiero que la oigas de dos formas y me digas cuál te suena a despertar. Probar el episodio 00 Conocer el proyecto PRUEBA SOCIAL & RECONOCIMIENTO DE LA INDUSTRIA “Jorge is a visionary leader, whose humanity shines bright and inspires all those around him.” Mihai Pohonţu CEO of Amber “The heart and soul of Game Development in Mexico. He leads by inspiring others.” Bradd McBrearty Creative Director (Ex-Apple, Disney, EA) “Amazing ",
+   "texto": "Saltar al contenido JorgeSuarez.com.mx Trayectoria Amber México Productos Frameworks Laboratorio Conecta ES | EN 🔊 Sonido 🎮 Juega: Mucho Acceso al Club COLABORANDO CON EL FUTURO DEL GAMING. DESLIZA VETERANO DE VIDEOJUEGOS & EMPRENDEDOR (20+ AÑOS) Colaborando con el futuro del Gaming. Dirijo Amber México, estudio de videojuegos en Guadalajara que trabaja para publishers de todo el mundo, y llevo dos décadas fundando estudios. No somos gurús, estamos documentando el viaje. Acceso al Club Mi Historia 20+ años en videojuegos 20 → 200+ personas en Amber México 2.2M+ vistas en Shark Tank Forbes 30 Promesas Shark Tank México Cinépolis Seedcamp Winner MBA 2023 Tec de Monterrey MOKI STUDIO MUSIC ¿Cómo empieza mi primera rola? Grabé una sola nota en mi sintetizador. Quiero que la oigas de dos formas y me digas cuál te suena a despertar. Probar el episodio 00 Conocer el proyecto PRUEBA SOCIAL & RECONOCIMIENTO DE LA INDUSTRIA “Jorge is a visionary leader, whose humanity shines bright and inspires all those around him.” Mihai Pohonţu CEO of Amber “The heart and soul of Game Development in Mexico. He leads by inspiring others.” Bradd McBrearty Creative Director (Ex-Apple, Disney, EA) “Amazing gaming veteran who leads by example. Always guided by kind soul and sharp instincts.” Vlad Popovici COO | Tech Leader | Board Member “One of these rare people that can create something out of nothing, anytime, anywhere.” Bogdan Constantinescu Head of Product & Innovation “Persistence beats resistanc",
    "ancho": 1100,
    "W": 1100,
    "alto": 23597,
    "des": [
-    "DIV.hud__right 1172",
-    "A.btn btn--primary btn--sm hud__cta jz-ant 1172",
-    "SPAN. 1129",
-    "svg.ico 1155",
-    "path. 1153",
     "DIV.hero__front 1178",
     "IMG. 1178",
-    "UL.marquee__track 8406"
+    "UL.marquee__track 8406",
+    "LI.quote 1286",
+    "A. 1286",
+    "BLOCKQUOTE. 1261",
+    "SPAN.quote__who 1261",
+    "B. 1261"
    ],
    "chico": 0,
    "chicoEj": [],
@@ -377,8 +237,8 @@
    ],
    "toque": 2,
    "fam": {
-    "Inter": 12021,
-    "Outfit": 1875
+    "Inter": 11787,
+    "Outfit": 1821
    },
    "h1": 1,
    "err": []
@@ -417,43 +277,139 @@
    "err": []
   }
  },
- "mus-prod": {
+ "mus-1050-es": {
   "d": {
-   "titulo": "Productos | Jorge Suárez",
+   "titulo": "Jorge Suárez | Construyendo Juegos, Escalando Estudios, Documentando el Viaje",
    "lang": "es",
-   "texto": "JorgeSuarez.com.mx Trayectoria Amber México Productos Frameworks Laboratorio Moki Studio Agentes de IA hacen juegos de Moki, en público Método Moki Mi método para hacer juegos con IA Música Hago mi primera rola y tú me dices cómo suena GameStory El video de 20 segundos de tu juego Gamedev Recursos para game devs de LATAM PapacitoOS El sistema con el que opero mi vida con IA Conecta ES | EN Acceso al Club 🔇 Sonido 🎮 Juega: Poquito Tres herramientas para mejorar tu juego Revisa tu diseño, consigue el video de tu juego y aprende de los que sí pegaron. Son de mi marca, y la tercera apenas empieza. El Diseñador Sube tu sitio, post, logo, cápsula o tráiler y recibe qué cambiar, con un ejemplo al lado. La primera auditoría es gratis, sin cuenta ni tarjeta. Hacer una auditoría gratis GameStory Pegas la liga de Steam, App Store o Play y te armamos un video de 20 segundos de tu juego. 19 USD. Si no hay video, no hay cobro. Pedir mi video CheatCode1k Vamos a desarmar los 1000 juegos más exitosos de la historia para que copies lo que sí funcionó. Hoy hay 3 ejemplos. Deja tu correo ahí y te aviso cuando crezca. Ver los 3 ejemplos Ver todo lo que he construido Hecho con amor ❤️🎮 por JorgeSuarez.com.mx SITIO Inicio Trayectoria Amber México Productos Frameworks Conecta LABORATORIO Moki Studio Método Moki Música GameStory Gamedev PapacitoOS COMUNIDAD Acceso al Club Substack y podcast Kit de prensa REDES Instagram LinkedIn X Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaize",
-   "ancho": 1440,
-   "W": 1440,
-   "alto": 2352,
-   "des": [],
+   "texto": "Saltar al contenido JorgeSuarez.com.mx Trayectoria Amber México Productos Frameworks Laboratorio Conecta ES | EN 🔊 Sonido 🎮 Juega: Mucho Acceso al Club COLABORANDO CON EL FUTURO DEL GAMING. DESLIZA VETERANO DE VIDEOJUEGOS & EMPRENDEDOR (20+ AÑOS) Colaborando con el futuro del Gaming. Dirijo Amber México, estudio de videojuegos en Guadalajara que trabaja para publishers de todo el mundo, y llevo dos décadas fundando estudios. No somos gurús, estamos documentando el viaje. Acceso al Club Mi Historia 20+ años en videojuegos 20 → 200+ personas en Amber México 2.2M+ vistas en Shark Tank Forbes 30 Promesas Shark Tank México Cinépolis Seedcamp Winner MBA 2023 Tec de Monterrey MOKI STUDIO MUSIC ¿Cómo empieza mi primera rola? Grabé una sola nota en mi sintetizador. Quiero que la oigas de dos formas y me digas cuál te suena a despertar. Probar el episodio 00 Conocer el proyecto PRUEBA SOCIAL & RECONOCIMIENTO DE LA INDUSTRIA “Jorge is a visionary leader, whose humanity shines bright and inspires all those around him.” Mihai Pohonţu CEO of Amber “The heart and soul of Game Development in Mexico. He leads by inspiring others.” Bradd McBrearty Creative Director (Ex-Apple, Disney, EA) “Amazing gaming veteran who leads by example. Always guided by kind soul and sharp instincts.” Vlad Popovici COO | Tech Leader | Board Member “One of these rare people that can create something out of nothing, anytime, anywhere.” Bogdan Constantinescu Head of Product & Innovation “Persistence beats resistanc",
+   "ancho": 1050,
+   "W": 1050,
+   "alto": 23612,
+   "des": [
+    "DIV.hero__front 1125",
+    "IMG. 1125",
+    "UL.marquee__track 8405",
+    "LI.quote 1285",
+    "A. 1285",
+    "BLOCKQUOTE. 1260",
+    "SPAN.quote__who 1260",
+    "B. 1260"
+   ],
    "chico": 0,
    "chicoEj": [],
-   "contraste": 0,
-   "conEj": [],
-   "toque": 0,
+   "contraste": 3,
+   "conEj": [
+    "2.3 Iniciativas",
+    "2.3 Frameworks",
+    "2.3 mi trabajo"
+   ],
+   "toque": 2,
    "fam": {
-    "Outfit": 201,
-    "Inter": 1230
+    "Inter": 11787,
+    "Outfit": 1821
    },
    "h1": 1,
    "err": []
   },
   "m": {
-   "titulo": "Productos | Jorge Suárez",
+   "titulo": "Jorge Suárez | Construyendo Juegos, Escalando Estudios, Documentando el Viaje",
    "lang": "es",
-   "texto": "JorgeSuarez Trayectoria Amber México Productos Frameworks LABORATORIO Moki Studio Agentes de IA hacen juegos de Moki, en público Método Moki Mi método para hacer juegos con IA Música Hago mi primera rola y tú me dices cómo suena GameStory El video de 20 segundos de tu juego Gamedev Recursos para game devs de LATAM PapacitoOS El sistema con el que opero mi vida con IA Conecta ES | EN 🎮 Sonido y juego Tres herramientas para mejorar tu juego Revisa tu diseño, consigue el video de tu juego y aprende de los que sí pegaron. Son de mi marca, y la tercera apenas empieza. El Diseñador Sube tu sitio, post, logo, cápsula o tráiler y recibe qué cambiar, con un ejemplo al lado. La primera auditoría es gratis, sin cuenta ni tarjeta. Hacer una auditoría gratis GameStory Pegas la liga de Steam, App Store o Play y te armamos un video de 20 segundos de tu juego. 19 USD. Si no hay video, no hay cobro. Pedir mi video CheatCode1k Vamos a desarmar los 1000 juegos más exitosos de la historia para que copies lo que sí funcionó. Hoy hay 3 ejemplos. Deja tu correo ahí y te aviso cuando crezca. Ver los 3 ejemplos Ver todo lo que he construido Hecho con amor ❤️🎮 por JorgeSuarez.com.mx SITIO Inicio Trayectoria Amber México Productos Frameworks Conecta LABORATORIO Moki Studio Método Moki Música GameStory Gamedev PapacitoOS COMUNIDAD Acceso al Club Substack y podcast Kit de prensa REDES Instagram LinkedIn X Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego.",
-   "ancho": 360,
-   "W": 360,
-   "alto": 3027,
-   "des": [],
+   "texto": "Saltar al contenido JorgeSuarez.com.mx Trayectoria Amber México Productos Frameworks LABORATORIO Moki Studio Agentes de IA hacen juegos de Moki, en público Método Moki Mi método para hacer juegos con IA Música Hago mi primera rola y tú me dices cómo suena GameStory El video de 20 segundos de tu juego Gamedev Recursos para game devs de LATAM PapacitoOS El sistema con el que opero mi vida con IA Conecta ES | EN 🎮 Sonido y juego COLABORANDO CON EL FUTURO DEL GAMING. DESLIZA VETERANO DE VIDEOJUEGOS & EMPRENDEDOR (20+ AÑOS) Colaborando con el futuro del Gaming. Dirijo Amber México, estudio de videojuegos en Guadalajara que trabaja para publishers de todo el mundo, y llevo dos décadas fundando estudios. No somos gurús, estamos documentando el viaje. Acceso al Club Mi Historia 20+ años en videojuegos 20 → 200+ personas en Amber México 2.2M+ vistas en Shark Tank Forbes 30 Promesas Shark Tank México Cinépolis Seedcamp Winner MBA 2023 Tec de Monterrey MOKI STUDIO MUSIC ¿Cómo empieza mi primera rola? Grabé una sola nota en mi sintetizador. Quiero que la oigas de dos formas y me digas cuál te suena a despertar. Probar el episodio 00 Conocer el proyecto PRUEBA SOCIAL & RECONOCIMIENTO DE LA INDUSTRIA “Jorge is a visionary leader, whose humanity shines bright and inspires all those around him.” Mihai Pohonţu CEO of Amber “The heart and soul of Game Development in Mexico. He leads by inspiring others.” Bradd McBrearty Creative Director (Ex-Apple, Disney, EA) “Amazing gaming veteran who lead",
+   "ancho": 600,
+   "W": 600,
+   "alto": 28732,
+   "des": [
+    "DIV.hero__front 643",
+    "IMG. 643",
+    "UL.marquee__track 6991",
+    "LI.quote 775",
+    "A. 775",
+    "BLOCKQUOTE. 750",
+    "SPAN.quote__who 750",
+    "B. 750"
+   ],
    "chico": 0,
    "chicoEj": [],
-   "contraste": 0,
-   "conEj": [],
-   "toque": 0,
+   "contraste": 3,
+   "conEj": [
+    "2.3 Iniciativas",
+    "2.3 Frameworks",
+    "2.3 mi trabajo"
+   ],
+   "toque": 2,
    "fam": {
-    "Outfit": 194,
-    "Inter": 1208
+    "Inter": 12897,
+    "Outfit": 1875
+   },
+   "h1": 1,
+   "err": []
+  }
+ },
+ "mus-1280-en": {
+  "d": {
+   "titulo": "Jorge Suárez | Building Games, Scaling Studios, Documenting the Journey",
+   "lang": "en",
+   "texto": "Saltar al contenido JorgeSuarez.com.mx Journey Amber Mexico Products Frameworks Lab Moki Studio AI agents make Moki games, in public Moki Method My method to make games with AI Music I am making my first song and you tell me how it sounds GameStory The 20-second video of your game Gamedev Resources for LATAM game devs PapacitoOS The AI system I run my life with Connect ES | EN 🔊 Sound 🎮 Play: A lot Club Access COLLABORATING WITH THE FUTURE OF GAMING. SCROLL GAME DEV VETERAN & ENTREPRENEUR (20+ YEARS) Collaborating with the future of Gaming. I run Amber México, a game studio in Guadalajara working with publishers worldwide, and I've spent two decades founding studios. We're not gurus, we're documenting the journey. Club Access My Story 20+ years in games 20 → 200+ people at Amber México 2.2M+ Shark Tank views Forbes 30 Promesas Shark Tank México Cinépolis Seedcamp Winner MBA 2023 Tec de Monterrey MOKI STUDIO MUSIC How should my first song begin? I recorded one note on my synth. Listen to it two ways and tell me which one feels like waking up. Try episode 00 Explore the project SOCIAL PROOF & INDUSTRY RECOGNITION “Jorge is a visionary leader, whose humanity shines bright and inspires all those around him.” Mihai Pohonţu CEO of Amber “The heart and soul of Game Development in Mexico. He leads by inspiring others.” Bradd McBrearty Creative Director (Ex-Apple, Disney, EA) “Amazing gaming veteran who leads by example. Always guided by kind soul and sharp instincts.” Vlad Popovici",
+   "ancho": 1280,
+   "W": 1280,
+   "alto": 23621,
+   "des": [
+    "DIV.hero__front 1371",
+    "IMG. 1371",
+    "UL.marquee__track 8403",
+    "LI.quote 1283",
+    "A. 1283",
+    "LI.quote 1639",
+    "A. 1639",
+    "BLOCKQUOTE. 1614"
+   ],
+   "chico": 0,
+   "chicoEj": [],
+   "contraste": 3,
+   "conEj": [
+    "2.3 Initiatives",
+    "2.3 Frameworks",
+    "2.3 my work"
+   ],
+   "toque": 2,
+   "fam": {
+    "Inter": 11336,
+    "Outfit": 1856
+   },
+   "h1": 1,
+   "err": []
+  },
+  "m": {
+   "titulo": "Jorge Suárez | Building Games, Scaling Studios, Documenting the Journey",
+   "lang": "en",
+   "texto": "Saltar al contenido JorgeSuarez Journey Amber Mexico Products Frameworks LAB Moki Studio AI agents make Moki games, in public Moki Method My method to make games with AI Music I am making my first song and you tell me how it sounds GameStory The 20-second video of your game Gamedev Resources for LATAM game devs PapacitoOS The AI system I run my life with Connect ES | EN 🎮 Sound and play COLLABORATING WITH THE FUTURE OF GAMING. SCROLL GAME DEV VETERAN & ENTREPRENEUR (20+ YEARS) Collaborating with the future of Gaming. I run Amber México, a game studio in Guadalajara working with publishers worldwide, and I've spent two decades founding studios. We're not gurus, we're documenting the journey. Club Access My Story 20+ years in games 20 → 200+ people at Amber México 2.2M+ Shark Tank views Forbes 30 Promesas Shark Tank México Cinépolis Seedcamp Winner MBA 2023 Tec de Monterrey MOKI STUDIO MUSIC How should my first song begin? I recorded one note on my synth. Listen to it two ways and tell me which one feels like waking up. Try episode 00 Explore the project SOCIAL PROOF & INDUSTRY RECOGNITION “Jorge is a visionary leader, whose humanity shines bright and inspires all those around him.” Mihai Pohonţu CEO of Amber “The heart and soul of Game Development in Mexico. He leads by inspiring others.” Bradd McBrearty Creative Director (Ex-Apple, Disney, EA) “Amazing gaming veteran who leads by example. Always guided by kind soul and sharp instincts.” Vlad Popovici COO | Tech Leader | Boar",
+   "ancho": 360,
+   "W": 360,
+   "alto": 29472,
+   "des": [
+    "DIV.hero__front 386",
+    "IMG. 386",
+    "UL.marquee__track 6992",
+    "LI.quote 480",
+    "A. 480",
+    "BLOCKQUOTE. 455",
+    "SPAN.quote__who 455",
+    "B. 455"
+   ],
+   "chico": 1,
+   "chicoEj": [
+    "11 Moki Studio Music"
+   ],
+   "contraste": 3,
+   "conEj": [
+    "2.3 Initiatives",
+    "2.3 Frameworks",
+    "2.3 my work"
+   ],
+   "toque": 2,
+   "fam": {
+    "Inter": 12163,
+    "Outfit": 1849
    },
    "h1": 1,
    "err": []
