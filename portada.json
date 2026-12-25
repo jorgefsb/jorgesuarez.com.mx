@@ -2,26 +2,17 @@
  {
   "id": "pulido",
   "dir": "portada",
-  "como": "https://jorgesuarez.com.mx",
-  "abrem": [
-   ".hud__burger",
-   ".hud__burger"
-  ]
+  "como": "https://jorgesuarez.com.mx"
  },
  {
   "id": "pulido-en",
   "dir": "portada",
   "como": "https://jorgesuarez.com.mx",
   "path": "/?lang=en",
-  "cel": 360,
-  "ch": 700,
-  "dw": 1366,
-  "dh": 650,
+  "cel": 390,
+  "ch": 664,
+  "dw": 1100,
+  "dh": 800,
   "rapido": true
- },
- {
-  "id": "vivo2",
-  "url": "https://jorgesuarez.com.mx",
-  "path": "/?c=fallas2512"
  }
 ]
