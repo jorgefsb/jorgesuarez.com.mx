@@ -2,11 +2,11 @@
  "mpb-junto": {
   "d": {
    "titulo": "MPB - Master Prompt Builder",
-   "lang": "es-MX",
-   "texto": "Saltar al contenido JorgeSuarez.com.mx Master Prompt Builder Cómo funciona Acceso VIP ES EN 🔊 JorgeSuarez .com.mx Hecho con amor ❤️🎮 por JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacidad: tus respuestas se guardan en este navegador. Si dejas tu correo en Acceso VIP, ese sí lo guardamos. GitHub 🎮 Animación: Discreta",
+   "lang": "es",
+   "texto": "Saltar al contenido JorgeSuarez.com.mx Master Prompt Builder Cómo funciona Acceso VIP ES EN 🔊 No más chats vacíos. Tu IA por fin te conoce. Contestas una sola vez unas preguntas sobre ti y te llevas tu Master Prompt: un texto que pegas en ChatGPT, Claude o Gemini para que ya sepa quién eres, qué haces y cómo te gusta que te respondan. Crear el mío gratis Para quien ya usa IA. Sin tarjeta de crédito. mi_master_prompt.md (ejemplo) Quién soy Coordino eventos. Todo el día trato con clientes y proveedores. Cómo quiero que me respondas Corto, de tú y sin rodeos. Primero la respuesta, luego el porqué. Mis reglas Siempre: ponme los pendientes en una lista con fecha. Nunca: inventes precios. Si te falta un dato, pregúntame. ¿Por qué sigues presentándote? Cada chat nuevo es un desconocido: no sabe qué herramientas usas, cómo hablas ni qué esperas de un buen trabajo. Sin Master Prompt Tú: Avísale a un cliente que la entrega se atrasa dos días. IA: Estimado cliente: por medio de la presente le informamos... Tú: No, a mis clientes les hablo de tú y les escribo corto... Y otra vez a explicarle, en cada chat nuevo. Con tu Master Prompt Tú: Avísale a un cliente que la entrega se atrasa dos días. IA: Hola, tu entrega se atrasa dos días. Te escribo en cuanto salga. IA: ¿Le pongo la fecha nueva? Pásamela, no la tengo. Ya sabía cómo les hablas y que no debe inventar. Tu Master Prompt en 3 pasos Contestas, pones tus reglas y lo copias. 1. Cuentas quién eres Tu puesto, tu industria, las herramien",
    "ancho": 1440,
    "W": 1440,
-   "alto": 1114,
+   "alto": 2799,
    "des": [],
    "chico": 0,
    "chicoEj": [],
@@ -17,21 +17,19 @@
    ],
    "toque": 0,
    "fam": {
-    "Inter": 273,
-    "Outfit": 39
+    "Inter": 1916,
+    "Outfit": 473
    },
-   "h1": 0,
-   "err": [
-    "TypeError: Cannot read properties of undefined (reading 'createClient')"
-   ]
+   "h1": 1,
+   "err": []
   },
   "m": {
    "titulo": "MPB - Master Prompt Builder",
-   "lang": "es-MX",
-   "texto": "Saltar al contenido Master Prompt Builder ES EN 🔊 JorgeSuarez .com.mx Hecho con amor ❤️🎮 por JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacidad: tus respuestas se guardan en este navegador. Si dejas tu correo en Acceso VIP, ese sí lo guardamos. GitHub 🎮 Animación: Discreta",
+   "lang": "es",
+   "texto": "Saltar al contenido Master Prompt Builder ES EN 🔊 No más chats vacíos. Tu IA por fin te conoce. Contestas una sola vez unas preguntas sobre ti y te llevas tu Master Prompt: un texto que pegas en ChatGPT, Claude o Gemini para que ya sepa quién eres, qué haces y cómo te gusta que te respondan. Crear el mío gratis Para quien ya usa IA. Sin tarjeta de crédito. mi_master_prompt.md (ejemplo) Quién soy Coordino eventos. Todo el día trato con clientes y proveedores. Cómo quiero que me respondas Corto, de tú y sin rodeos. Primero la respuesta, luego el porqué. Mis reglas Siempre: ponme los pendientes en una lista con fecha. Nunca: inventes precios. Si te falta un dato, pregúntame. ¿Por qué sigues presentándote? Cada chat nuevo es un desconocido: no sabe qué herramientas usas, cómo hablas ni qué esperas de un buen trabajo. Sin Master Prompt Tú: Avísale a un cliente que la entrega se atrasa dos días. IA: Estimado cliente: por medio de la presente le informamos... Tú: No, a mis clientes les hablo de tú y les escribo corto... Y otra vez a explicarle, en cada chat nuevo. Con tu Master Prompt Tú: Avísale a un cliente que la entrega se atrasa dos días. IA: Hola, tu entrega se atrasa dos días. Te escribo en cuanto salga. IA: ¿Le pongo la fecha nueva? Pásamela, no la tengo. Ya sabía cómo les hablas y que no debe inventar. Tu Master Prompt en 3 pasos Contestas, pones tus reglas y lo copias. 1. Cuentas quién eres Tu puesto, tu industria, las herramientas que usas y tus manías al trabajar. 2. Po",
    "ancho": 360,
    "W": 360,
-   "alto": 1238,
+   "alto": 4429,
    "des": [],
    "chico": 0,
    "chicoEj": [],
@@ -42,23 +40,21 @@
    ],
    "toque": 0,
    "fam": {
-    "Inter": 232,
-    "Outfit": 39
+    "Inter": 1875,
+    "Outfit": 473
    },
-   "h1": 0,
-   "err": [
-    "TypeError: Cannot read properties of undefined (reading 'createClient')"
-   ]
+   "h1": 1,
+   "err": []
   }
  },
  "mpb-junto-en": {
   "d": {
    "titulo": "MPB - Master Prompt Builder",
    "lang": "en",
-   "texto": "Skip to content JorgeSuarez.com.mx Master Prompt Builder How it works VIP Access ES EN 🔊 JorgeSuarez .com.mx Made with love ❤️🎮 by JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacy: your answers are saved in this browser. If you leave your email in VIP Access, we do store that. GitHub 🎮 Animation: A little",
+   "texto": "Skip to content JorgeSuarez.com.mx Master Prompt Builder How it works VIP Access ES EN 🔊 No more empty chats. Your AI finally knows you. Answer a few questions about yourself once and get your Master Prompt: a text you paste into ChatGPT, Claude or Gemini so it already knows who you are, what you do and how you like your answers. Create mine for free For people already using AI. No credit card required. my_master_prompt.md (example) Who I am I run events. I deal with clients and vendors all day. How I want you to answer Short and friendly. The answer first, then the reason. My rules Always: put my to-dos in a list with dates. Never: make up prices. If something is missing, ask me. Why do you keep introducing yourself? Every new chat is a stranger: it does not know which tools you use, how you speak or what good work means to you. Without a Master Prompt You: Tell a client the delivery is two days late. AI: Dear valued customer, we regret to inform you... You: No, I keep it short and casual with my clients... And you explain it again in every new chat. With your Master Prompt You: Tell a client the delivery is two days late. AI: Hi! Your delivery is running two days late. I will write as soon as it ships. AI: Want the new date in there? Send it to me, I do not have it. It already knew how you talk to them and not to make things up. Your Master Prompt in 3 steps You answer, set your rules and copy it. 1. Say who you are Your role, your industry, the tools you use and your quir",
    "ancho": 1280,
    "W": 1280,
-   "alto": 1114,
+   "alto": 2849,
    "des": [],
    "chico": 0,
    "chicoEj": [],
@@ -69,21 +65,19 @@
    ],
    "toque": 0,
    "fam": {
-    "Inter": 261,
-    "Outfit": 39
+    "Inter": 1887,
+    "Outfit": 480
    },
-   "h1": 0,
-   "err": [
-    "TypeError: Cannot read properties of undefined (reading 'createClient')"
-   ]
+   "h1": 1,
+   "err": []
   },
   "m": {
    "titulo": "MPB - Master Prompt Builder",
    "lang": "en",
-   "texto": "Skip to content Master Prompt Builder ES EN 🔊 JorgeSuarez .com.mx Made with love ❤️🎮 by JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacy: your answers are saved in this browser. If you leave your email in VIP Access, we do store that. GitHub 🎮 Animation: A little",
+   "texto": "Skip to content Master Prompt Builder ES EN 🔊 No more empty chats. Your AI finally knows you. Answer a few questions about yourself once and get your Master Prompt: a text you paste into ChatGPT, Claude or Gemini so it already knows who you are, what you do and how you like your answers. Create mine for free For people already using AI. No credit card required. my_master_prompt.md (example) Who I am I run events. I deal with clients and vendors all day. How I want you to answer Short and friendly. The answer first, then the reason. My rules Always: put my to-dos in a list with dates. Never: make up prices. If something is missing, ask me. Why do you keep introducing yourself? Every new chat is a stranger: it does not know which tools you use, how you speak or what good work means to you. Without a Master Prompt You: Tell a client the delivery is two days late. AI: Dear valued customer, we regret to inform you... You: No, I keep it short and casual with my clients... And you explain it again in every new chat. With your Master Prompt You: Tell a client the delivery is two days late. AI: Hi! Your delivery is running two days late. I will write as soon as it ships. AI: Want the new date in there? Send it to me, I do not have it. It already knew how you talk to them and not to make things up. Your Master Prompt in 3 steps You answer, set your rules and copy it. 1. Say who you are Your role, your industry, the tools you use and your quirks at work. 2. Set your rules What it shoul",
    "ancho": 390,
    "W": 390,
-   "alto": 1218,
+   "alto": 4245,
    "des": [],
    "chico": 0,
    "chicoEj": [],
@@ -94,13 +88,11 @@
    ],
    "toque": 0,
    "fam": {
-    "Inter": 221,
-    "Outfit": 39
+    "Inter": 1847,
+    "Outfit": 480
    },
-   "h1": 0,
-   "err": [
-    "TypeError: Cannot read properties of undefined (reading 'createClient')"
-   ]
+   "h1": 1,
+   "err": []
   }
  }
 }
