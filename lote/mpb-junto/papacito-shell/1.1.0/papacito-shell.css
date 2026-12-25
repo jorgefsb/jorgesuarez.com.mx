@@ -1,0 +1,178 @@
+/* Las fuentes van aparte en papacito-shell-fuentes.css (inclúyelo solo si el sitio no carga Outfit 700 e Inter 400). */
+/* PapacitoOS · shell común 1.0.0 · brandkit.jorgesuarez.com.mx (tokens 0.3, juice 1.2.0).
+   Compatible con la Sala: usa .os-chrome, .os-chrome-row, .wordmark, .lang y .papacito-footer.
+   Todo lo nuevo vive bajo el prefijo .ps- para no pisar el CSS de cada sitio. */
+:root{
+  --brand-background:#0A0A0A;--brand-surface:#161616;--brand-accent:#FF6B35;--brand-accent-warm:#FFA500;
+  --brand-text-on-dark:#FFFFFF;--brand-paper:#F4E8D5;--brand-kraft:#B99168;--brand-ink:#22211F;
+  --brand-text-muted:#B7B3AD;--brand-border:#8A7E70;
+  --brand-font-heading:Outfit,Inter,system-ui,sans-serif;--brand-font-body:Inter,system-ui,sans-serif;
+  --brand-radius-control:6px;--brand-radius-card:12px;--brand-radius-panel:18px;--brand-radius-pill:999px;
+  --ps-bg:var(--brand-background);--ps-surface:var(--brand-surface);--ps-orange:var(--brand-accent);
+  --ps-cream:var(--brand-paper);--ps-ink:var(--brand-ink);--ps-muted:var(--brand-text-muted);--ps-line:#8A7E7066;
+  --ps-head:var(--brand-font-heading);--ps-body:var(--brand-font-body);
+  --ps-bar-h:64px;--os-chrome-h:64px;--ps-side-w:264px;
+  --jz-dur-fast:120ms;--jz-dur-base:200ms;--jz-dur-slow:320ms;
+  --jz-ease-out:cubic-bezier(.2,.8,.2,1);--jz-ease-pop:cubic-bezier(.34,1.56,.64,1);
+  --jz-c1:#FF6B35;--jz-c2:#FFA500;--jz-c3:#F4E8D5
+}
+/* Textura de puntos del brandkit. Un sitio la apaga con <html data-ps-textura="no">. */
+html:not([data-ps-textura=no]) body.ps-body{background-color:var(--ps-bg);background-image:radial-gradient(circle,rgba(244,232,213,.14) 1px,transparent 1.2px);background-size:22px 22px}
+body.ps-body{margin:0;color:var(--ps-cream);font-family:var(--ps-body);overflow-x:clip}
+.ps-body :focus-visible{outline:2px solid var(--ps-orange);outline-offset:2px}
+.ps-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ps-skip{position:absolute;left:8px;top:-60px;z-index:100;background:var(--ps-orange);color:var(--ps-ink);padding:10px 14px;border-radius:6px;font:700 15px var(--ps-body);text-decoration:none}
+.ps-skip:focus{top:8px}
+
+/* ---------- Barra de arriba ---------- */
+papacito-barra{display:block;position:sticky;top:0;z-index:40}
+.ps-bar{background:var(--ps-bg);border-bottom:1px solid var(--ps-line);font-family:var(--ps-body);color:var(--ps-cream)}
+.ps-bar .os-chrome-row,.ps-bar__row{display:flex;align-items:center;gap:6px 10px;min-height:var(--ps-bar-h);padding:6px 14px;box-sizing:border-box;flex-wrap:nowrap}
+.ps-home{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--ps-cream);flex:0 0 auto}
+.ps-home .os-moki{width:34px;height:auto;display:block}
+.ps-bar .wordmark{font:700 20px/24px var(--ps-head);color:var(--ps-cream);letter-spacing:-.01em;white-space:nowrap}
+.ps-bar .wordmark span{color:var(--ps-orange)}
+.ps-crumbs{display:flex;align-items:center;min-width:0;flex:1 1 auto;overflow:hidden}
+.ps-crumbs ol{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0;min-width:0;max-width:100%;overflow:hidden;white-space:nowrap}
+.ps-crumbs li{display:flex;align-items:center;gap:4px;min-width:0;overflow:hidden;flex:0 1 auto;color:var(--ps-muted);font-size:14px}
+.ps-crumbs li+li::before{content:"›";color:var(--ps-line);padding:0 2px;flex:0 0 auto}
+.ps-crumbs li:last-child{flex:1 1 8rem;min-width:0}
+.ps-crumbs a,.ps-crumbs [aria-current=page]{display:block;min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-height:44px;line-height:44px;padding:0 4px;border-radius:6px}
+.ps-crumbs a{color:var(--ps-muted);text-decoration:none}
+.ps-crumbs a:hover{color:var(--ps-cream)}
+.ps-crumbs [aria-current=page]{color:var(--ps-cream)}
+.ps-tools{display:flex;align-items:center;gap:6px;margin-left:auto;flex:0 0 auto}
+.ps-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;padding:0 12px;box-sizing:border-box;border:1px solid var(--ps-line);border-radius:var(--brand-radius-control);background:var(--ps-surface);color:var(--ps-cream);font:400 14px/1 var(--ps-body);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ps-btn:hover{border-color:var(--ps-orange)}
+.ps-btn[aria-expanded=true]{border-color:var(--ps-orange);background:#FF6B351f}
+.ps-btn svg{width:18px;height:18px;flex:0 0 auto}
+.ps-btn--sala{background:var(--ps-orange);border-color:var(--ps-orange);color:var(--ps-ink);font-weight:700}
+.ps-btn--sala:hover{background:#ff7d4d}
+.ps-kbd{font:400 12px/1 ui-monospace,Menlo,monospace;color:var(--ps-muted);border:1px solid var(--ps-line);border-radius:4px;padding:3px 5px}
+.ps-bar .lang{display:flex;gap:2px;margin:0;border:1px solid var(--ps-line);border-radius:var(--brand-radius-control);padding:2px;background:var(--ps-surface)}
+.ps-bar .lang button{min-height:38px;min-width:40px;padding:0 8px;border:0;border-radius:4px;background:transparent;color:var(--ps-cream);font:400 14px var(--ps-body);cursor:pointer}
+.ps-bar .lang button[aria-pressed=true]{background:var(--ps-orange);color:var(--ps-ink);font-weight:700}
+.ps-bar .juice-sfx{min-height:44px;min-width:44px}
+.ps-burger,.ps-lang-1{display:none}
+.ps-cmdk input::-webkit-search-cancel-button{display:none}
+.ps-cmdk input:focus-visible{outline:none}
+
+/* ---------- Menú de apps (app switcher) ---------- */
+.ps-apps{position:absolute;right:14px;top:calc(100% + 6px);width:min(720px,calc(100vw - 28px));max-height:min(78vh,720px);overflow:auto;overscroll-behavior:contain;background:var(--ps-bg);border:1px solid var(--ps-line);border-radius:var(--brand-radius-panel);box-shadow:0 24px 60px #000c;padding:14px;box-sizing:border-box;z-index:45}
+.ps-apps[hidden],.ps-cmdk[hidden]{display:none}
+.ps-apps__head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 4px 10px}
+.ps-apps__head p{margin:0 auto 0 0;color:var(--ps-muted);font-size:14px}
+.ps-group{border-top:1px solid var(--ps-line)}
+.ps-group>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 6px;cursor:pointer;font:700 15px var(--ps-head);color:var(--ps-cream);border-radius:8px}
+.ps-group>summary::-webkit-details-marker{display:none}
+.ps-group>summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--ps-muted);border-bottom:2px solid var(--ps-muted);transform:rotate(45deg);transition:transform var(--jz-dur-base) var(--jz-ease-out);margin-right:6px}
+.ps-group[open]>summary::after{transform:rotate(-135deg)}
+.ps-group>summary small{font:400 13px var(--ps-body);color:var(--ps-muted);margin-left:8px}
+.ps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px;padding:4px 0 12px}
+.ps-tile{display:flex;flex-direction:column;gap:2px;padding:10px 12px;min-height:44px;border-radius:var(--brand-radius-card);border:1px solid transparent;color:var(--ps-cream);text-decoration:none;background:#16161699}
+.ps-tile:hover,.ps-tile:focus-visible{border-color:var(--ps-orange);background:#FF6B3514}
+.ps-tile b{font:700 15px/20px var(--ps-head)}
+.ps-tile small{color:var(--ps-muted);font-size:13px;line-height:18px}
+.ps-tile[aria-current=page]{border-color:var(--ps-orange)}
+.ps-tile .ps-lock{font-size:12px;color:var(--ps-muted)}
+
+/* ---------- Buscador global (Cmd-K) ---------- */
+.ps-cmdk{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-start;justify-content:center;padding:10vh 14px 14px;background:#0A0A0Acc;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.ps-cmdk__box{width:min(640px,100%);background:var(--ps-bg);border:1px solid var(--ps-line);border-radius:var(--brand-radius-panel);box-shadow:0 30px 80px #000;overflow:hidden;font-family:var(--ps-body)}
+.ps-cmdk__in{display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1px solid var(--ps-line)}
+.ps-cmdk__in svg{width:20px;height:20px;color:var(--ps-orange)}
+.ps-cmdk input{flex:1;min-height:56px;border:0;background:transparent;color:var(--ps-cream);font:400 17px var(--ps-body);outline:none}
+.ps-cmdk ul{list-style:none;margin:0;padding:6px;max-height:min(60vh,520px);overflow:auto}
+.ps-cmdk li[role=option]{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;cursor:pointer;min-height:44px;box-sizing:border-box}
+.ps-cmdk li[aria-selected=true]{background:#FF6B351f;box-shadow:inset 3px 0 0 var(--ps-orange)}
+.ps-cmdk li b{font:700 15px var(--ps-head);color:var(--ps-cream)}
+.ps-cmdk li small{display:block;color:var(--ps-muted);font-size:13px}
+.ps-cmdk li .ps-where{margin-left:auto;color:var(--ps-muted);font-size:12px;white-space:nowrap}
+.ps-cmdk .ps-cmdk__sec{padding:10px 12px 4px;color:var(--ps-muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.ps-cmdk__foot{display:flex;gap:14px;padding:10px 14px;border-top:1px solid var(--ps-line);color:var(--ps-muted);font-size:12px}
+.ps-cmdk mark{background:none;color:var(--ps-orange)}
+
+/* ---------- Barra lateral plegable y cajón en el celular ---------- */
+[data-ps-lateral]{transition:width var(--jz-dur-slow) var(--jz-ease-out),transform var(--jz-dur-slow) var(--jz-ease-out)}
+html[data-ps-lateral=plegada] [data-ps-lateral]{width:64px!important;overflow:hidden}
+html[data-ps-lateral=plegada] [data-ps-lateral] small,html[data-ps-lateral=plegada] [data-ps-lateral] .ps-ocultable{display:none}
+.ps-plegar{position:sticky;bottom:8px;margin:8px}
+.ps-scrim{position:fixed;inset:0;background:#0A0A0Ab3;z-index:49}
+.ps-scrim[hidden]{display:none}
+details.ps-seccion{border:1px solid var(--ps-line);border-radius:var(--brand-radius-card);margin:12px 0;background:#16161680}
+details.ps-seccion>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 16px;font:700 17px var(--ps-head)}
+details.ps-seccion>summary::-webkit-details-marker{display:none}
+details.ps-seccion>summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--ps-muted);border-bottom:2px solid var(--ps-muted);transform:rotate(45deg);transition:transform var(--jz-dur-base) var(--jz-ease-out)}
+details.ps-seccion[open]>summary::after{transform:rotate(-135deg)}
+details.ps-seccion>:not(summary){padding:0 16px 16px}
+
+/* ---------- Tooltip ---------- */
+.ps-tip{position:fixed;z-index:80;max-width:260px;padding:8px 10px;border-radius:8px;background:var(--ps-cream);color:var(--ps-ink);font:400 13px/18px var(--ps-body);box-shadow:0 8px 24px #000a;pointer-events:none;opacity:0;transform:translateY(4px) scale(.96);transition:opacity var(--jz-dur-fast) var(--jz-ease-out),transform var(--jz-dur-base) var(--jz-ease-pop)}
+.ps-tip.is-on{opacity:1;transform:none}
+.ps-tip::after{content:"";position:absolute;left:var(--ps-tip-x,50%);width:8px;height:8px;background:var(--ps-cream);transform:translateX(-50%) rotate(45deg)}
+.ps-tip[data-lado=abajo]::after{top:-4px}
+.ps-tip[data-lado=arriba]::after{bottom:-4px}
+
+/* ---------- Vacío y cargando ---------- */
+.ps-vacio{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:32px 16px;color:var(--ps-muted);border:1px dashed var(--ps-line);border-radius:var(--brand-radius-card)}
+.ps-vacio img{width:84px;height:auto}
+.ps-vacio b{font:700 17px var(--ps-head);color:var(--ps-cream)}
+.ps-vacio p{margin:0;max-width:40ch;font-size:15px;line-height:22px}
+.ps-cargando{position:relative;overflow:hidden;background:var(--ps-surface);border-radius:var(--brand-radius-card);min-height:16px}
+.ps-cargando::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,#F4E8D514,transparent);animation:ps-brillo 1.3s var(--jz-ease-out) infinite}
+@keyframes ps-brillo{to{transform:translateX(100%)}}
+.ps-esqueleto{display:grid;gap:10px}
+.ps-esqueleto .ps-cargando:nth-child(1){height:22px;width:40%}
+.ps-esqueleto .ps-cargando:nth-child(n+2){height:64px}
+
+/* ---------- Pie común (mismo que la Sala) ---------- */
+papacito-pie{display:block}
+.papacito-footer{border-top:1px solid var(--ps-line);padding:20px 16px 32px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;background:var(--ps-bg);position:relative;z-index:1;font-family:var(--ps-body)}
+.papacito-footer .home-back,.papacito-footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--ps-orange);text-decoration:none;font-size:14px}
+.papacito-footer__links{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;padding:0;list-style:none}
+.papacito-footer__links a{color:var(--ps-muted)}
+.papacito-footer__links a:hover{color:var(--ps-cream)}
+.papacito-footer__sign{margin:0 0 0 auto;color:var(--ps-muted);font-size:14px;line-height:20px}
+.papacito-footer__sign a{display:inline;min-height:0}
+
+/* ---------- Celular ---------- */
+@media (max-width:860px){
+  .ps-btn__txt,.ps-kbd,.ps-bar .jz-lvl__label,.ps-bar .jz-feel__label{display:none}
+  .ps-btn{padding:0 10px}
+  .ps-burger,.ps-lang-1{display:inline-flex}
+  .ps-bar .lang{display:none}
+  .ps-btn--sala .ps-btn__txt{display:none}
+  .ps-tools{gap:4px}
+  .ps-crumbs{order:9;flex-basis:100%;overflow-x:auto;scrollbar-width:none}
+  .ps-bar .os-chrome-row,.ps-bar__row{flex-wrap:wrap;padding:4px 8px;gap:4px 6px}
+  .ps-crumbs a,.ps-crumbs [aria-current=page]{min-height:36px;line-height:36px}
+  .ps-home .wordmark{font-size:18px}
+  .ps-apps{position:fixed;inset:auto 0 0 0;top:auto;width:100%;max-height:86vh;border-radius:18px 18px 0 0}
+  .ps-grid{grid-template-columns:1fr 1fr}
+  [data-ps-lateral]{position:fixed!important;inset:0 auto 0 0!important;height:auto!important;max-height:none!important;width:min(86vw,320px)!important;z-index:50;padding-top:16px!important;transform:translateX(-102%);background:var(--ps-bg);overflow:auto;box-shadow:12px 0 40px #000c}
+  html[data-ps-cajon=abierto] [data-ps-lateral]{transform:none}
+  html[data-ps-lateral=plegada] [data-ps-lateral] small{display:block}
+  .ps-plegar{display:none}
+  .papacito-footer__sign{margin-left:0}
+}
+@media (max-width:400px){
+  .ps-home .wordmark{display:none}
+  .ps-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .ps-tip,.ps-group>summary::after,details.ps-seccion>summary::after,[data-ps-lateral]{transition:none!important}
+  .ps-tip{transform:none}
+  .ps-cargando::after{animation:none}
+}
+
+/* Botones propios del sitio dentro de la barra común */
+.ps-acciones{display:flex;align-items:center;gap:6px}
+.ps-acciones>*{min-height:44px}
+.ps-apps__sitio{padding:0 4px 12px}
+.ps-apps__sitio[hidden]{display:none}
+.ps-apps__titulo{margin:0 0 8px;color:var(--ps-muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.ps-apps__sitio .ps-acciones{flex-wrap:wrap}
+/* Sonido siempre a la vista (pedido de Jorge 5-dic): en celular la barra común tiene espacio para 🔇 junto al botón de juego.
+   El panel de juego sigue igual; solo se muestra el botón de sonido que juice-menu esconde por debajo de 981 px. */
+@media (max-width:980px){.ps-bar .jz-dock>.juice-sfx{display:inline-flex!important;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0}.ps-bar .jz-dock>.juice-sfx .juice-sfx__label{display:none}}
+@media (max-width:360px){.ps-bar .ps-tools [data-ps-accion=apps]{display:none}}

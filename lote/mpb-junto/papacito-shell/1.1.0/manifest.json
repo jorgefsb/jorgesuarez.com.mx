@@ -1,0 +1,16 @@
+{
+ "name": "papacito-shell",
+ "version": "1.1.0",
+ "copia": "ligera: sin fuentes ni Moki; usa /juice/1.2.1/ del mismo sitio",
+ "files": {
+  "directorio.json": {
+   "sha256": "3cd86792a50f2b02e7056a081e097774f3a1ab93b5fa7217055b18c205a5675d"
+  },
+  "papacito-shell.css": {
+   "sha256": "3c174024d7bd4da46172f0d95d2801499b4585b1e854466bba832c54f2624c94"
+  },
+  "papacito-shell.js": {
+   "sha256": "6f0c770f6847ff9f0b3d1439afd69f238ae66cbef75ac17a3384acde2ddbfa8b"
+  }
+ }
+}

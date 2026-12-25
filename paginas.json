@@ -1,14 +1,1 @@
-[
- {
-  "id": "mpb-junto",
-  "dir": "mpb-junto",
-  "dw": 1440,
-  "cel": 360
- },
- {
-  "id": "mpb-junto-en",
-  "dir": "mpb-junto",
-  "path": "/?lang=en",
-  "dw": 1280
- }
-]
+[{"id": "mpb-junto", "dir": "mpb-junto", "dw": 1440, "cel": 360}, {"id": "mpb-junto-en", "dir": "mpb-junto", "path": "/?lang=en", "dw": 1280}]

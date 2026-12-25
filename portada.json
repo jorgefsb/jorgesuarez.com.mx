@@ -2,17 +2,57 @@
  {
   "id": "pulido",
   "dir": "portada",
-  "como": "https://jorgesuarez.com.mx"
+  "como": "https://jorgesuarez.com.mx",
+  "rapido": true
  },
  {
-  "id": "pulido-en",
+  "id": "p1",
   "dir": "portada",
   "como": "https://jorgesuarez.com.mx",
+  "rapido": true,
+  "path": "/?lang=es",
+  "cel": 390,
+  "ch": 664,
+  "solo": "m"
+ },
+ {
+  "id": "p2",
+  "dir": "portada",
+  "como": "https://jorgesuarez.com.mx",
+  "rapido": true,
   "path": "/?lang=en",
   "cel": 390,
   "ch": 664,
-  "dw": 1100,
-  "dh": 800,
-  "rapido": true
+  "solo": "m"
+ },
+ {
+  "id": "p3",
+  "dir": "portada",
+  "como": "https://jorgesuarez.com.mx",
+  "rapido": true,
+  "path": "/?lang=es",
+  "cel": 360,
+  "ch": 640,
+  "solo": "m"
+ },
+ {
+  "id": "p4",
+  "dir": "portada",
+  "como": "https://jorgesuarez.com.mx",
+  "rapido": true,
+  "path": "/?lang=en",
+  "cel": 360,
+  "ch": 640,
+  "solo": "m"
+ },
+ {
+  "id": "p5",
+  "dir": "portada",
+  "como": "https://jorgesuarez.com.mx",
+  "rapido": true,
+  "path": "/?lang=es",
+  "cel": 375,
+  "ch": 560,
+  "solo": "m"
  }
 ]
