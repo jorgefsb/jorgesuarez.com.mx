@@ -1,0 +1,169 @@
+{
+ "d": {
+  "cortados": [],
+  "alto": 2799,
+  "ancho": 1440,
+  "perf": {
+   "lcp": 444,
+   "el": "H1. ",
+   "cls": 0.002801783264746228,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "DIV",
+    "id": "",
+    "c": "mpb-hero__text",
+    "y": 175,
+    "h": 360,
+    "palabras": 61,
+    "titulo": "No más chats vacíos.\nTu IA por fin te conoce."
+   },
+   {
+    "t": "DIV",
+    "id": "",
+    "c": "mpb-hoja",
+    "y": 129,
+    "h": 452,
+    "palabras": 51,
+    "titulo": ""
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "papacito-footer",
+    "y": 2610,
+    "h": 189,
+    "palabras": 40,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    1839,
+    "161x39",
+    "Saltar al contenido",
+    "#ps-main"
+   ],
+   [
+    1909,
+    "34x44",
+    "",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    1909,
+    "148x44",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    1908,
+    "150x46",
+    "Cómo funciona",
+    "#how-it-works"
+   ],
+   [
+    1909,
+    "120x44",
+    "Acceso VIP",
+    ""
+   ],
+   [
+    1909,
+    "44x44",
+    "Buscar",
+    ""
+   ],
+   [
+    1909,
+    "44x44",
+    "Apps",
+    ""
+   ],
+   [
+    1909,
+    "44x44",
+    "ES",
+    ""
+   ],
+   [
+    1909,
+    "44x44",
+    "EN",
+    ""
+   ],
+   [
+    1909,
+    "44x44",
+    "🔊",
+    ""
+   ],
+   [
+    435,
+    "222x60",
+    "Crear el mío gratis",
+    ""
+   ],
+   [
+    464,
+    "136x145",
+    "",
+    ""
+   ],
+   [
+    2430,
+    "222x60",
+    "Crear el mío gratis",
+    ""
+   ],
+   [
+    2651,
+    "197x44",
+    "JorgeSuarez .com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    2695,
+    "140x44",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    2715,
+    "45x44",
+    "GitHub",
+    "https://github.com/jorgefsb/master-prompt-builder"
+   ],
+   [
+    2715,
+    "156x44",
+    "🎮 Animación: Discreta",
+    ""
+   ]
+  ],
+  "kb": 361,
+  "archivos": 32,
+  "pesados": [
+   "48 KB /js/app.js",
+   "48 KB https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
+   "43 KB /papacito-shell/1.1.0/papacito-shell.js",
+   "32 KB /js/wizard.js",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "19 KB /css/styles.css",
+   "17 KB /fonts/inter-400.woff2",
+   "15 KB /papacito-shell/1.1.0/papacito-shell.css",
+   "14 KB /fonts/outfit-700.woff2",
+   "12 KB /css/portada.css",
+   "11 KB /juice/1.2.1/juice.js",
+   "8 KB /js/data.js",
+   "7 KB /brand/0.3/moki-parche-derecho-160.webp",
+   "7 KB /js/export.js",
+   "6 KB /css/animations.css",
+   "5 KB /js/generator.js",
+   "5 KB /",
+   "5 KB /juice/1.2.1/juice-menu.js"
+  ],
+  "err": []
+ }
+}

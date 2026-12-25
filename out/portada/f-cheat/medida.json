@@ -1,0 +1,1845 @@
+{
+ "d": {
+  "cortados": [],
+  "pie": 97,
+  "alto": 7417,
+  "ancho": 1440,
+  "perf": {
+   "lcp": 468,
+   "el": "H1. ",
+   "cls": 0.013870370370370371,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "DIV",
+    "id": "",
+    "c": "mesa ancho",
+    "y": 65,
+    "h": 2102,
+    "palabras": 570,
+    "titulo": "1000 juegos que sí pegaron. Cada cifra, con su fuente"
+   },
+   {
+    "t": "SECTION",
+    "id": "inicio",
+    "c": "intro",
+    "y": 105,
+    "h": 420,
+    "palabras": 58,
+    "titulo": "1000 juegos que sí pegaron. Cada cifra, con su fuente"
+   },
+   {
+    "t": "SECTION",
+    "id": "catalogo",
+    "c": "lista-juegos",
+    "y": 525,
+    "h": 1642,
+    "palabras": 471,
+    "titulo": "Los juegos"
+   },
+   {
+    "t": "SECTION",
+    "id": "elementos",
+    "c": "ancho desarme",
+    "y": 2167,
+    "h": 616,
+    "palabras": 104,
+    "titulo": "Así se desarma un juego"
+   },
+   {
+    "t": "SECTION",
+    "id": "problema",
+    "c": "ancho sirve",
+    "y": 2783,
+    "h": 370,
+    "palabras": 84,
+    "titulo": "Un hit no avisa"
+   },
+   {
+    "t": "SECTION",
+    "id": "metodo",
+    "c": "papel",
+    "y": 3153,
+    "h": 763,
+    "palabras": 196,
+    "titulo": "De dónde sale cada dato"
+   },
+   {
+    "t": "SECTION",
+    "id": "agentes",
+    "c": "ancho agentes",
+    "y": 3916,
+    "h": 398,
+    "palabras": 54,
+    "titulo": "Tu agente también puede preguntar"
+   },
+   {
+    "t": "SECTION",
+    "id": "comparativa",
+    "c": "ancho",
+    "y": 4314,
+    "h": 2165,
+    "palabras": 641,
+    "titulo": "Al lado de quien ya existe"
+   },
+   {
+    "t": "SECTION",
+    "id": "acceso",
+    "c": "ancho acceso",
+    "y": 6479,
+    "h": 305,
+    "palabras": 45,
+    "titulo": "Gratis para arrancar, completo con llave"
+   },
+   {
+    "t": "SECTION",
+    "id": "lista",
+    "c": "papel",
+    "y": 6784,
+    "h": 384,
+    "palabras": 19,
+    "titulo": "Te aviso cuando salgan las fichas desarmadas"
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot ancho",
+    "y": 7168,
+    "h": 152,
+    "palabras": 50,
+    "titulo": ""
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "papacito-footer",
+    "y": 7320,
+    "h": 97,
+    "palabras": 15,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    6457,
+    "161x39",
+    "Saltar al contenido",
+    "#contenido"
+   ],
+   [
+    6527,
+    "237x44",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    6527,
+    "85x44",
+    "Catálogo",
+    "#catalogo"
+   ],
+   [
+    6527,
+    "110x44",
+    "Comparativa",
+    "#comparativa"
+   ],
+   [
+    6527,
+    "160x44",
+    "Buscar Ctrl K",
+    ""
+   ],
+   [
+    6527,
+    "87x44",
+    "Apps",
+    ""
+   ],
+   [
+    6530,
+    "40x38",
+    "ES",
+    ""
+   ],
+   [
+    6530,
+    "40x38",
+    "EN",
+    ""
+   ],
+   [
+    6527,
+    "90x44",
+    "🔊 Sonido",
+    ""
+   ],
+   [
+    6527,
+    "144x44",
+    "🎮 Juega: Poquito",
+    ""
+   ],
+   [
+    381,
+    "97x52",
+    "Buscar",
+    ""
+   ],
+   [
+    481,
+    "184x44",
+    "Hacer el recorrido 3D",
+    "recorrido.html"
+   ],
+   [
+    553,
+    "110x44",
+    "Nintendo",
+    ""
+   ],
+   [
+    553,
+    "124x44",
+    "PlayStation",
+    ""
+   ],
+   [
+    553,
+    "85x44",
+    "Xbox",
+    ""
+   ],
+   [
+    553,
+    "69x44",
+    "PC",
+    ""
+   ],
+   [
+    553,
+    "85x44",
+    "Móvil",
+    ""
+   ],
+   [
+    553,
+    "98x44",
+    "Arcade",
+    ""
+   ],
+   [
+    553,
+    "86x44",
+    "Otras",
+    ""
+   ],
+   [
+    1069,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1165,
+    "150x44",
+    "",
+    "https://opencritic.com/game/194/minecraft"
+   ],
+   [
+    1439,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1069,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1165,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/2013_in_video_games"
+   ],
+   [
+    1459,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1069,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1165,
+    "150x44",
+    "",
+    "https://opencritic.com/game/7409/animal-crossing-new-horizons"
+   ],
+   [
+    1379,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1069,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1165,
+    "150x44",
+    "",
+    "https://opencritic.com/game/3717/red-dead-redemption-2"
+   ],
+   [
+    1439,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1069,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1165,
+    "150x44",
+    "",
+    "https://opencritic.com/game/12090/elden-ring"
+   ],
+   [
+    1419,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1069,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1165,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/2012_in_video_games"
+   ],
+   [
+    1419,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1408,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1504,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/2011_in_video_games"
+   ],
+   [
+    1738,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1458,
+    "150x44",
+    "",
+    "https://opencritic.com/game/1064/mario-kart-8"
+   ],
+   [
+    1692,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1408,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1504,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/2015_in_video_games"
+   ],
+   [
+    1778,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1408,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1504,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/2000_in_video_games"
+   ],
+   [
+    1718,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1408,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1504,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/2016_in_video_games"
+   ],
+   [
+    1778,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1408,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1504,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/Wii_Sports"
+   ],
+   [
+    1718,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1746,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1842,
+    "150x44",
+    "",
+    "https://opencritic.com/game/1548/the-legend-of-zelda-breath-of-the-wild"
+   ],
+   [
+    2056,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1746,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1842,
+    "150x44",
+    "",
+    "https://opencritic.com/game/6223/super-smash-bros-ultimate"
+   ],
+   [
+    2056,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1746,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1842,
+    "150x44",
+    "",
+    "https://opencritic.com/game/4504/super-mario-odyssey"
+   ],
+   [
+    2056,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1746,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1842,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/2008_in_video_games"
+   ],
+   [
+    2076,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1746,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1842,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/2004_in_video_games"
+   ],
+   [
+    2056,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1746,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1842,
+    "150x44",
+    "",
+    "https://opencritic.com/game/1508/fallout-4"
+   ],
+   [
+    2096,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_Game_of_the_Year_awards"
+   ],
+   [
+    2085,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    2181,
+    "150x44",
+    "",
+    "https://opencritic.com/game/4903/monster-hunter-world"
+   ],
+   [
+    2415,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_Game_of_the_Year_awards"
+   ],
+   [
+    2085,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    2181,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/Wii_Fit"
+   ],
+   [
+    2375,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_Game_of_the_Year_awards"
+   ],
+   [
+    2085,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_PlayStation_4_video_games"
+   ],
+   [
+    2181,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/2015_in_video_games"
+   ],
+   [
+    2415,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    2085,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    2181,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)"
+   ],
+   [
+    2475,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    2085,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_video_games"
+   ],
+   [
+    2181,
+    "150x44",
+    "",
+    "https://opencritic.com/game/14343/the-legend-of-zelda-tears-of-the-kingdom"
+   ],
+   [
+    2375,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_Game_of_the_Year_awards"
+   ],
+   [
+    2085,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    2181,
+    "150x44",
+    "",
+    "https://opencritic.com/game/10974/it-takes-two"
+   ],
+   [
+    2435,
+    "159x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_Game_of_the_Year_awards"
+   ],
+   [
+    2059,
+    "280x48",
+    "Ver 24 más",
+    ""
+   ],
+   [
+    57,
+    "101x48",
+    "Moki está escondido aquí. Pícale.",
+    ""
+   ],
+   [
+    2679,
+    "220x48",
+    "Avísame cuando salgan",
+    "#lista"
+   ],
+   [
+    2681,
+    "193x44",
+    "Ver la guía con dibujos",
+    "/guia/"
+   ],
+   [
+    3105,
+    "101x48",
+    "Moki está escondido aquí. Pícale.",
+    ""
+   ],
+   [
+    3510,
+    "279x44",
+    "List of best-selling video games",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    3510,
+    "279x44",
+    "OpenCritic",
+    "https://opencritic.com/"
+   ],
+   [
+    3510,
+    "279x44",
+    "GDC Vault",
+    "https://www.gdcvault.com/"
+   ],
+   [
+    3510,
+    "279x44",
+    "Steam stats",
+    "https://store.steampowered.com/stats/"
+   ],
+   [
+    4531,
+    "95x44",
+    "MobyGames",
+    "https://www.mobygames.com/info/about/"
+   ],
+   [
+    4531,
+    "40x44",
+    "IGDB",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    4531,
+    "122x44",
+    "HowLongToBeat",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    4531,
+    "78x44",
+    "GDC Vault",
+    "https://gdcvault.com/"
+   ],
+   [
+    4531,
+    "142x44",
+    "Game UI Database",
+    "https://www.gameuidatabase.com/"
+   ],
+   [
+    4688,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    4768,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/info/about/"
+   ],
+   [
+    4668,
+    "45x44",
+    "Fuente",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    4708,
+    "45x44",
+    "Fuente",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    4708,
+    "45x44",
+    "Fuente",
+    "https://gdcvault.com/"
+   ],
+   [
+    4688,
+    "45x44",
+    "Fuente",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    4905,
+    "62x44",
+    "Ver cómo",
+    "#elementos"
+   ],
+   [
+    4925,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    4945,
+    "45x44",
+    "Fuente",
+    "https://gdcvault.com/help.php"
+   ],
+   [
+    4905,
+    "45x44",
+    "Fuente",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    5082,
+    "45x44",
+    "Fuente",
+    "https://diseccion.jorgesuarez.com.mx/health"
+   ],
+   [
+    5122,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/info/api/"
+   ],
+   [
+    5142,
+    "45x44",
+    "Fuente",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    5339,
+    "62x44",
+    "Ver cómo",
+    "#elementos"
+   ],
+   [
+    5299,
+    "45x44",
+    "Fuente",
+    "https://gdcvault.com/"
+   ],
+   [
+    5319,
+    "45x44",
+    "Fuente",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    5476,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    5633,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    5593,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    5750,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    5790,
+    "45x44",
+    "Fuente",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    5887,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    5927,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    5907,
+    "45x44",
+    "Fuente",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    5907,
+    "45x44",
+    "Fuente",
+    "https://gdcvault.com/help.php"
+   ],
+   [
+    6024,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    6104,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    6044,
+    "45x44",
+    "Fuente",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    6104,
+    "45x44",
+    "Fuente",
+    "https://gdcvault.com/help.php"
+   ],
+   [
+    6064,
+    "45x44",
+    "Fuente",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    6241,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    6241,
+    "45x44",
+    "Fuente",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    6996,
+    "125x48",
+    "Apúntame",
+    ""
+   ],
+   [
+    7120,
+    "101x48",
+    "Moki está escondido aquí. Pícale.",
+    ""
+   ],
+   [
+    7261,
+    "88x17",
+    "Jorge Suárez",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    7261,
+    "86x17",
+    "Recorrido 3D",
+    "recorrido.html"
+   ],
+   [
+    7341,
+    "156x44",
+    "← JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    7341,
+    "60x44",
+    "Mis apps",
+    "https://productos.jorgesuarez.com.mx/"
+   ],
+   [
+    7341,
+    "55x44",
+    "Brandkit",
+    "https://brandkit.jorgesuarez.com.mx/"
+   ],
+   [
+    7341,
+    "150x44",
+    "Privacidad: sin cookies",
+    "https://pulso.jorgesuarez.com.mx/"
+   ],
+   [
+    7341,
+    "45x44",
+    "Buscar",
+    "#"
+   ],
+   [
+    7354,
+    "140x17",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 1084,
+  "archivos": 29,
+  "pesados": [
+   "561 KB /data/games.csv",
+   "184 KB https://moki.jorgesuarez.com.mx/assets/banco/cc-c-cheatcode1k-1215x1295.webp",
+   "43 KB /papacito-shell/1.1.0/papacito-shell.js",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "31 KB /",
+   "23 KB /fonts/inter-400-latin.woff2",
+   "21 KB /portada.js",
+   "19 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-bandera.webp",
+   "18 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-saluda.webp",
+   "16 KB /juice/1.2.1/moki/moki.js",
+   "16 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-tres-cuartos.webp",
+   "16 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-espalda.webp",
+   "15 KB /portada.css",
+   "15 KB /papacito-shell/1.1.0/papacito-shell.css",
+   "14 KB /fonts/outfit-700-latin.woff2",
+   "11 KB /juice/1.2.1/juice.js",
+   "11 KB /data/comparativa-es-en.json",
+   "9 KB /juice/1.2.1/moki/moki.css"
+  ],
+  "err": []
+ },
+ "m": {
+  "cortados": [
+   "10 MobyGames",
+   "116 IGDB",
+   "358 HowLongToBeat",
+   "474 GDC Vault",
+   "697 Game UI Database",
+   "121 Fuente",
+   "281 Fuente",
+   "441 Fuente",
+   "602 Fuente",
+   "441 Fuente",
+   "602 Fuente",
+   "121 Fuente"
+  ],
+  "pie": 177,
+  "alto": 10632,
+  "ancho": 390,
+  "perf": {
+   "lcp": 140,
+   "el": "H1. ",
+   "cls": 0,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "DIV",
+    "id": "",
+    "c": "mesa ancho",
+    "y": 93,
+    "h": 3034,
+    "palabras": 302,
+    "titulo": "1000 juegos que sí pegaron. Cada cifra, con su fuente"
+   },
+   {
+    "t": "SECTION",
+    "id": "inicio",
+    "c": "intro",
+    "y": 109,
+    "h": 360,
+    "palabras": 58,
+    "titulo": "1000 juegos que sí pegaron. Cada cifra, con su fuente"
+   },
+   {
+    "t": "SECTION",
+    "id": "catalogo",
+    "c": "lista-juegos",
+    "y": 469,
+    "h": 2200,
+    "palabras": 203,
+    "titulo": "Los juegos"
+   },
+   {
+    "t": "SECTION",
+    "id": "elementos",
+    "c": "ancho desarme",
+    "y": 3127,
+    "h": 919,
+    "palabras": 96,
+    "titulo": "Así se desarma un juego"
+   },
+   {
+    "t": "SECTION",
+    "id": "problema",
+    "c": "ancho sirve",
+    "y": 4046,
+    "h": 656,
+    "palabras": 84,
+    "titulo": "Un hit no avisa"
+   },
+   {
+    "t": "SECTION",
+    "id": "metodo",
+    "c": "papel",
+    "y": 4702,
+    "h": 1484,
+    "palabras": 196,
+    "titulo": "De dónde sale cada dato"
+   },
+   {
+    "t": "SECTION",
+    "id": "agentes",
+    "c": "ancho agentes",
+    "y": 6186,
+    "h": 596,
+    "palabras": 54,
+    "titulo": "Tu agente también puede preguntar"
+   },
+   {
+    "t": "SECTION",
+    "id": "comparativa",
+    "c": "ancho",
+    "y": 6782,
+    "h": 2345,
+    "palabras": 641,
+    "titulo": "Al lado de quien ya existe"
+   },
+   {
+    "t": "SECTION",
+    "id": "acceso",
+    "c": "ancho acceso",
+    "y": 9127,
+    "h": 465,
+    "palabras": 45,
+    "titulo": "Gratis para arrancar, completo con llave"
+   },
+   {
+    "t": "SECTION",
+    "id": "lista",
+    "c": "papel",
+    "y": 9592,
+    "h": 631,
+    "palabras": 19,
+    "titulo": "Te aviso cuando salgan las fichas desarmadas"
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot ancho",
+    "y": 10223,
+    "h": 232,
+    "palabras": 50,
+    "titulo": ""
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "papacito-footer",
+    "y": 10455,
+    "h": 177,
+    "palabras": 15,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    9728,
+    "161x39",
+    "Saltar al contenido",
+    "#contenido"
+   ],
+   [
+    9792,
+    "44x44",
+    "Menú",
+    ""
+   ],
+   [
+    9792,
+    "34x44",
+    "",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    9840,
+    "138x36",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    9792,
+    "44x44",
+    "Buscar",
+    ""
+   ],
+   [
+    9792,
+    "44x44",
+    "Apps",
+    ""
+   ],
+   [
+    9792,
+    "44x44",
+    "EN",
+    ""
+   ],
+   [
+    9792,
+    "44x44",
+    "🔊",
+    ""
+   ],
+   [
+    9792,
+    "44x44",
+    "🎮",
+    ""
+   ],
+   [
+    325,
+    "97x48",
+    "Buscar",
+    ""
+   ],
+   [
+    425,
+    "184x44",
+    "Hacer el recorrido 3D",
+    "recorrido.html"
+   ],
+   [
+    485,
+    "102x44",
+    "Nintendo",
+    ""
+   ],
+   [
+    485,
+    "116x44",
+    "PlayStation",
+    ""
+   ],
+   [
+    485,
+    "77x44",
+    "Xbox",
+    ""
+   ],
+   [
+    537,
+    "61x44",
+    "PC",
+    ""
+   ],
+   [
+    537,
+    "77x44",
+    "Móvil",
+    ""
+   ],
+   [
+    537,
+    "90x44",
+    "Arcade",
+    ""
+   ],
+   [
+    537,
+    "78x44",
+    "Otras",
+    ""
+   ],
+   [
+    589,
+    "92x44",
+    "Más filtros",
+    ""
+   ],
+   [
+    994,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1090,
+    "149x44",
+    "",
+    "https://opencritic.com/game/194/minecraft"
+   ],
+   [
+    1364,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    994,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1090,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/2013_in_video_games"
+   ],
+   [
+    1384,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1308,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1404,
+    "149x44",
+    "",
+    "https://opencritic.com/game/7409/animal-crossing-new-horizons"
+   ],
+   [
+    1618,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1308,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1404,
+    "149x44",
+    "",
+    "https://opencritic.com/game/3717/red-dead-redemption-2"
+   ],
+   [
+    1678,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1623,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1719,
+    "149x44",
+    "",
+    "https://opencritic.com/game/12090/elden-ring"
+   ],
+   [
+    1973,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1623,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    1719,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/2012_in_video_games"
+   ],
+   [
+    1973,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1938,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    2034,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/2011_in_video_games"
+   ],
+   [
+    2268,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    1988,
+    "149x44",
+    "",
+    "https://opencritic.com/game/1064/mario-kart-8"
+   ],
+   [
+    2222,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    2252,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    2348,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/2015_in_video_games"
+   ],
+   [
+    2622,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    2252,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    2348,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/2000_in_video_games"
+   ],
+   [
+    2562,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    2567,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    2663,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/2016_in_video_games"
+   ],
+   [
+    2937,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    2567,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    2663,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/Wii_Sports"
+   ],
+   [
+    2877,
+    "149x44",
+    "",
+    "https://en.wikipedia.org/wiki/List_of_video_games_considered_the_best"
+   ],
+   [
+    2541,
+    "280x48",
+    "Ver 12 más",
+    ""
+   ],
+   [
+    2689,
+    "76x44",
+    "Moki está escondido aquí. Pícale.",
+    ""
+   ],
+   [
+    3906,
+    "358x48",
+    "Avísame cuando salgan",
+    "#lista"
+   ],
+   [
+    3966,
+    "193x44",
+    "Ver la guía con dibujos",
+    "/guia/"
+   ],
+   [
+    4658,
+    "76x44",
+    "Moki está escondido aquí. Pícale.",
+    ""
+   ],
+   [
+    4999,
+    "358x44",
+    "List of best-selling video games",
+    "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+   ],
+   [
+    5166,
+    "358x44",
+    "OpenCritic",
+    "https://opencritic.com/"
+   ],
+   [
+    5333,
+    "358x44",
+    "GDC Vault",
+    "https://www.gdcvault.com/"
+   ],
+   [
+    5500,
+    "358x44",
+    "Steam stats",
+    "https://store.steampowered.com/stats/"
+   ],
+   [
+    7125,
+    "95x44",
+    "MobyGames",
+    "https://www.mobygames.com/info/about/"
+   ],
+   [
+    7125,
+    "40x44",
+    "IGDB",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    7125,
+    "122x44",
+    "HowLongToBeat",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    7125,
+    "78x44",
+    "GDC Vault",
+    "https://gdcvault.com/"
+   ],
+   [
+    7135,
+    "140x44",
+    "Game UI Database",
+    "https://www.gameuidatabase.com/"
+   ],
+   [
+    7298,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    7378,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/info/about/"
+   ],
+   [
+    7278,
+    "45x44",
+    "Fuente",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    7318,
+    "45x44",
+    "Fuente",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    7318,
+    "45x44",
+    "Fuente",
+    "https://gdcvault.com/"
+   ],
+   [
+    7298,
+    "45x44",
+    "Fuente",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    7511,
+    "62x44",
+    "Ver cómo",
+    "#elementos"
+   ],
+   [
+    7551,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    7551,
+    "45x44",
+    "Fuente",
+    "https://gdcvault.com/help.php"
+   ],
+   [
+    7511,
+    "45x44",
+    "Fuente",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    7684,
+    "45x44",
+    "Fuente",
+    "https://diseccion.jorgesuarez.com.mx/health"
+   ],
+   [
+    7724,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/info/api/"
+   ],
+   [
+    7764,
+    "45x44",
+    "Fuente",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    7977,
+    "62x44",
+    "Ver cómo",
+    "#elementos"
+   ],
+   [
+    7917,
+    "45x44",
+    "Fuente",
+    "https://gdcvault.com/"
+   ],
+   [
+    7937,
+    "45x44",
+    "Fuente",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    8110,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    8263,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    8223,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    8376,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    8416,
+    "45x44",
+    "Fuente",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    8509,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    8549,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    8529,
+    "45x44",
+    "Fuente",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    8529,
+    "45x44",
+    "Fuente",
+    "https://gdcvault.com/help.php"
+   ],
+   [
+    8642,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    8722,
+    "45x44",
+    "Fuente",
+    "https://www.mobygames.com/stats/"
+   ],
+   [
+    8662,
+    "45x44",
+    "Fuente",
+    "https://api-docs.igdb.com/#getting-started"
+   ],
+   [
+    8742,
+    "45x44",
+    "Fuente",
+    "https://gdcvault.com/help.php"
+   ],
+   [
+    8682,
+    "45x44",
+    "Fuente",
+    "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots"
+   ],
+   [
+    8875,
+    "62x44",
+    "Ver cómo",
+    "#metodo"
+   ],
+   [
+    8875,
+    "45x44",
+    "Fuente",
+    "https://howlongtobeat.com/"
+   ],
+   [
+    9882,
+    "358x48",
+    "Apúntame",
+    ""
+   ],
+   [
+    10179,
+    "76x44",
+    "Moki está escondido aquí. Pícale.",
+    ""
+   ],
+   [
+    10376,
+    "88x17",
+    "Jorge Suárez",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    10376,
+    "86x17",
+    "Recorrido 3D",
+    "recorrido.html"
+   ],
+   [
+    10476,
+    "156x44",
+    "← JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    10528,
+    "60x44",
+    "Mis apps",
+    "https://productos.jorgesuarez.com.mx/"
+   ],
+   [
+    10528,
+    "55x44",
+    "Brandkit",
+    "https://brandkit.jorgesuarez.com.mx/"
+   ],
+   [
+    10528,
+    "150x44",
+    "Privacidad: sin cookies",
+    "https://pulso.jorgesuarez.com.mx/"
+   ],
+   [
+    10528,
+    "45x44",
+    "Buscar",
+    "#"
+   ],
+   [
+    10581,
+    "140x17",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 1084,
+  "archivos": 29,
+  "pesados": [
+   "561 KB /data/games.csv",
+   "184 KB https://moki.jorgesuarez.com.mx/assets/banco/cc-c-cheatcode1k-1215x1295.webp",
+   "43 KB /papacito-shell/1.1.0/papacito-shell.js",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "31 KB /",
+   "23 KB /fonts/inter-400-latin.woff2",
+   "21 KB /portada.js",
+   "19 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-bandera.webp",
+   "18 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-saluda.webp",
+   "16 KB /juice/1.2.1/moki/moki.js",
+   "16 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-tres-cuartos.webp",
+   "16 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-espalda.webp",
+   "15 KB /portada.css",
+   "15 KB /papacito-shell/1.1.0/papacito-shell.css",
+   "14 KB /fonts/outfit-700-latin.woff2",
+   "11 KB /juice/1.2.1/juice.js",
+   "11 KB /data/comparativa-es-en.json",
+   "9 KB /juice/1.2.1/moki/moki.css"
+  ],
+  "err": []
+ }
+}
