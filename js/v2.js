@@ -7,9 +7,11 @@
   var small = window.matchMedia('(max-width: 860px)').matches;
 
   /* 1. Actos marcados data-small="flow" no caben pineados en pantallas chicas:
-        pasan a lectura normal con entrada suave, mismo contenido. */
-  if (small) {
-    document.querySelectorAll('[data-small="flow"]').forEach(function (sec) {
+        pasan a lectura normal con entrada suave, mismo contenido.
+        El cierre trae el pie adentro: en pantallas de menos de 1140 px de alto tampoco cabe. */
+  var flow = small ? '[data-small="flow"]' : window.innerHeight < 1140 ? '.finale[data-small="flow"]' : '';
+  if (flow) {
+    document.querySelectorAll(flow).forEach(function (sec) {
       sec.removeAttribute('data-sc-act');
       sec.removeAttribute('data-sc-span');
       sec.classList.add('is-flow');
@@ -77,8 +79,47 @@
   /* Juice puede cargar después: repintar cuando ya exista. */
   window.addEventListener('load', function () { if (window.JZ && window.JZ.paint) { try { window.JZ.paint(); } catch (_) {} } });
 
-  /* 4. Motor. */
+  /* 4. Motor. En celular el video de fondo espera a que la página termine de cargar:
+        sin dirección, el motor no lo pide y se queda el fondo fijo; al ponerla, lo pide solo. */
+  var engines = function (fn) { if (window.ScrollCraft) window.ScrollCraft.instances.forEach(fn); };
+  if (window.ScrollCraft && document.readyState !== 'complete' &&
+      (small || window.matchMedia('(hover: none) and (pointer: coarse)').matches)) {
+    document.querySelectorAll('video[data-sc-src]').forEach(function (v) {
+      var src = v.getAttribute('data-sc-src'), srcM = v.getAttribute('data-sc-src-mobile');
+      v.removeAttribute('data-sc-src');
+      v.removeAttribute('data-sc-src-mobile');
+      window.addEventListener('load', function () {
+        v.setAttribute('data-sc-src', src);
+        if (srcM) v.setAttribute('data-sc-src-mobile', srcM);
+        engines(function (i) { i.read(); });
+      });
+    });
+  }
   if (window.ScrollCraft) window.ScrollCraft.mount(document.body);
+
+  /* El motor mide una vez y en celular ignora los cambios que no son de ancho. Si la página crece
+     después (Lo último, fuentes, imágenes, idioma), aquí se le actualiza dónde empieza cada acto.
+     No se llama a layout(): en celular recalcula los altos con la barra del navegador y la página brinca. */
+  var measureRail = function () {};
+  function remeasure() {
+    engines(function (i) {
+      i.acts.forEach(function (a) {
+        var r = a.el.getBoundingClientRect();
+        a.top = r.top + window.scrollY;
+        a.height = r.height;
+      });
+      i.read();
+    });
+    measureRail();
+  }
+  if (window.ResizeObserver) {
+    var growing = false;
+    new ResizeObserver(function () {
+      if (growing) return;
+      growing = true;
+      requestAnimationFrame(function () { growing = false; remeasure(); });
+    }).observe(document.body);
+  }
 
   /* 5. HUD. */
   var hud = document.querySelector('[data-hud]');
@@ -153,6 +194,20 @@
     update();
   }
 
+  measureRail = measure;
+
+  /* La pastilla no recibe clics; además se quita si abajo tiene un botón, una liga o un título. */
+  function labelCovers() {
+    if (!document.elementFromPoint) return false;
+    var r = label.getBoundingClientRect();
+    return [0.04, 0.5, 0.96].some(function (fx) {
+      return [1, r.height - 1].some(function (dy) {
+        var el = document.elementFromPoint(r.left + r.width * fx, r.top + dy);
+        return !!(el && el.closest('a, button, h1, h2, h3'));
+      });
+    });
+  }
+
   function update() {
     var y = window.scrollY;
     var q = Math.min(1, Math.max(0, y / max));
@@ -175,7 +230,7 @@
       if (y > 4) {
         quest.classList.add('is-announcing');
         clearTimeout(announceT);
-        announceT = setTimeout(function () { quest.classList.remove('is-announcing'); }, 1700);
+        announceT = setTimeout(function () { quest.classList.remove('is-announcing'); }, 1100);
       }
       var id = chapters[idx].id;
       nav.querySelectorAll('a').forEach(function (a) {
@@ -183,6 +238,7 @@
       });
       hud.dataset.ground = chapters[idx].getAttribute('data-theme') === 'papel' ? 'papel' : 'oscuro';
     }
+    if (quest.classList.contains('is-announcing') && labelCovers()) quest.classList.remove('is-announcing');
     if (q > 0.985) quest.classList.add('is-done');
     else if (q < 0.95) quest.classList.remove('is-done');
 
@@ -230,7 +286,8 @@
   }
   })();
 
-  /* 7. Lo último: 6 publicaciones con imagen desde el muro en vivo (lógica del v1).
+  /* 7. Lo último: la más nueva de cada red, con imagen y texto y sin repetidas, desde el muro en vivo.
+        Van 3 o 6 para no dejar renglones a medias; el celular enseña 3 (css/v2.css).
         Si el muro no responde, la sección se queda oculta. */
   (function initLatest() {
     var section = document.getElementById('lo-ultimo');
@@ -251,13 +308,35 @@
       var d = Math.round(h / 24);
       return es ? (d === 1 ? 'ayer' : 'hace ' + d + ' días') : (d === 1 ? 'yesterday' : d + ' days ago');
     };
+    var clean = function (t) { return String(t || '').replace(/\s*https?:\/\/\S+/g, '').trim(); };
+    /* Mismo texto = igual sin acentos, signos, emojis ni etiquetas. Vacío = no trae ni una letra o número. */
+    var flat = function (t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim(); };
+    var textKey = function (p) { var t = clean(p.text); return flat(t.replace(/[#@][\p{L}\p{N}_.]+/gu, ' ')) || flat(t); };
+    /* La firma de una imagen (?…) cambia en cada carga; sólo se ignora si la dirección ya nombra un archivo. */
+    var imageKey = function (p) { return String(p.image).replace(/(\.(?:jpe?g|png|webp|avif|gif|heic))\?.*$/i, '$1'); };
+    var pick = function (posts) {
+      var texts = [], images = {}, nets = {}, out = [];
+      var same = function (a, b) { return a === b || (Math.min(a.length, b.length) >= 24 && (a.indexOf(b) === 0 || b.indexOf(a) === 0)); };
+      var take = function (perNet, max) {
+        posts.forEach(function (p) {
+          if (out.length >= max || (perNet && nets[p.network])) return;
+          var t = textKey(p), i = imageKey(p);
+          if (!t || images[i] || texts.some(function (x) { return same(x, t); })) return;
+          texts.push(t); images[i] = 1; nets[p.network] = 1;
+          out.push(p);
+        });
+      };
+      take(true, 6);
+      if (out.length < 3) take(false, 3);
+      return out.length > 3 && out.length < 6 ? out.slice(0, 3) : out;
+    };
     var render = function () {
       var lang = document.documentElement.lang === 'en' ? 'en' : 'es';
       grid.innerHTML = items.map(function (p) {
         return '<a class="latest-card" href="' + esc(p.url) + '" target="_blank" rel="noopener">' +
           '<img src="' + API + '/img?u=' + encodeURIComponent(p.image) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' +
           '<div class="latest-body"><div class="latest-meta"><b>' + (NAMES[p.network] || esc(p.network)) + '</b> · ' + ago(p.date, lang) + '</div>' +
-          '<p class="latest-text">' + esc((p.text || '').replace(/\s*https?:\/\/\S+/g, '')) + '</p></div></a>';
+          '<p class="latest-text">' + esc(clean(p.text)) + '</p></div></a>';
       }).join('');
     };
     var load = window.requestIdleCallback || function (fn) { return setTimeout(fn, 1200); };
@@ -265,14 +344,12 @@
       .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
       .then(function (d) {
         var posts = (d.posts || []).filter(function (p) { return p.image && p.source === 'own'; });
-        var seen = {};
-        items = posts.filter(function (p) { if (seen[p.network]) return false; seen[p.network] = 1; return true; }).slice(0, 6);
-        if (items.length < 6) items = items.concat(posts.filter(function (p) { return items.indexOf(p) < 0; }).slice(0, 6 - items.length));
+        items = pick(posts);
         if (!items.length) return;
         render();
         section.hidden = false;
         onLang.push(render);
-        measure();
+        remeasure();
       })
       .catch(function () {}); });
   })();
