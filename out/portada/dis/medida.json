@@ -1,0 +1,488 @@
+{
+ "d": {
+  "cortados": [],
+  "pie": 0,
+  "alto": 9175,
+  "ancho": 1440,
+  "perf": {
+   "lcp": 0,
+   "el": "",
+   "cls": 0,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "hero wrap",
+    "y": 73,
+    "h": 678,
+    "palabras": 95,
+    "titulo": "Sube tu sitio, post o video y en 2 minutos te digo qué está mal de diseño y cómo arreglarlo."
+   },
+   {
+    "t": "SECTION",
+    "id": "ejemplo",
+    "c": "section wrap",
+    "y": 751,
+    "h": 1838,
+    "palabras": 316,
+    "titulo": "Mira una auditoría real, hecha a esta misma página"
+   },
+   {
+    "t": "SECTION",
+    "id": "como",
+    "c": "section wrap",
+    "y": 2589,
+    "h": 1058,
+    "palabras": 102,
+    "titulo": "Tres pasos y ya"
+   },
+   {
+    "t": "SECTION",
+    "id": "probar",
+    "c": "section wrap try",
+    "y": 3648,
+    "h": 680,
+    "palabras": 80,
+    "titulo": "Pruébalo con tu pieza. La primera auditoría no cuesta."
+   },
+   {
+    "t": "SECTION",
+    "id": "precio",
+    "c": "section wrap",
+    "y": 4328,
+    "h": 1087,
+    "palabras": 166,
+    "titulo": "Qué te llevas y cuánto cuesta"
+   },
+   {
+    "t": "SECTION",
+    "id": "juegos",
+    "c": "section wrap",
+    "y": 5415,
+    "h": 681,
+    "palabras": 98,
+    "titulo": "¿Haces un juego? También revisamos lo que la gente ve antes de jugar"
+   },
+   {
+    "t": "SECTION",
+    "id": "servicio",
+    "c": "section wrap svc",
+    "y": 6096,
+    "h": 857,
+    "palabras": 48,
+    "titulo": "¿Prefieres que lo arreglemos nosotros?"
+   },
+   {
+    "t": "SECTION",
+    "id": "reglas",
+    "c": "section wrap",
+    "y": 6953,
+    "h": 1578,
+    "palabras": 244,
+    "titulo": "Con qué revisamos tu pieza, en palabras normales"
+   },
+   {
+    "t": "SECTION",
+    "id": "aviso",
+    "c": "section wrap aviso",
+    "y": 8531,
+    "h": 415,
+    "palabras": 37,
+    "titulo": "¿Usas un asistente de IA?"
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot wrap",
+    "y": 9042,
+    "h": 133,
+    "palabras": 11,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    -100,
+    "191x60",
+    "Saltar al contenido",
+    "#contenido"
+   ],
+   [
+    8289,
+    "165x44",
+    "Modo Diseñador",
+    "#contenido"
+   ],
+   [
+    8289,
+    "99x44",
+    "Ejemplo real",
+    "#ejemplo"
+   ],
+   [
+    8289,
+    "118x44",
+    "Cómo funciona",
+    "#como"
+   ],
+   [
+    8289,
+    "61x44",
+    "Precio",
+    "#precio"
+   ],
+   [
+    8289,
+    "68x44",
+    "Juegos",
+    "#juegos"
+   ],
+   [
+    8289,
+    "106x44",
+    "Las 12 reglas",
+    "#reglas"
+   ],
+   [
+    8289,
+    "121x44",
+    "Auditar gratis",
+    "#probar"
+   ],
+   [
+    8289,
+    "114x44",
+    "🔇 Sonido: no",
+    ""
+   ],
+   [
+    8289,
+    "142x44",
+    "✨ Juice: Discreto",
+    ""
+   ],
+   [
+    627,
+    "190x56",
+    "Auditar gratis ↓",
+    "#probar"
+   ],
+   [
+    627,
+    "177x56",
+    "Ver una auditoría real",
+    "#ejemplo"
+   ],
+   [
+    2319,
+    "86x44",
+    "GameStory",
+    "https://gamestory.jorgesuarez.com.mx"
+   ],
+   [
+    2400,
+    "238x44",
+    "Vercel Web Interface Guidelines",
+    "https://vercel.com/design/guidelines"
+   ],
+   [
+    2481,
+    "78x44",
+    "Siteinspire",
+    "https://www.siteinspire.com/"
+   ],
+   [
+    4118,
+    "500x56",
+    "Auditar gratis",
+    ""
+   ],
+   [
+    4764,
+    "130x48",
+    "Probar ahora",
+    "#probar"
+   ],
+   [
+    5041,
+    "185x56",
+    "Pedir cotización",
+    "#servicio"
+   ],
+   [
+    6845,
+    "500x56",
+    "Pedir cotización",
+    ""
+   ],
+   [
+    8844,
+    "500x50",
+    "Avísame",
+    ""
+   ],
+   [
+    9075,
+    "133x44",
+    "jorgesuarez.com.mx",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    9075,
+    "55x44",
+    "brandkit",
+    "https://brandkit.jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 2928,
+  "archivos": 35,
+  "pesados": [
+   "829 KB https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/45jba/0x4AAAAAAGA7Pv9iZVj",
+   "825 KB https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/vmptp/0x4AAAAAAGA7Pv9iZVj",
+   "206 KB /moki/07-moki-gamer-claro.webp",
+   "193 KB https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3709359650:1798197014:GBQTFG3sjVl2vuG9d3Vd",
+   "179 KB /moki/04-probar-antes-de-crecer.webp",
+   "139 KB /moki/02-taller-sistema-util-final.webp",
+   "116 KB https://moki.jorgesuarez.com.mx/assets/banco/dis-d-disenador-1536x1024.webp",
+   "89 KB https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js",
+   "75 KB /img/despues-1440.webp",
+   "49 KB /",
+   "37 KB /img/antes-1440.webp",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "31 KB /img/despues-375.webp",
+   "29 KB /fonts/Inter-Regular.woff2",
+   "28 KB /img/antes-375.webp",
+   "18 KB /styles.css",
+   "14 KB /fonts/Outfit-Bold.woff2",
+   "11 KB /juice/1.0.0/juice.js"
+  ],
+  "err": [
+   "401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6f7831b6d6bacd5/1798198210291/7edaf1ae8e43c7dfba6b",
+   "401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6f7831b6d6aacd5/1798198210504/c66e0c317861077d2e04"
+  ]
+ },
+ "m": {
+  "cortados": [],
+  "pie": 0,
+  "alto": 17033,
+  "ancho": 390,
+  "perf": {
+   "lcp": 300,
+   "el": "H1. ",
+   "cls": 0,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "SECTION",
+    "id": "",
+    "c": "hero wrap",
+    "y": 73,
+    "h": 1097,
+    "palabras": 95,
+    "titulo": "Sube tu sitio, post o video y en 2 minutos te digo qué está mal de diseño y cómo arreglarlo."
+   },
+   {
+    "t": "SECTION",
+    "id": "ejemplo",
+    "c": "section wrap",
+    "y": 1170,
+    "h": 3142,
+    "palabras": 316,
+    "titulo": "Mira una auditoría real, hecha a esta misma página"
+   },
+   {
+    "t": "SECTION",
+    "id": "como",
+    "c": "section wrap",
+    "y": 4312,
+    "h": 1734,
+    "palabras": 102,
+    "titulo": "Tres pasos y ya"
+   },
+   {
+    "t": "SECTION",
+    "id": "probar",
+    "c": "section wrap try",
+    "y": 6046,
+    "h": 1226,
+    "palabras": 80,
+    "titulo": "Pruébalo con tu pieza. La primera auditoría no cuesta."
+   },
+   {
+    "t": "SECTION",
+    "id": "precio",
+    "c": "section wrap",
+    "y": 7272,
+    "h": 1942,
+    "palabras": 166,
+    "titulo": "Qué te llevas y cuánto cuesta"
+   },
+   {
+    "t": "SECTION",
+    "id": "juegos",
+    "c": "section wrap",
+    "y": 9214,
+    "h": 1892,
+    "palabras": 98,
+    "titulo": "¿Haces un juego? También revisamos lo que la gente ve antes de jugar"
+   },
+   {
+    "t": "SECTION",
+    "id": "servicio",
+    "c": "section wrap svc",
+    "y": 11107,
+    "h": 1149,
+    "palabras": 48,
+    "titulo": "¿Prefieres que lo arreglemos nosotros?"
+   },
+   {
+    "t": "SECTION",
+    "id": "reglas",
+    "c": "section wrap",
+    "y": 12255,
+    "h": 3936,
+    "palabras": 244,
+    "titulo": "Con qué revisamos tu pieza, en palabras normales"
+   },
+   {
+    "t": "SECTION",
+    "id": "aviso",
+    "c": "section wrap aviso",
+    "y": 16191,
+    "h": 581,
+    "palabras": 37,
+    "titulo": "¿Usas un asistente de IA?"
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot wrap",
+    "y": 16868,
+    "h": 165,
+    "palabras": 11,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    -100,
+    "183x58",
+    "Saltar al contenido",
+    "#contenido"
+   ],
+   [
+    16203,
+    "165x44",
+    "Modo Diseñador",
+    "#contenido"
+   ],
+   [
+    16203,
+    "44x44",
+    "✨",
+    ""
+   ],
+   [
+    503,
+    "358x56",
+    "Auditar gratis ↓",
+    "#probar"
+   ],
+   [
+    575,
+    "358x56",
+    "Ver una auditoría real",
+    "#ejemplo"
+   ],
+   [
+    3982,
+    "86x44",
+    "GameStory",
+    "https://gamestory.jorgesuarez.com.mx"
+   ],
+   [
+    4083,
+    "238x44",
+    "Vercel Web Interface Guidelines",
+    "https://vercel.com/design/guidelines"
+   ],
+   [
+    4164,
+    "78x44",
+    "Siteinspire",
+    "https://www.siteinspire.com/"
+   ],
+   [
+    7192,
+    "310x56",
+    "Auditar gratis",
+    ""
+   ],
+   [
+    7764,
+    "272x48",
+    "Probar ahora",
+    "#probar"
+   ],
+   [
+    8963,
+    "306x56",
+    "Pedir cotización",
+    "#servicio"
+   ],
+   [
+    12159,
+    "310x56",
+    "Pedir cotización",
+    ""
+   ],
+   [
+    16682,
+    "310x50",
+    "Avísame",
+    ""
+   ],
+   [
+    16933,
+    "133x44",
+    "jorgesuarez.com.mx",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    16933,
+    "55x44",
+    "brandkit",
+    "https://brandkit.jorgesuarez.com.mx/"
+   ]
+  ],
+  "kb": 2925,
+  "archivos": 35,
+  "pesados": [
+   "833 KB https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/0xduw/0x4AAAAAAGA7Pv9iZVj",
+   "814 KB https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/8llas/0x4AAAAAAGA7Pv9iZVj",
+   "206 KB /moki/07-moki-gamer-claro.webp",
+   "193 KB https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3709359650:1798197014:GBQTFG3sjVl2vuG9d3Vd",
+   "179 KB /moki/04-probar-antes-de-crecer.webp",
+   "139 KB /moki/02-taller-sistema-util-final.webp",
+   "116 KB https://moki.jorgesuarez.com.mx/assets/banco/dis-d-disenador-1536x1024.webp",
+   "89 KB https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js",
+   "75 KB /img/despues-1440.webp",
+   "49 KB /",
+   "37 KB /img/antes-1440.webp",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "31 KB /img/despues-375.webp",
+   "29 KB /fonts/Inter-Regular.woff2",
+   "28 KB /img/antes-375.webp",
+   "18 KB /styles.css",
+   "14 KB /fonts/Outfit-Bold.woff2",
+   "11 KB /juice/1.0.0/juice.js"
+  ],
+  "err": [
+   "401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6f783a1ea38710e/1798198231784/8709d7adbc67b562b844",
+   "401 https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6f783a1ea39710e/1798198231995/d1fd113956ea4293fbb4"
+  ]
+ }
+}
