@@ -1837,13 +1837,6 @@ body.ps-body{padding-top:0!important}
 /* La textura oficial del brandkit es la de puntos (la pone el shell); la cuadrícula vieja se apaga. */
 .bg-grid{display:none!important}
 .ps-acciones .btn{white-space:nowrap}
-
-/* La barra de MPB ya lleva sólo iconos a la derecha (css/portada.css), así que las migas
-   caben en la misma fila desde 1000 px. Más abajo pasan a una segunda fila. */
-@media (max-width:1000px){
-  .ps-crumbs{order:9;flex-basis:100%;overflow-x:auto;scrollbar-width:none}
-  .ps-bar .os-chrome-row,.ps-bar__row{flex-wrap:wrap}
-}
 </style>
     <style>/* Portada de MPB y barra más tranquila. Brandkit 0.6: Outfit 700, Inter 400, tinta sobre papel. */
 [hidden] {
@@ -1865,7 +1858,8 @@ h2 {
 .ps-home .wordmark,
 .ps-bar .ps-tools > .ps-btn:not(.ps-btn--sala) .ps-btn__txt,
 .ps-bar .ps-tools > .ps-btn:not(.ps-btn--sala) .ps-kbd,
-.ps-bar .jz-dock > button > [class$="__label"] {
+.ps-bar .juice-sfx__label,
+.ps-tools .mpb-buscar {
     display: none;
 }
 
@@ -1898,7 +1892,7 @@ h2 {
 }
 
 .ps-bar .ps-tools > .ps-btn:not(.ps-btn--sala),
-.ps-bar .jz-dock > button {
+.ps-bar .ps-tools > .juice-sfx {
     width: 44px;
     padding: 0;
     background: transparent;
@@ -1906,8 +1900,7 @@ h2 {
 }
 
 .ps-bar .ps-tools > .ps-btn:not(.ps-btn--sala):hover,
-.ps-bar .jz-dock > button:hover,
-.ps-bar .jz-dock > button[aria-expanded=true] {
+.ps-bar .ps-tools > .juice-sfx:hover {
     background: var(--surface);
     border-color: var(--border);
 }
@@ -1917,15 +1910,32 @@ h2 {
     border-color: transparent;
 }
 
+.ps-bar .lang button {
+    position: relative;
+    min-width: 44px;
+    min-height: 44px;
+}
+
 .ps-bar .lang button[aria-pressed=true] {
     background: transparent;
     color: var(--brand-text-on-dark, #FFFFFF);
     font-weight: 400;
+    text-decoration: underline;
+    text-decoration-color: var(--orange);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+.ps-bar .lang button + button::before {
+    content: "|";
+    position: absolute;
+    left: -3px;
+    color: var(--border);
 }
 
 /* Bocina y perillas de línea en vez de emoji. El botón ya trae su nombre en aria-label. */
-.ps-bar .jz-dock > button > span[aria-hidden],
-.jz-panel__sfx > span[aria-hidden] {
+.ps-bar .juice-sfx > span[aria-hidden],
+.mpb-pie__controles .jz-lvl > span[aria-hidden] {
     width: 20px;
     height: 20px;
     overflow: hidden;
@@ -1944,14 +1954,59 @@ h2 {
     --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11'/%3E%3C/svg%3E");
 }
 
-.jz-lvl,
-.jz-feel {
+.jz-lvl {
     --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M4 8h8M18 8h2M4 16h2M12 16h8'/%3E%3Ccircle cx='15' cy='8' r='2.500'/%3E%3Ccircle cx='9' cy='16' r='2.500'/%3E%3C/svg%3E");
 }
 
+/* Un solo renglón: abajo de 1000 px la barra deja el nombre del sitio; Moki ya lleva a JorgeSuarez.com.mx. */
+@media (max-width: 1000px) {
+    .ps-crumbs li:not(:last-child),
+    .ps-crumbs li + li::before {
+        display: none;
+    }
+}
+
 @media (max-width: 860px) {
+    .ps-bar .os-chrome-row,
+    .ps-bar__row {
+        flex-wrap: nowrap;
+        padding: 6px 8px;
+    }
+
+    .ps-crumbs {
+        order: 0;
+        flex-basis: auto;
+    }
+
+    .ps-bar .ps-tools > .lang {
+        display: flex;
+    }
+
+    /* El menú de la izquierda ya abre los sitios y trae «Buscar otro sitio». */
+    .ps-bar .ps-tools > .ps-lang-1,
+    .ps-bar .ps-tools > [data-ps-accion=apps],
+    .ps-bar .ps-tools > [data-ps-accion=buscar] {
+        display: none;
+    }
+
+    .ps-crumbs [aria-current=page] {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0;
+        font-size: 14px;
+        line-height: 18px;
+        white-space: normal;
+    }
+
     .ps-apps__sitio .ps-acciones .btn {
         border-color: var(--border);
+    }
+}
+
+@media (max-width: 359px) {
+    .ps-crumbs {
+        visibility: hidden;
     }
 }
 
@@ -1965,16 +2020,21 @@ h2 {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
     gap: 48px;
     align-items: center;
-    padding-block: 72px 96px;
+    padding-block: 64px 40px;
 }
 
 .mpb-hero h1 {
     text-wrap: balance;
 }
 
+.mpb-hero h1 .text-gradient {
+    white-space: nowrap;
+}
+
 .landing-page .mpb-lead {
     max-width: 34em;
     margin: 24px 0 32px;
+    color: var(--brand-text-on-dark, #FFFFFF);
     font-size: 18px;
     line-height: 28px;
 }
@@ -1990,8 +2050,9 @@ h2 {
 
 .landing-page .mpb-note {
     margin-top: 16px;
-    font-size: 14px;
-    line-height: 20px;
+    color: var(--brand-text-on-dark, #FFFFFF);
+    font-size: 16px;
+    line-height: 24px;
 }
 
 /* La hoja: lo que te llevas, a tamaño de lectura */
@@ -2052,16 +2113,18 @@ h2 {
     height: auto;
 }
 
+/* Mismo aire entre todas las secciones: 80 px en compu, 64 px en celular. */
 .mpb-sec {
-    padding-block: 72px;
+    padding-block: 40px;
 }
 
 .mpb-sec__head {
     max-width: 640px;
 }
 
-.mpb-sec__head p {
+.landing-page .mpb-sec__head p {
     margin-top: 16px;
+    color: var(--brand-text-on-dark, #FFFFFF);
 }
 
 .mpb-chats {
@@ -2169,7 +2232,7 @@ h2 {
 }
 
 .mpb-cierre {
-    padding-block: 72px 112px;
+    padding-block: 40px 80px;
 }
 
 .mpb-cierre h2 {
@@ -2180,23 +2243,84 @@ h2 {
 /* ---------- Pie ---------- */
 footer.papacito-footer {
     display: block;
+    padding: 40px 0;
 }
 
 footer.papacito-footer .container {
-    padding-inline: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px 48px;
+    align-items: start;
+}
+
+.papacito-footer p {
+    margin: 0;
 }
 
 footer.papacito-footer .wordmark {
+    min-height: 44px;
     color: var(--brand-text-on-dark, #FFFFFF);
     font-size: 20px;
+    line-height: 28px;
 }
 
 footer.papacito-footer .papacito-footer__signature {
     white-space: nowrap;
 }
 
-footer.papacito-footer .papacito-footer__meta p:last-child {
-    max-width: 70ch;
+footer.papacito-footer .papacito-footer__signature a {
+    text-decoration: underline;
+}
+
+.papacito-footer .mpb-pie__nota {
+    max-width: 60ch;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 20px;
+}
+
+/* 12 px: el renglón queda a la altura de la marca, que mide 44. */
+.mpb-pie__datos .mpb-pie__nota {
+    padding-top: 12px;
+}
+
+.mpb-pie__controles {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 24px;
+    margin-top: 12px;
+}
+
+footer.papacito-footer .mpb-pie__controles a {
+    min-width: 44px;
+    color: var(--brand-text-on-dark, #FFFFFF);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.mpb-pie__controles .jz-lvl {
+    display: inline-flex;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--brand-text-on-dark, #FFFFFF);
+}
+
+.mpb-pie__controles .jz-lvl:hover .jz-lvl__label {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.mpb-pie__controles .jz-lvl__label {
+    display: inline;
+}
+
+.mpb-pie__controles .jz-panel {
+    top: auto;
+    right: auto;
+    bottom: calc(100% + 8px);
+    left: 0;
 }
 
 /* ---------- Celular ---------- */
@@ -2204,7 +2328,7 @@ footer.papacito-footer .papacito-footer__meta p:last-child {
     .mpb-hero {
         grid-template-columns: minmax(0, 1fr);
         gap: 56px;
-        padding-block: 56px 72px;
+        padding-block: 48px 40px;
     }
 
     .mpb-hoja {
@@ -2229,7 +2353,7 @@ footer.papacito-footer .papacito-footer__meta p:last-child {
 
     .mpb-hero {
         gap: 48px;
-        padding-block: 32px 48px;
+        padding-block: 32px;
     }
 
     .landing-page .mpb-lead {
@@ -2260,7 +2384,7 @@ footer.papacito-footer .papacito-footer__meta p:last-child {
     }
 
     .mpb-sec {
-        padding-block: 48px;
+        padding-block: 32px;
     }
 
     .mpb-chats {
@@ -2276,7 +2400,7 @@ footer.papacito-footer .papacito-footer__meta p:last-child {
     .mpb-sec--dos {
         grid-template-columns: minmax(0, 1fr);
         gap: 24px;
-        scroll-margin-top: 112px;
+        scroll-margin-top: 64px;
     }
 
     .mpb-lista li {
@@ -2290,7 +2414,15 @@ footer.papacito-footer .papacito-footer__meta p:last-child {
     }
 
     .mpb-cierre {
-        padding-block: 48px 72px;
+        padding-block: 32px 64px;
+    }
+
+    footer.papacito-footer .container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .mpb-pie__datos .mpb-pie__nota {
+        padding-top: 0;
     }
 }
 </style>
@@ -2309,6 +2441,10 @@ var ok={data:null,error:null};window.supabase={createClient:function(){return{au
                 <span data-lang="es">Acceso VIP</span>
                 <span data-lang="en" hidden>VIP Access</span>
             </button>
+            <button class="btn btn-secondary btn-sm mpb-buscar" type="button" data-ps-accion="buscar" data-jz="jz-tap">
+                <span data-lang="es">Buscar otro sitio</span>
+                <span data-lang="en" hidden>Find another site</span>
+            </button>
         </div>
     </papacito-barra>
 
@@ -2316,22 +2452,23 @@ var ok={data:null,error:null};window.supabase={createClient:function(){return{au
 
     <footer class="papacito-footer" data-footer-version="1.0.0">
         <div class="container">
-            <div class="papacito-footer__identity">
+            <div class="mpb-pie__marca">
                 <a class="wordmark" href="https://jorgesuarez.com.mx/">JorgeSuarez<span>.com.mx</span></a>
-                <p>Master Prompt Builder</p>
+                <p class="papacito-footer__signature">
+                    <span data-lang="es">Hecho con amor ❤️🎮 por <a href="https://jorgesuarez.com.mx/">JorgeSuarez.com.mx</a></span>
+                    <span data-lang="en" hidden>Made with love ❤️🎮 by <a href="https://jorgesuarez.com.mx/">JorgeSuarez.com.mx</a></span>
+                </p>
+                <p class="mpb-pie__nota">© 2026 Master Prompt Builder</p>
             </div>
-            <p class="papacito-footer__signature">
-                <span data-lang="es">Hecho con amor ❤️🎮 por <a href="https://jorgesuarez.com.mx/">JorgeSuarez.com.mx</a></span>
-                <span data-lang="en" hidden>Made with love ❤️🎮 by <a href="https://jorgesuarez.com.mx/">JorgeSuarez.com.mx</a></span>
-            </p>
-            <a class="home-back" href="https://jorgesuarez.com.mx/">← JorgeSuarez.com.mx</a>
-            <div class="papacito-footer__meta">
-                <p>© 2026 Master Prompt Builder</p>
-                <p>
+            <div class="mpb-pie__datos">
+                <p class="mpb-pie__nota">
                     <span data-lang="es">Privacidad: tus respuestas se guardan en este navegador. Si dejas tu correo en Acceso VIP, ese sí lo guardamos.</span>
                     <span data-lang="en" hidden>Privacy: your answers are saved in this browser. If you leave your email in VIP Access, we do store that.</span>
-                    <a href="https://github.com/jorgefsb/master-prompt-builder">GitHub</a>
                 </p>
+                <!-- js/juice-bind.js pone aquí el control de animación; el de sonido se queda en la barra. -->
+                <div class="mpb-pie__controles" id="mpb-controles">
+                    <a href="https://github.com/jorgefsb/master-prompt-builder">GitHub</a>
+                </div>
             </div>
         </div>
     </footer>
@@ -2563,15 +2700,45 @@ if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",iniciar);else 
         });
     }
 
-    /* En la barra el botón de juice va sólo con icono: el globito dice para qué es. */
-    function tipJuice() {
-        d.querySelectorAll('.ps-bar .jz-lvl, .ps-bar .jz-feel').forEach(function (el) {
-            el.setAttribute('data-tip', 'Elige cuánto se anima la página');
-            el.setAttribute('data-tip-en', 'Choose how much the page animates');
-        });
+    /* El paquete le dice «Juice» al nivel de movimiento. Para quien visita es «Animación». */
+    function nombrarAnimacion() {
+        var jz = J();
+        if (!jz || !jz.t) return;
+        var base = jz.t;
+        jz.t = function () {
+            var t = base().slice();
+            if (d.documentElement.lang === 'en') {
+                t[7] = 'Animation';
+            } else {
+                t.splice(4, 4, 'Apagada', 'Discreta', 'Completa', 'Animación');
+            }
+            return t;
+        };
+        jz.paint();
     }
 
-    d.addEventListener('DOMContentLoaded', tipJuice);
+    /* Cada control sale una sola vez: sonido en la barra, animación en el pie. */
+    function acomodarControles() {
+        var dock = d.querySelector('.jz-dock');
+        var pie = d.getElementById('mpb-controles');
+        if (!dock || !pie) return;
+        var tools = d.querySelector('.ps-bar .ps-tools');
+        var sfx = d.querySelector('.jz-dock > .juice-sfx');
+        if (sfx && tools && !tools.querySelector(':scope > .juice-sfx')) {
+            tools.appendChild(sfx);
+        } else if (sfx && tools) {
+            sfx.remove();
+        }
+        dock.querySelectorAll('.jz-feel, .jz-panel__sfx').forEach(function (el) {
+            el.remove();
+        });
+        pie.appendChild(dock);
+        dock.querySelector('.jz-lvl').setAttribute('data-tip', 'Elige cuánto se anima la página');
+        dock.querySelector('.jz-lvl').setAttribute('data-tip-en', 'Choose how much the page animates');
+    }
+
+    d.addEventListener('DOMContentLoaded', acomodarControles);
+    d.addEventListener('DOMContentLoaded', nombrarAnimacion);
     d.addEventListener('DOMContentLoaded', paintButtons);
     d.addEventListener('mpb:paint', paintButtons);
 
@@ -4244,7 +4411,7 @@ class MPBApp {
                             <span data-lang="en" hidden>Answer a few questions about yourself once and get your Master Prompt: a text you paste into ChatGPT, Claude or Gemini so it already knows who you are, what you do and how you like your answers.</span>
                         </p>
                         <button class="btn btn-cta btn-lg jz-antic" id="start-btn" type="button" data-jz="jz-tap">
-                            <span data-lang="es">Crear mi Master Prompt gratis</span><span data-lang="en" hidden>Create my free Master Prompt</span>
+                            <span data-lang="es">Crear el mío gratis</span><span data-lang="en" hidden>Create mine for free</span>
                         </button>
                         <p class="mpb-note"><span data-lang="es">Para quien ya usa IA. Sin tarjeta de crédito.</span><span data-lang="en" hidden>For people already using AI. No credit card required.</span></p>
                     </div>

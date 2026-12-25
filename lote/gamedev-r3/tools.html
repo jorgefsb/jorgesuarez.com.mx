@@ -1244,7 +1244,7 @@ a.inner-card,
   .nav-group { display: block; padding: 10px 0 6px; border-bottom: 1px solid var(--border); }
   .nav-group__btn {
     pointer-events: none; min-height: 0; padding: 0; opacity: 1;
-    font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent);
+    font: 700 16px/24px var(--display); color: var(--text);
   }
   .nav-group__btn::after { display: none; }
   .nav-group__panel { display: block; position: static; min-width: 0; padding: 4px 0 0; background: none; border: 0; box-shadow: none; }
@@ -1272,47 +1272,41 @@ a.inner-card,
   .rv-hero__moki .ia-bubble { position: relative; top: auto; right: auto; margin: 0; max-width: 200px; border-radius: 16px 16px 16px 4px; }
 }
 
-/* ---------- Rutas (boletos de papel) ---------- */
+/* ---------- Rutas: la recomendada va en papel, las otras dos en oscuro ---------- */
 .rv-routes { padding-bottom: var(--sp-8); }
-.rv-routes__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-5); align-items: start; }
-.rv-route {
-  position: relative; display: flex; flex-direction: column; gap: var(--sp-4);
-  padding: var(--sp-6) var(--sp-5) var(--sp-5);
-  background: var(--paper); color: var(--ink);
-  border-radius: var(--r-panel);
-  box-shadow: 0 8px 0 rgba(0,0,0,.5), inset 0 0 0 1px rgba(34,33,31,.12);
-}
-.rv-route:nth-child(1) { transform: rotate(-.6deg); }
-.rv-route:nth-child(2) { transform: rotate(.4deg); }
-.rv-route:nth-child(3) { transform: rotate(-.3deg); }
-.rv-route::before { /* cinta */
-  content: ""; position: absolute; top: -12px; left: 50%; width: 84px; height: 26px; margin-left: -42px;
-  background: var(--brand-kraft, #B99168); opacity: .92; transform: rotate(-2deg);
-  box-shadow: 0 2px 0 rgba(0,0,0,.25);
-}
-.rv-route__head { display: flex; align-items: center; gap: var(--sp-3); }
-.rv-route h2 { font-size: clamp(22px, 2.2vw, 28px); letter-spacing: -.02em; color: var(--ink); }
-.rv-route__who { font-size: 16px; line-height: 24px; color: var(--ink); }
-.rv-route ol { list-style: none; margin: 0; padding: 0; display: grid; counter-reset: paso; border-top: 2px dashed rgba(34,33,31,.35); }
-.rv-route li { counter-increment: paso; border-bottom: 2px dashed rgba(34,33,31,.35); }
-.rv-route li a {
-  display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; align-items: center; gap: var(--sp-2);
-  min-height: 52px; padding: 8px 2px; color: var(--ink); text-decoration: none;
-}
-.rv-route li a::before { content: counter(paso); font: 700 15px/1 var(--display); opacity: .7; }
+.rv-routes__grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-5); align-items: stretch; }
+.rv-route { position: relative; display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; padding: var(--sp-5); background: var(--surface); border-radius: var(--r-panel); }
+.rv-route h2 { font-size: 28px; line-height: 34px; letter-spacing: -.02em; }
+.rv-route__who { font-size: 16px; line-height: 24px; color: var(--text-secondary); }
+.rv-route ol { list-style: none; margin: 0; padding: 0; display: grid; }
+.rv-route li { border-top: 1px solid rgba(138,126,112,.4); }
+.rv-route li a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--sp-3); min-height: 60px; padding: 8px 0; color: inherit; text-decoration: none; }
 .rv-route li a::after { content: "→"; font-size: 18px; transition: transform 160ms var(--ease); }
 .rv-route li a:hover::after, .rv-route li a:focus-visible::after { transform: translateX(4px); }
 .rv-route li a:hover b, .rv-route li a:focus-visible b { text-decoration: underline; text-underline-offset: 4px; }
 .rv-route li b { display: block; font: 700 16px/24px var(--display); }
-.rv-route li small { display: block; font-size: 14px; line-height: 20px; color: var(--ink); opacity: .82; }
-.rv-route :focus-visible { outline-color: var(--ink); }
+.rv-route li small { display: block; font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+.rv-route--primera { padding: var(--sp-6); background: var(--paper); color: var(--ink); }
+.rv-route--primera::before { /* cinta */
+  content: ""; position: absolute; top: -12px; left: var(--sp-6); width: 84px; height: 26px;
+  background: var(--brand-kraft, #B99168); transform: rotate(-2deg);
+}
+.rv-route__tip { font-size: 14px; line-height: 20px; }
+.rv-route--primera h2 { font-size: clamp(32px, 3.2vw, 44px); line-height: 1.1; color: var(--ink); }
+.rv-route--primera .rv-route__who, .rv-route--primera li small { color: var(--ink); }
+.rv-route--primera .rv-route__who { font-size: 18px; line-height: 28px; }
+.rv-route--primera .btn { align-self: flex-start; min-height: 52px; margin: var(--sp-2) 0; }
+.rv-route--primera ol { margin-top: auto; }
+.rv-route--primera li { border-top-color: rgba(34,33,31,.35); }
+.rv-route--primera :focus-visible { outline-color: var(--ink); }
 @media (max-width: 980px) {
-  .rv-routes__grid { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); max-width: 560px; margin-inline: auto; }
-  .rv-route:nth-child(n) { transform: none; }
+  .rv-routes__grid { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin-inline: auto; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .rv-route li a::after { transition: none; }
+@media (max-width: 580px) {
+  .rv-route--primera { padding: var(--sp-6) var(--sp-5) var(--sp-5); }
+  .rv-route--primera .btn { align-self: stretch; }
 }
+@media (prefers-reduced-motion: reduce) { .rv-route li a::after { transition: none; } }
 
 /* ---------- Encabezados de sección alineados a la izquierda ---------- */
 .rv-head { display: grid; gap: var(--sp-2); margin-bottom: var(--sp-5); max-width: 46rem; }
@@ -1334,8 +1328,11 @@ a.inner-card,
 .rv-new__list li.is-new .rv-new__flag { visibility: visible; }
 .rv-new__since { color: var(--accent); }
 @media (max-width: 640px) {
-  .rv-new__list a { grid-template-columns: minmax(0, 1fr) auto; gap: 4px var(--sp-3); }
-  .rv-new__list time { grid-column: 1 / -1; }
+  .rv-new__list a { grid-template-columns: minmax(0, 1fr) auto; gap: 4px var(--sp-3); padding: 14px 0; }
+  /* fecha y marca arriba; el texto usa todo el ancho */
+  .rv-new__list a > time { grid-column: 1; grid-row: 1; }
+  .rv-new__list a > span:last-child { grid-column: 2; grid-row: 1; }
+  .rv-new__list a > span:not(:last-child) { grid-column: 1 / 3; grid-row: 2; }
 }
 
 /* ---------- Boleto «Paga con un post» ---------- */
@@ -1345,7 +1342,6 @@ a.inner-card,
   box-shadow: 0 8px 0 rgba(0,0,0,.5);
 }
 .rv-ticket__main { display: grid; gap: var(--sp-4); padding: var(--sp-6); align-content: start; }
-.rv-ticket__kicker { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); opacity: .8; }
 .rv-ticket h2, .rv-ticket h3 { color: var(--ink); }
 .rv-ticket p { color: var(--ink); max-width: 38rem; }
 .rv-ticket ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
@@ -1361,8 +1357,8 @@ a.inner-card,
 }
 .rv-ticket__stub::before { top: -12px; }
 .rv-ticket__stub::after { bottom: -12px; }
-.rv-ticket__price { font: 700 15px/1.2 var(--display); letter-spacing: .08em; text-transform: uppercase; }
-.rv-ticket__price b { display: block; font-size: 40px; line-height: 1; letter-spacing: -.02em; text-transform: none; }
+.rv-ticket__price { font: 700 16px/1.2 var(--display); }
+.rv-ticket__price b { display: block; font-size: 40px; line-height: 1; letter-spacing: -.02em; }
 .rv-ticket__note { font-size: 13px; line-height: 1.45; color: var(--ink); opacity: .85; }
 .btn--ink { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .btn--ink:hover { background: #000; }
@@ -1379,7 +1375,7 @@ a.inner-card,
 
 /* ---------- Mapa completo ---------- */
 .rv-map { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--sp-5); }
-.rv-map h3 { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-family: var(--body); font-weight: 400; margin-bottom: var(--sp-2); }
+.rv-map h3 { font-size: 20px; line-height: 28px; margin-bottom: var(--sp-2); }
 .rv-map ul { list-style: none; margin: 0; padding: 0; display: grid; }
 .rv-map a { display: flex; align-items: center; min-height: var(--tap); padding: 4px 0; color: var(--text); text-decoration: none; border-bottom: 1px solid rgba(138,126,112,.4); font-size: 16px; }
 .rv-map a:hover, .rv-map a:focus-visible { color: var(--accent); }
@@ -1398,11 +1394,11 @@ a.inner-card,
 
 /* ---------- Kit ---------- */
 .kit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-6) var(--sp-5); }
-#gdd, #abrir, .is-unlocked .kit-piece { grid-column: 1 / -1; }
+.kit-piece#gdd, .kit-piece#abrir, .is-unlocked .kit-piece { grid-column: 1 / -1; }
 .kit-piece { scroll-margin-top: calc(var(--nav-h) + 24px); grid-template-columns: minmax(0, 1fr); align-content: start; }
 @media (max-width: 860px) { .kit-grid { grid-template-columns: minmax(0, 1fr); } }
 .kit-piece { position: relative; display: grid; gap: var(--sp-4); padding: var(--sp-6); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-panel); }
-.kit-piece__top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); }
+.kit-piece__top { display: grid; gap: 4px; justify-items: start; }
 .kit-piece h2 { font-size: clamp(22px, 2.4vw, 30px); }
 .kit-piece > p { color: var(--text-secondary); max-width: 44rem; }
 .kit-sheet { background: var(--paper); color: var(--ink); border-radius: var(--r-card); padding: var(--sp-5); display: grid; gap: var(--sp-3); }
@@ -1454,7 +1450,6 @@ a.inner-card,
 
 /* Ajustes de QA 10-nov */
 .rv-pulse__card { position: relative; justify-items: start; }
-.rv-pulse__card .ia-badge, .kit-piece .ia-badge { justify-self: start; }
 @media (min-width: 981px) and (max-width: 1240px) {
   .hud { gap: var(--sp-3); }
   .hud__nav { gap: var(--sp-3); }
@@ -1464,33 +1459,43 @@ a.inner-card,
 }
 
 /* ---------- Calculadora de presupuesto ---------- */
-.calc { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: var(--sp-6); align-items: start; }
-.calc__main { display: grid; gap: var(--sp-6); min-width: 0; }
-.calc__block { position: relative; margin: 0; min-width: 0; padding: var(--sp-5); display: grid; gap: var(--sp-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-panel); }
-.calc__block legend { float: left; width: 100%; padding: 0; font: 700 22px/1.2 var(--display); color: var(--text-strong); }
-.calc__block legend + * { clear: both; }
-.calc__hint { color: var(--text-secondary); font-size: 15px; line-height: 1.55; max-width: 44rem; }
+.calc__portada { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-7); align-items: center; padding-block: var(--sp-7) var(--sp-8); }
+.calc__copy { display: grid; gap: var(--sp-4); justify-items: start; }
+.calc__copy .btn { margin-top: var(--sp-2); }
+.calc__nota { font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+.calc__main { display: grid; min-width: 0; scroll-margin-top: calc(var(--nav-h) + 16px); }
+.calc__main > h2 { margin-bottom: var(--sp-5); }
+/* Sin cajas: un renglón por bloque, con su título a la izquierda */
+.calc__block { margin: 0; border: 0; border-top: 1px solid var(--border); min-width: 0; padding: var(--sp-6) 0; display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); grid-template-rows: auto 1fr; gap: var(--sp-2) var(--sp-7); }
+.calc__block legend { float: left; width: 100%; grid-column: 1; padding: 0; font: 700 22px/28px var(--display); color: var(--text-strong); }
+.calc__hint { grid-column: 1; color: var(--text-secondary); font-size: 14px; line-height: 20px; }
+.calc__casillas { grid-column: 2; grid-row: 1 / span 2; min-width: 0; }
+.calc__casillas:not(.calc__grid) { display: grid; gap: var(--sp-4); }
+.calc__casillas > .btn { justify-self: start; }
 .calc__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-4); }
 .calc__rows { display: grid; gap: var(--sp-3); }
-.calc__row { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, .7fr) minmax(0, 1.1fr) minmax(0, .7fr) 44px; gap: var(--sp-3); align-items: end; padding-bottom: var(--sp-3); border-bottom: 1px dashed var(--border); }
-.calc__field { display: grid; gap: 6px; min-width: 0; }
-.calc__field > span { font-size: 13px; line-height: 1.35; color: var(--text-secondary); }
+.calc__row { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, .7fr) minmax(0, 1.1fr) minmax(0, .7fr) 44px; gap: var(--sp-3); align-items: end; }
+.calc__field { display: grid; gap: 6px; min-width: 0; align-content: end; }
+.calc__field > span { font-size: 14px; line-height: 20px; color: var(--text-secondary); }
 .calc__field input, .calc__field select {
   width: 100%; min-height: var(--tap); padding: 8px 12px; border-radius: var(--r-control);
-  border: 1px solid var(--border-strong); background: var(--bg); color: var(--text-strong); font-size: 16px;
+  border: 1px solid var(--border-strong); background: var(--surface); color: var(--text-strong); font: 400 16px/24px var(--body);
 }
 .calc__field input:focus, .calc__field select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(255,107,53,.25); }
 .calc__field--inline { grid-template-columns: auto 120px; align-items: center; justify-content: start; gap: var(--sp-3); }
-.calc__rm { width: 44px; height: 44px; border-radius: var(--r-control); border: 1px solid var(--border-strong); background: none; color: var(--text); font-size: 22px; line-height: 1; cursor: pointer; }
-.calc__rm:hover { border-color: var(--accent); color: var(--accent); }
-.calc__out { position: sticky; top: calc(var(--nav-h) + 16px); display: grid; gap: var(--sp-3); padding: var(--sp-5); background: var(--paper); color: var(--ink); border-radius: var(--r-panel); box-shadow: 0 8px 0 rgba(0,0,0,.5); }
-.calc__total { font: 700 clamp(36px, 3.6vw, 48px)/1.05 var(--display); letter-spacing: -.02em; overflow-wrap: anywhere; }
-.calc__dl { margin: 0; display: grid; border-top: 2px dashed rgba(34,33,31,.35); }
-.calc__dl div { display: flex; justify-content: space-between; gap: var(--sp-3); padding: 8px 0; border-bottom: 2px dashed rgba(34,33,31,.35); font-size: 15px; }
+.calc__rm { width: 44px; height: 44px; border-radius: var(--r-control); border: 0; background: none; color: var(--text-secondary); font-size: 22px; line-height: 1; cursor: pointer; }
+.calc__rm:hover { color: var(--accent); }
+@media (min-width: 641px) { /* los títulos de columna se leen una vez */
+  .calc__row:not(:first-child) .calc__field > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+}
+.calc__out { display: grid; gap: var(--sp-3); min-width: 0; padding: var(--sp-6); background: var(--paper); color: var(--ink); border-radius: var(--r-panel); }
+.calc__total { font: 700 clamp(48px, 6vw, 84px)/1 var(--display); letter-spacing: -.04em; overflow-wrap: anywhere; }
+.calc__dl { margin: 0; display: grid; }
+.calc__dl div { display: flex; justify-content: space-between; gap: var(--sp-3); padding: 10px 0; border-bottom: 1px solid rgba(34,33,31,.25); font-size: 16px; line-height: 24px; }
 .calc__dl dd { margin: 0; font-family: var(--display); font-weight: 700; text-align: right; overflow-wrap: anywhere; }
 .calc__kicker { font-size: 14px; line-height: 20px; }
-.calc__be { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; font-size: 16px; line-height: 24px; }
-.calc__be b { font: 700 28px/34px var(--display); letter-spacing: -.02em; overflow-wrap: anywhere; }
+.calc__be { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; font-size: 18px; line-height: 28px; }
+.calc__be b { font: 700 32px/40px var(--display); letter-spacing: -.02em; overflow-wrap: anywhere; }
 .calc__mix { display: flex; gap: 2px; height: 12px; border-radius: 6px; overflow: hidden; }
 .calc__mix i { flex: 0 1 0; min-width: 0; }
 .calc__mix i:nth-child(1), .calc__dl div:nth-child(1) dt::before { background: var(--accent); }
@@ -1498,49 +1503,48 @@ a.inner-card,
 .calc__mix i:nth-child(3), .calc__dl div:nth-child(3) dt::before { background: var(--ink); }
 .calc__dl div:nth-child(-n+3) dt::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 2px; }
 .calc [hidden] { display: none !important; }
-.calc__aviso { padding: var(--sp-3) var(--sp-4); border: 1px dashed var(--border); border-radius: var(--r-card); color: var(--text-secondary); font-size: 16px; line-height: 24px; }
-.calc__aviso button { min-height: var(--tap); padding: 0; background: none; border: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 .calc__out { scroll-margin-top: calc(var(--nav-h) + 16px); }
-/* Tira con el total en celular */
-.calc__tira { display: none; }
-@media (max-width: 980px) {
-  .calc__tira {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
-    display: flex; justify-content: space-between; gap: var(--sp-4);
-    padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom));
-    background: var(--paper); color: var(--ink); text-decoration: none; box-shadow: 0 -6px 0 rgba(0,0,0,.35);
-    visibility: hidden; transform: translateY(110%); transition: transform 200ms var(--ease), visibility 200ms;
-  }
-  .calc__tira.is-on { visibility: visible; transform: none; }
-  .calc__tira > span { display: grid; min-width: 0; }
-  .calc__tira > span:last-child { text-align: right; flex: none; }
-  .calc__tira small { font-size: 12px; line-height: 18px; }
-  .calc__tira b { font: 700 20px/24px var(--display); overflow-wrap: anywhere; }
-  .calc__tira:focus-visible { outline-color: var(--ink); outline-offset: -5px; }
-  .calc input, .calc select, .calc button { scroll-margin-bottom: 96px; }
+/* Tira con el total mientras llenas */
+.calc__tira {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+  display: flex; justify-content: space-between; gap: var(--sp-4);
+  padding: 10px max(var(--gutter), calc((100vw - var(--container)) / 2)) calc(10px + env(safe-area-inset-bottom));
+  background: var(--paper); color: var(--ink); text-decoration: none;
+  visibility: hidden; transform: translateY(110%); transition: transform 200ms var(--ease), visibility 200ms;
 }
-.calc__msg { font-size: 14px; line-height: 1.45; min-height: 40px; }
-.calc__actions { display: grid; gap: var(--sp-2); }
-.calc__actions .btn { width: 100%; white-space: normal; }
+.calc__tira.is-on { visibility: visible; transform: none; }
+.calc__tira > span { display: grid; min-width: 0; }
+.calc__tira > span:last-child { text-align: right; flex: none; }
+.calc__tira small { font-size: 12px; line-height: 18px; }
+.calc__tira b { font: 700 20px/24px var(--display); overflow-wrap: anywhere; }
+.calc__tira:focus-visible { outline-color: var(--ink); outline-offset: -5px; }
+.calc input, .calc select, .calc button { scroll-margin-bottom: 96px; }
+@media (prefers-reduced-motion: reduce) { .calc__tira { transition: none; } }
+.calc__msg { font-size: 14px; line-height: 20px; }
+.calc__actions { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.es-ejemplo .calc__actions { display: none; }
+.calc__actions .btn { flex: 1 1 auto; white-space: normal; }
 .calc__out :focus-visible { outline-color: var(--ink); }
 @media (max-width: 980px) {
-  .calc { grid-template-columns: minmax(0, 1fr); }
-  .calc__out { position: static; }
+  .calc__portada { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); padding-block: var(--sp-6) var(--sp-7); }
+  .calc__block { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: var(--sp-3); }
+  .calc__casillas { grid-column: 1; grid-row: auto; margin-top: var(--sp-2); }
 }
 @media (max-width: 640px) {
-  .calc__block { padding: var(--sp-4); }
+  .calc__out { padding: var(--sp-5); }
   .calc__grid { grid-template-columns: minmax(0, 1fr); }
-  .calc__row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .calc__copy .btn { width: 100%; }
+  .calc__row { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-bottom: var(--sp-4); border-bottom: 1px solid rgba(138,126,112,.4); }
   .calc__field--role { grid-column: 1 / 3; }
   .calc__rm { grid-column: 3; justify-self: end; grid-row: 1; }
 }
 @media print {
-  .calc { grid-template-columns: 1fr; }
+  .calc__portada { grid-template-columns: 1fr; }
   .calc__block { border: 1px solid #999; background: #fff; }
   .calc__block legend, .calc__field > span, .calc__hint { color: #000; }
   .calc__field input, .calc__field select { background: #fff; color: #000; border-color: #999; }
   .calc__out { box-shadow: none; border: 1px solid #999; }
-  .calc__actions, .calc__rm, .calc__tira, .calc__aviso, [data-add-row] { display: none !important; }
+  .calc__actions, .calc__rm, .calc__tira, .calc__copy .btn, [data-add-row] { display: none !important; }
 }
 
 /* ---------- Archivo de noticias y nota de créditos ---------- */
@@ -1552,7 +1556,6 @@ a.inner-card,
 .news-week[open] summary::before { content: "–"; }
 .news-week .rv-new__list { margin-bottom: var(--sp-4); border-top: 0; }
 .rv-credit p { padding: var(--sp-4) var(--sp-5); border: 1px dashed var(--border); border-radius: var(--r-card); color: var(--text-secondary); }
-.rv-credit a { color: var(--accent); display: inline-flex; min-height: var(--tap); align-items: center; }
 
 /* Páginas sueltas dentro del cascarón (Actividad, INDI-ES) */
 .shell-page .act, .shell-page .lane { padding-top: var(--sp-7); }
@@ -1573,11 +1576,6 @@ a.inner-card,
 .rv-mail .ia-form__status { flex-basis: 100%; }
 .rv-mail__note { margin-top: var(--sp-2); font-size: 13px; line-height: 1.5; color: var(--text-secondary); }
 @media (max-width: 820px) { .rv-mail { grid-template-columns: minmax(0, 1fr); padding: var(--sp-5); } }
-.kit-mail { padding-top: var(--sp-3); border-top: 1px solid var(--border); }
-.kit-mail summary { display: flex; align-items: center; min-height: var(--tap); font: 700 18px/1.3 var(--display); cursor: pointer; }
-.kit-mail p { color: var(--text-secondary); max-width: 40rem; }
-.kit-mail .ia-form--inline { margin-top: var(--sp-2); }
-.kit-mail .ia-form__status { flex-basis: 100%; }
 
 /* Guías propias (13-nov-2026) */
 html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: none !important; }
@@ -1656,57 +1654,62 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
 
 /* ---------- Plantillas (/tools y /marketing) ---------- */
 .tl-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: var(--sp-5); }
-.tl-hoja { position: relative; grid-row: span 2; display: grid; gap: var(--sp-5); justify-items: start; align-content: space-between; padding: var(--sp-6); background: var(--paper); color: var(--ink); border-radius: var(--r-panel); }
-.tl-hoja__top { display: grid; gap: var(--sp-3); }
-.tl-hoja h3 { font-size: clamp(24px, 2.6vw, 32px); line-height: 1.15; color: var(--ink); }
-.tl-hoja ol { width: 100%; margin: 0; padding: 0; list-style-position: inside; border-top: 1px solid rgba(34,33,31,.35); }
-.tl-hoja li { padding: 10px 0; border-bottom: 1px solid rgba(34,33,31,.35); line-height: 1.5; }
-.tl-hoja li b { font-family: var(--display); }
-.tl-hoja :focus-visible { outline-color: var(--ink); }
 .tl-card { position: relative; align-items: flex-start; }
 .tl-card h3 { font-size: 22px; line-height: 1.2; }
 .tl-card p { font-size: 16px; line-height: 1.5; }
 .tl-ico { width: 32px; height: 32px; flex: none; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .tl-mas { margin-top: var(--sp-5); color: var(--text-secondary); }
-.tl-mas a { display: inline-flex; align-items: center; min-height: var(--tap); color: var(--accent); }
+.tl-mas a, .rv-credit a, .kit-hero__correo a { display: inline; padding-block: 12px; color: var(--accent); }
 .tl-ciclo { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-5); margin: 0 0 var(--sp-6); padding: 0; }
-.tl-ciclo li { display: grid; gap: var(--sp-2); align-content: start; padding-top: var(--sp-4); border-top: 2px solid var(--accent); }
+.tl-ciclo li { display: grid; gap: var(--sp-2); align-content: start; padding-top: var(--sp-4); border-top: 1px solid var(--border); }
 .tl-ciclo p { color: var(--text-secondary); }
-.tl-franja { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-6); padding: var(--sp-6); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-panel); }
+.tl-franja { position: relative; display: flex; align-items: center; justify-content: space-between; gap: var(--sp-6); padding: var(--sp-6); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-panel); }
 .tl-franja > div { display: grid; gap: var(--sp-3); }
 .tl-franja h2 { font-size: clamp(24px, 2.6vw, 32px); }
 .tl-franja p { color: var(--text-secondary); max-width: 44rem; }
 .tl-franja .btn { flex: none; }
 @media (max-width: 860px) {
   .tl-grid, .tl-ciclo { grid-template-columns: minmax(0, 1fr); }
-  .tl-hoja { grid-row: auto; padding: var(--sp-5); }
   .tl-franja { flex-direction: column; align-items: stretch; padding: var(--sp-5); }
-  .tl-hoja .btn, .tl-card .btn { width: 100%; white-space: normal; }
+  .tl-card .btn { width: 100%; white-space: normal; }
 }
 
 /* ---------- Directorio de estudios ---------- */
 .st-hero.inner-hero { padding-bottom: var(--sp-5); }
 .st-cuenta { margin-bottom: var(--sp-4); font-size: 14px; line-height: 20px; color: var(--text-secondary); }
-.st-hero ~ #studios .inner-search { margin-bottom: 0; }
+.inner-page .st-hero ~ #studios .inner-search { margin-bottom: 0; }
 .st-hero ~ #studios .inner-chips { margin: var(--sp-4) 0; }
-.st-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: var(--sp-4); }
-.st-card { display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; padding: var(--sp-5); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-card); }
-.st-card__top { display: flex; align-items: flex-start; gap: var(--sp-3); }
-.st-card__top > div { min-width: 0; }
-.st-card__ini { flex: none; display: grid; place-content: center; width: 48px; height: 48px; border-radius: 10px; background: var(--paper); color: var(--ink); font: 700 24px/1 var(--display); }
-.st-card h2 { font-size: 22px; line-height: 28px; letter-spacing: -.02em; overflow-wrap: anywhere; }
-.st-card__pais { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-height: 28px; font-size: 14px; line-height: 20px; color: var(--text-secondary); }
-.st-card__pais .ia-badge { letter-spacing: 0; text-transform: none; }
-.st-card__desc { line-height: 1.5; color: var(--text); }
-.st-card .studio-tags { margin-top: 0; }
-.st-card__sitio { align-self: flex-start; display: inline-flex; align-items: center; min-height: var(--tap); margin-top: auto; color: var(--accent); }
-.st-card__nota { margin-top: auto; font-size: 14px; line-height: 20px; color: var(--text-secondary); }
-.st-card__cifra summary { display: flex; align-items: center; min-height: var(--tap); font-size: 14px; color: var(--text-secondary); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-.st-card__cifra p { font-size: 14px; line-height: 20px; color: var(--text-secondary); overflow-wrap: anywhere; }
-.st-card__cifra a { color: var(--accent); }
-.st-vacio { grid-column: 1 / -1; display: grid; gap: var(--sp-3); justify-items: start; padding: var(--sp-6) 0; }
+/* Un renglón por estudio; lo que pesa son sus juegos */
+.st-lista { border-top: 1px solid var(--border); }
+.st-fila { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) minmax(0, 11rem); gap: var(--sp-2) var(--sp-6); align-items: start; padding: var(--sp-5) 0; border-bottom: 1px solid rgba(138,126,112,.4); }
+.st-fila h2 { font-size: 20px; line-height: 28px; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.st-fila__pais { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-height: 28px; font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+.st-estado { display: inline-flex; align-items: center; min-height: 24px; padding: 0 10px; border-radius: var(--r-chip); background: rgba(255,107,53,.16); color: var(--accent); font-size: 14px; line-height: 20px; }
+.st-fila__juegos { list-style: none; margin: 0; padding: 0; line-height: 1.2; }
+.st-fila__juegos li { display: inline; }
+.st-fila__juegos li, .st-fila__lead { font: 700 clamp(24px, 2.4vw, 32px)/1.2 var(--display); letter-spacing: -.02em; color: var(--text-strong); overflow-wrap: anywhere; }
+.st-fila__juegos li:not(:last-child)::after { content: ", "; }
+.st-fila .st-fila__lead { font-size: clamp(20px, 1.8vw, 24px); line-height: 1.3; letter-spacing: -.01em; }
+.st-fila__nota { margin-top: 6px; }
+.st-fila__tags { font-size: 14px; line-height: 20px; margin-top: 4px; color: var(--text-secondary); }
+.st-fila__sitio { justify-self: end; display: inline-flex; align-items: center; min-height: var(--tap); margin-top: -8px; color: var(--accent); text-underline-offset: 4px; }
+.st-fila__sin { text-align: right; font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+.st-fila__cifra summary { display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); font-size: 14px; line-height: 20px; color: var(--text-secondary); cursor: pointer; list-style: none; }
+.st-fila__cifra p { max-width: 44rem; font-size: 14px; line-height: 20px; color: var(--text-secondary); overflow-wrap: anywhere; }
+.st-fila__cifra a { color: var(--accent); }
+#studios .ia-chip[aria-pressed="true"] { background: rgba(255,107,53,.16); color: var(--text); }
+@media (max-width: 860px) {
+  .st-fila { grid-template-columns: minmax(0, 1fr); }
+  .st-fila__sitio { justify-self: start; margin-top: 0; }
+  .st-fila__sin { text-align: left; }
+}
+.st-vacio { display: grid; gap: var(--sp-3); justify-items: start; padding: var(--sp-6) 0; }
 .st-metodo { border-block: 1px solid var(--border); }
-.st-metodo > summary { display: flex; align-items: center; min-height: 60px; font: 700 20px/1.3 var(--display); cursor: pointer; }
+.st-metodo-lugar { position: relative; }
+.st-metodo > summary { display: flex; align-items: center; min-height: 60px; gap: var(--sp-3); font: 700 20px/1.3 var(--display); cursor: pointer; list-style: none; }
+.st-metodo > summary::-webkit-details-marker, .st-fila__cifra summary::-webkit-details-marker { display: none; }
+.st-metodo > summary::before, .st-fila__cifra summary::before { content: "+"; flex: none; width: 20px; color: var(--accent); font: 700 22px/1 var(--display); text-align: center; }
+.st-metodo[open] > summary::before, .st-fila__cifra[open] summary::before { content: "–"; }
 .st-metodo > .prose { padding: 0 0 var(--sp-5); color: var(--text-secondary); }
 .st-metodo ol { margin: 0; padding-left: 1.3em; display: grid; gap: var(--sp-2); }
 
@@ -1718,24 +1721,29 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
 .nota__title { overflow-wrap: anywhere; }
 .nota__title a { text-decoration: none; }
 .nota__title a:hover, .nota__title a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
-.nota > p:not(.nota__meta), .nota__mas p { line-height: 1.6; }
+.nota__cuerpo { display: grid; gap: var(--sp-3); min-width: 0; }
+.nota__resumen, .nota__mas p { line-height: 1.6; }
 .nota__mas summary { display: inline-flex; align-items: center; min-height: var(--tap); color: var(--accent); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; list-style: none; }
 .nota__mas summary::-webkit-details-marker { display: none; }
 .nota__mas p + p { margin-top: var(--sp-3); }
 .nota__mas .nota__falta { margin-top: var(--sp-3); font-size: 14px; line-height: 20px; opacity: .85; }
-.nota__fuente { display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); font-size: 15px; color: inherit; text-underline-offset: 4px; }
+/* «Leer más» y la fuente van en un renglón; al abrir, el texto usa todo el ancho y la fuente queda debajo */
+.nota__pie { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--sp-5); width: 100%; }
+.nota__mas[open] { flex-basis: 100%; }
+.nota__fuente { display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); font-size: 14px; line-height: 20px; color: var(--text-secondary); text-decoration: none; }
+.nota__fuente:hover span:first-child, .nota__fuente:focus-visible span:first-child { text-decoration: underline; text-underline-offset: 4px; }
+.nota--portada .nota__fuente { color: var(--ink); }
+.nota--portada .nota__mas summary { padding: 0 20px; border-radius: var(--r-control); background: var(--ink); color: var(--paper); text-decoration: none; }
+.nota--portada .nota__mas[open] summary { margin-bottom: var(--sp-3); }
 .nota--portada, .nota--renglon { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-3) var(--sp-6); align-items: start; justify-items: start; }
 @media (min-width: 861px) {
-  .nota--portada, .nota--renglon { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
-  .nota--portada > *, .nota--renglon > * { grid-column: 1; }
-  .nota--portada > p:not(.nota__meta), .nota--renglon > p:not(.nota__meta) { grid-column: 2; grid-row: 1 / span 2; }
-  .nota--portada > .nota__mas, .nota--renglon > .nota__mas { grid-column: 2; grid-row: 3; }
-  .nota--portada > .nota__fuente, .nota--renglon > .nota__fuente { grid-row: 3; justify-self: start; }
+  .nota--portada, .nota--renglon { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .nota--portada > .nota__cuerpo, .nota--renglon > .nota__cuerpo { grid-column: 2; grid-row: 1 / span 2; }
 }
 .nota--portada { padding: var(--sp-7) var(--sp-6); background: var(--paper); color: var(--ink); border-radius: var(--r-panel); }
 .nota--portada .nota__title { font-size: clamp(28px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -.03em; color: var(--ink); }
-.nota--portada .nota__meta, .nota--portada .nota__mas summary { color: var(--ink); }
-.nota--portada > p:not(.nota__meta) { font-size: 18px; }
+.nota--portada .nota__meta { color: var(--ink); }
+.nota--portada .nota__resumen { font-size: 18px; }
 .nota--portada :focus-visible { outline-color: var(--ink); }
 .nt-dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-5); margin-top: var(--sp-5); align-items: start; }
 .nota--media { display: grid; gap: var(--sp-3); justify-items: start; padding: var(--sp-5); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-card); }
@@ -1743,15 +1751,21 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
 .nt-lista { margin-top: var(--sp-6); }
 .nota--renglon { padding: var(--sp-5) 0; border-top: 1px solid var(--border); }
 .nota--renglon .nota__title { font-size: 20px; line-height: 1.3; }
-.nota--media > p:not(.nota__meta), .nota--renglon > p:not(.nota__meta), .nota--media .nota__mas p, .nota--renglon .nota__mas p { color: var(--text-secondary); }
+.nota--media .nota__resumen, .nota--renglon .nota__resumen, .nota--media .nota__mas p, .nota--renglon .nota__mas p { color: var(--text-secondary); }
 @media (max-width: 860px) {
   .nota--portada { padding: var(--sp-5); }
   .nt-dos { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ---------- Índice de guías ---------- */
-.guia-portada { display: grid; gap: var(--sp-3); justify-items: start; margin-bottom: var(--sp-5); padding: var(--sp-6); background: var(--paper); color: var(--ink); border-radius: var(--r-panel); text-decoration: none; }
+.guia-portada { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--sp-7); align-items: center; margin-bottom: var(--sp-5); padding: var(--sp-6); background: var(--paper); color: var(--ink); border-radius: var(--r-panel); text-decoration: none; }
+.guia-portada__copy { display: grid; gap: var(--sp-3); justify-items: start; }
 .guia-portada__meta { font-size: 14px; line-height: 20px; }
+.guia-portada__pasos { min-width: 0; padding-left: var(--sp-6); border-left: 1px solid rgba(34,33,31,.35); }
+.guia-portada__pasos p { font: 700 16px/24px var(--display); }
+.guia-portada__pasos ol { margin: var(--sp-2) 0 0; padding-left: 1.4em; }
+.guia-portada__pasos li { padding: 8px 0 8px 4px; line-height: 24px; }
+.guia-portada__pasos li::marker { font: 700 16px/24px var(--display); }
 .guia-portada h3 { max-width: 24ch; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.1; letter-spacing: -.03em; color: var(--ink); }
 .guia-portada p { max-width: 44rem; }
 .guia-portada .btn { margin-top: var(--sp-2); }
@@ -1760,25 +1774,108 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
 .guia-index small { margin-top: 4px; }
 .guia-index li a { padding-block: var(--sp-4); }
 .guia-index li time { line-height: clamp(25px, 2.5vw, 32px); }
+@media (max-width: 860px) {
+  .guia-portada { grid-template-columns: minmax(0, 1fr); gap: var(--sp-5); }
+  .guia-portada__pasos { padding: var(--sp-4) 0 0; border-left: 0; border-top: 1px solid rgba(34,33,31,.35); }
+}
 @media (max-width: 640px) { .guia-portada { padding: var(--sp-5); } }
 
-/* ---------- Portada del kit ---------- */
-.kit-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--sp-7); align-items: center; padding-block: var(--sp-7); }
+/* ---------- Portada del kit: la plantilla encima y las demás asomando debajo ---------- */
+.kit-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-7); align-items: center; padding-block: var(--sp-7) var(--sp-8); }
 .kit-hero__copy { display: grid; gap: var(--sp-4); }
-.kit-indice { padding: var(--sp-6); background: var(--paper); color: var(--ink); border-radius: var(--r-panel); }
-.kit-indice h2 { font-size: 24px; line-height: 1.2; color: var(--ink); }
-.kit-indice ol { margin: var(--sp-3) 0; padding: 0; list-style: none; border-top: 1px solid rgba(34,33,31,.35); }
-.kit-indice li { border-bottom: 1px solid rgba(34,33,31,.35); }
-.kit-indice li a { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); min-height: var(--tap); padding: 6px 0; color: var(--ink); text-decoration: none; line-height: 1.35; }
-.kit-indice li a:hover span:first-child, .kit-indice li a:focus-visible span:first-child { text-decoration: underline; text-underline-offset: 4px; }
-.kit-indice small { padding: 0 10px; border: 1px solid var(--ink); border-radius: var(--r-chip); font-size: 12px; line-height: 20px; }
-.kit-indice p { font-size: 14px; line-height: 20px; }
-.kit-indice :focus-visible { outline-color: var(--ink); }
+.kit-hero__accion { margin-top: var(--sp-2); }
+.kit-hero__correo { color: var(--text-secondary); }
+.kit-indice { min-width: 0; }
+.kit-indice ol { margin: 0; padding: 0; list-style: none; display: grid; isolation: isolate; }
+.kit-indice li { position: relative; padding-top: 14px; margin: -14px calc(var(--n) * 8px) 0; background: var(--paper); color: var(--ink); border-radius: 0 0 var(--r-card) var(--r-card); box-shadow: 0 3px 0 -1px rgba(34,33,31,.55); }
+.kit-indice li a { display: flex; align-items: center; min-height: var(--tap); padding: 6px var(--sp-5); color: var(--ink); text-decoration: none; line-height: 20px; }
+.kit-indice li a:hover > span:first-child, .kit-indice li a:focus-visible > span:first-child { text-decoration: underline; text-underline-offset: 4px; }
+.kit-indice li:nth-child(1) { --n: 0; z-index: 7; }
+.kit-indice li:nth-child(2) { --n: 1; z-index: 6; }
+.kit-indice li:nth-child(3) { --n: 2; z-index: 5; }
+.kit-indice li:nth-child(4) { --n: 3; z-index: 4; }
+.kit-indice li:nth-child(5) { --n: 4; z-index: 3; }
+.kit-indice li:nth-child(6) { --n: 5; z-index: 2; }
+.kit-indice li:nth-child(n+7) { --n: 6; z-index: 1; }
+.kit-indice li:nth-child(n+8) { z-index: 0; }
+.kit-indice li:nth-child(n+9) { z-index: -1; }
+.kit-indice li:nth-child(n+10) { z-index: -2; }
+.kit-indice li:nth-child(n+11) { z-index: -3; }
+.kit-indice li:nth-child(n+12) { z-index: -4; }
+.kit-indice .kit-indice__hoja { margin-top: 0; padding: 0; border-radius: var(--r-card); }
+.kit-indice .kit-indice__hoja a { display: grid; gap: var(--sp-4); padding: var(--sp-5); }
+.kit-indice__cabeza { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); }
+.kit-indice__cabeza b { font: 700 28px/34px var(--display); letter-spacing: -.02em; }
+.kit-indice__cabeza small { flex: none; padding: 2px 12px; border-radius: var(--r-chip); background: rgba(34,33,31,.1); font-size: 14px; line-height: 20px; }
+.kit-indice__puntos { display: grid; gap: var(--sp-2); }
+.kit-indice__puntos span { display: flex; align-items: flex-end; gap: var(--sp-3); min-height: 32px; font: 700 16px/24px var(--display); }
+.kit-indice__puntos span::after { content: ""; flex: 1 1 3rem; margin-bottom: 5px; border-bottom: 1px solid rgba(34,33,31,.45); }
+.kit-indice__mas { font-size: 14px; line-height: 20px; }
+.kit-indice > p { margin-top: var(--sp-4); font-size: 14px; line-height: 20px; color: var(--text-secondary); text-align: center; }
+.kit-indice :focus-visible { outline-color: var(--ink); outline-offset: -4px; }
+.kit-estado { font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+.kit-dos { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--sp-7); }
+.kit-via { display: grid; gap: var(--sp-3); align-content: start; justify-items: start; min-width: 0; }
+.kit-via + .kit-via { padding-left: var(--sp-7); border-left: 1px solid rgba(138,126,112,.4); scroll-margin-top: calc(var(--nav-h) + 24px); }
+.kit-via h3 { font-size: 20px; line-height: 28px; }
+.kit-via p { color: var(--text-secondary); }
+.kit-via .kit-status { color: var(--accent); }
+.kit-via .kit-status:empty { display: none; }
+.kit-via .ia-form--inline { width: 100%; margin-top: 0; }
+.kit-via .ia-form__status { flex-basis: 100%; }
 @media (max-width: 860px) {
-  .kit-hero { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); padding-block: var(--sp-6); }
-  .kit-indice { padding: var(--sp-5); }
+  .kit-hero { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); padding-block: var(--sp-6) var(--sp-7); }
+  .kit-indice li { margin-inline: calc(var(--n) * 4px); }
+  .kit-dos { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); }
+  .kit-via + .kit-via { padding: var(--sp-6) 0 0; border-left: 0; border-top: 1px solid rgba(138,126,112,.4); }
 }
+@media (max-width: 580px) { .kit-hero__accion .btn { width: 100%; } .kit-indice__cabeza b { font-size: 24px; line-height: 30px; } }
 @media print { .kit-hero { display: none; } }
+
+/* ---------- Portada de plantillas: un GDD lleno, con un juego inventado ---------- */
+.tl-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: var(--sp-7); align-items: center; padding-block: var(--sp-7) var(--sp-8); }
+.tl-hero__copy { display: grid; gap: var(--sp-4); justify-items: start; }
+.tl-hero__copy .btn { margin-top: var(--sp-2); }
+.tl-nota { font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+.gdd-hoja { min-width: 0; padding: var(--sp-6); background: var(--paper); color: var(--ink); border-radius: var(--r-panel); scroll-margin-top: calc(var(--nav-h) + 16px); }
+.gdd-hoja__meta { display: flex; justify-content: space-between; gap: var(--sp-3); padding-bottom: var(--sp-3); border-bottom: 1px solid rgba(34,33,31,.35); font-size: 14px; line-height: 20px; }
+.gdd-hoja__juego { display: grid; grid-template-columns: minmax(0, 1fr) 132px; gap: var(--sp-5); align-items: center; padding: var(--sp-4) 0; }
+.gdd-hoja h2 { font-size: clamp(32px, 3.4vw, 44px); line-height: 1.1; color: var(--ink); }
+.gdd-hoja__juego p { margin-top: 6px; line-height: 24px; }
+.gdd-hoja__dibujo { width: 100%; height: auto; }
+.gdd-hoja dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--sp-5); margin: 0; }
+.gdd-hoja dl > div { padding: 10px 0; border-top: 1px solid rgba(34,33,31,.25); }
+.gdd-hoja dt { font: 700 14px/20px var(--display); }
+.gdd-hoja dd { margin: 0; line-height: 22px; }
+.tl-dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-7); margin-top: var(--sp-6); }
+.tl-pieza { position: relative; display: grid; grid-template-rows: 1fr auto auto auto; gap: var(--sp-3); justify-items: start; min-width: 0; }
+.tl-pieza h3 { margin-top: var(--sp-2); font-size: 22px; line-height: 28px; }
+.tl-pieza > p { color: var(--text-secondary); }
+.tl-muestra { width: 100%; min-height: 204px; display: grid; gap: var(--sp-2); align-content: center; padding: var(--sp-5); background: var(--surface); border-radius: var(--r-card); }
+.tl-muestra__total { font: 700 44px/48px var(--display); letter-spacing: -.03em; }
+.tl-muestra .calc__mix { margin: var(--sp-2) 0; }
+.tl-muestra .calc__mix i:nth-child(3) { background: var(--paper); }
+.tl-muestra small { font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+.tl-muestra--lista { list-style: none; margin: 0; gap: var(--sp-3); }
+.tl-muestra--lista li { position: relative; padding-left: 36px; line-height: 24px; }
+.tl-muestra--lista li::before { content: ""; position: absolute; left: 0; top: 1px; width: 22px; height: 22px; border: 1px solid var(--border); border-radius: 4px; }
+.tl-muestra--lista li.is-ok::before { content: "✓"; display: grid; place-content: center; border-color: var(--accent); background: rgba(255,107,53,.16); color: var(--accent); font: 700 15px/1 var(--display); }
+@media (max-width: 1100px) { .tl-hero { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); } }
+@media (max-width: 860px) { .tl-dos { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 580px) {
+  .tl-hero { padding-block: var(--sp-6) var(--sp-7); }
+  .tl-hero__copy .btn, .tl-pieza .btn { width: 100%; white-space: normal; }
+  .gdd-hoja { padding: var(--sp-5); }
+  .gdd-hoja__juego { grid-template-columns: minmax(0, 1fr); gap: var(--sp-3); }
+  .gdd-hoja__dibujo { width: 112px; order: -1; }
+  .gdd-hoja dl { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- Barra y pie ---------- */
+/* El club se ofrece sin relleno: el naranja lleno es de la acción de cada página. */
+.btn--quiet { padding-inline: 8px; background: none; color: var(--text); }
+.btn--quiet:hover { text-decoration: underline; text-underline-offset: 5px; }
+.papacito-footer .pie-ligas { display: flex; flex-wrap: wrap; gap: 0 var(--sp-4); }
 </style>
   <style>/* gamedev · juice 1.2.0 en home, /ia, /tools, /jobs y /database. Solo formato: no cambia textos.
    Tokens: brand/0.3/tokens.css. Nunca editar juice/1.2.0: los ajustes del sitio viven aquí. */
@@ -1875,6 +1972,18 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
   .hud__nav { gap: 6px; }
   .hud__nav .nav__link { font-size: 15px; }
 }
+
+/* Celular: 6 px entre Juega y el menú. Salen del aire que ya había junto a ES | EN, así la marca cabe hasta 320 px:
+   116 (marca a 12 px) + 4 + 88 (ES y EN) + 44 + 6 + 44 = 302 de 304 px. */
+@media (max-width: 480px) {
+  .hud .hud__right { gap: 0; }
+  .hud .hud__burger { margin-left: 6px; }
+}
+
+/* La invitación de Juega se queda, en kraft: el naranja es para la acción de la página. */
+.hud .jz-invite { --jz-c1: #8A7E70; --jz-c2: #B99168; --jz-c3: #F4E8D5; border-color: var(--border); }
+.hud .jz-invite::before, .hud .jz-invite::after { animation-iteration-count: 2; }
+.hud .juice-sfx, .hud .jz-lvl:not([aria-expanded="true"]), .hud .jz-feel:not([aria-expanded="true"]) { border-color: var(--border); }
 </style>
   <style>/* Mute 44×44. Juice pinta 🔇/🔊 y el recorte dejaba solo la raya naranja.
    El HUD muestra un ícono SVG sólido. El texto vive en aria-label + label recortado. */
@@ -2016,7 +2125,7 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
           <a href="guias.html"><span data-es="Guías" data-en="Guides">Guías</span><small data-es="Una pregunta, contestada con fuente oficial" data-en="One question, answered with official sources">Una pregunta, contestada con fuente oficial</small></a>
           <a href="https://gamedev.jorgesuarez.com.mx/ciclo.html" target="_blank"><span data-es="Dónde te metes" data-en="Where you fit">Dónde te metes</span><small data-es="Elige una etapa y ve tu lugar" data-en="Pick a stage and see your place">Elige una etapa y ve tu lugar</small></a>
           <a href="https://gamedev.jorgesuarez.com.mx/guides/cv.html" target="_blank"><span data-es="El CV perfecto" data-en="The perfect CV">El CV perfecto</span><small data-es="Currículum para la industria" data-en="A résumé for the industry">Currículum para la industria</small></a>
-          <a href="kit.html"><span data-es="Kit de arranque" data-en="Starter kit">Kit de arranque</span><small data-es="Plantillas. Se paga con un post" data-en="Templates. You pay with a post">Plantillas. Se paga con un post</small></a>
+          <a href="kit.html"><span data-es="Kit de arranque" data-en="Starter kit">Kit de arranque</span><small data-es="Plantillas: GDD, tienda, pitch y más" data-en="Templates: GDD, store page, pitch and more">Plantillas: GDD, tienda, pitch y más</small></a>
         </div>
       </div>
       <div class="nav-group" data-group="hacer">
@@ -2025,7 +2134,7 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
           <a href="presupuesto.html"><span data-es="Calculadora de presupuesto" data-en="Budget calculator">Calculadora de presupuesto</span><small data-es="Cuánto cuesta tu juego y cuántas copias vender" data-en="What your game costs and how many copies to sell">Cuánto cuesta tu juego y cuántas copias vender</small></a>
           <a href="https://gamedev.jorgesuarez.com.mx/convocatorias.html" target="_blank"><span data-es="Fondos y convocatorias" data-en="Funds and open calls">Fondos y convocatorias</span><small data-es="Dinero, festivales y jams, con fecha de cierre" data-en="Money, festivals and jams, with closing dates">Dinero, festivales y jams, con fecha de cierre</small></a>
           <a href="tools.html" aria-current="page"><span data-es="Plantillas para producir" data-en="Production templates">Plantillas para producir</span><small data-es="GDD, presupuesto y checklist" data-en="GDD, budget and checklist">GDD, presupuesto y checklist</small></a>
-          <a href="https://gamedev.jorgesuarez.com.mx/ia/" target="_blank"><span data-es="Directorio IA" data-en="AI Directory">Directorio IA</span><small data-es="Herramientas con precio verificado" data-en="Tools with verified pricing">Herramientas con precio verificado</small></a>
+          <a href="https://gamedev.jorgesuarez.com.mx/ia/" target="_blank"><span data-es="Directorio IA" data-en="AI Directory">Directorio IA</span><small data-es="Herramientas con su liga oficial" data-en="Tools with their official link">Herramientas con su liga oficial</small></a>
         </div>
       </div>
       <div class="nav-group" data-group="vender">
@@ -2061,49 +2170,66 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
         <span aria-hidden="true">|</span>
         <a href="?lang=en" class="lang-btn" data-lang="en" lang="en">EN</a>
       </div>
-      <a class="btn btn--primary btn--sm hud__cta" href="https://club.uetc.mx" target="_blank" rel="noopener" data-i18n="nav.cta">🎮 Unirme</a>
+      <a class="btn btn--quiet btn--sm hud__cta" href="https://club.uetc.mx" target="_blank" rel="noopener" data-i18n="nav.cta">🎮 Unirme</a>
       <button type="button" class="juice-sfx" aria-pressed="false" aria-label="Activar sonido"></button>
       <button class="hud__burger" type="button" aria-expanded="false" aria-controls="hud-nav" aria-label="Menú" data-i18n-aria="nav.menu"><span></span><span></span></button>
     </div>
   </header>
 
   <main id="main">
-    <header class="wrap inner-hero hero--izq">
-      <div class="hero__content"><span data-moki="arriba" data-moki-id="gamedev-tools-hero" style="--moki-r:12%"></span>
+    <header class="wrap tl-hero">
+      <div class="tl-hero__copy">
         <h1 class="hero__title" data-es="Plantillas para producir tu juego" data-en="Templates to produce your game">Plantillas para producir tu juego</h1>
-        <p class="hero__subtitle lead" data-es="Un documento de diseño, un presupuesto y una checklist de tienda. Se llenan aquí mismo, sin bajar archivos." data-en="A design document, a budget and a store checklist. You fill them in right here, no files to download.">Un documento de diseño, un presupuesto y una checklist de tienda. Se llenan aquí mismo, sin bajar archivos.</p>
+        <p class="lead" data-es="Aterriza la idea en una página, saca cuánto cuesta y revisa tu página de tienda antes de publicarla." data-en="Pin the idea down on one page, work out what it costs and check your store page before it goes live.">Aterriza la idea en una página, saca cuánto cuesta y revisa tu página de tienda antes de publicarla.</p>
+        <a class="btn btn--primary" href="kit.html#gdd" data-es="Hacer mi GDD" data-en="Write my GDD">Hacer mi GDD</a>
+        <p class="tl-nota" data-es="El GDD y la calculadora son gratis y sin registro." data-en="The GDD and the calculator are free, no sign-up.">El GDD y la calculadora son gratis y sin registro.</p>
       </div>
+      <article class="gdd-hoja" id="gdd" aria-labelledby="gdd-t">
+        <p class="gdd-hoja__meta"><span data-es="GDD de una página" data-en="One-page GDD">GDD de una página</span><span data-es="Ejemplo inventado" data-en="Made-up example">Ejemplo inventado</span></p>
+        <div class="gdd-hoja__juego">
+          <div>
+            <h2 id="gdd-t" data-es="Última combi" data-en="Last Bus Home">Última combi</h2>
+            <p data-es="Manejas la última combi de la noche y tienes que dejar a todos en su casa antes de quedarte sin gasolina." data-en="You drive the last bus of the night and have to get everyone home before you run out of gas.">Manejas la última combi de la noche y tienes que dejar a todos en su casa antes de quedarte sin gasolina.</p>
+          </div>
+          <svg class="gdd-hoja__dibujo" viewBox="0 0 120 72" aria-hidden="true" fill="none" stroke="#22211F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M8 40h12v8H8z" fill="#FF6B35" stroke="none"/><path d="M8 54V30c0-9 5-16 15-17l70-3c11 0 19 6 19 17v27H8Z"/><path d="M8 34h104M34 14v20M60 12v22M86 11v23"/><circle cx="32" cy="55" r="9" fill="#F4E8D5"/><circle cx="90" cy="55" r="9" fill="#F4E8D5"/></svg>
+        </div>
+        <dl>
+          <div><dt data-es="El verbo" data-en="The verb">El verbo</dt><dd data-es="Manejar." data-en="Drive.">Manejar.</dd></div>
+          <div><dt data-es="Los primeros 30 segundos" data-en="The first 30 seconds">Los primeros 30 segundos</dt><dd data-es="Arrancas, alguien te hace la parada y se sube." data-en="You pull out, someone flags you down and gets on.">Arrancas, alguien te hace la parada y se sube.</dd></div>
+          <div><dt data-es="Por qué jugaría otra vez" data-en="Why they'd play again">Por qué jugaría otra vez</dt><dd data-es="Cada noche cambian las calles y los pasajeros." data-en="Streets and passengers change every night.">Cada noche cambian las calles y los pasajeros.</dd></div>
+          <div><dt data-es="Dos referencias" data-en="Two references">Dos referencias</dt><dd data-es="Crazy Taxi, por la prisa. Papers, Please, por decidir a quién subes." data-en="Crazy Taxi, for the rush. Papers, Please, for choosing who gets on.">Crazy Taxi, por la prisa. Papers, Please, por decidir a quién subes.</dd></div>
+          <div><dt data-es="Qué entra en la primera versión" data-en="What goes into the first version">Qué entra en la primera versión</dt><dd data-es="Una colonia, seis pasajeros y un final." data-en="One neighborhood, six passengers and one ending.">Una colonia, seis pasajeros y un final.</dd></div>
+          <div><dt data-es="Qué no entra" data-en="What stays out">Qué no entra</dt><dd data-es="Multijugador. Tienda de refacciones." data-en="Multiplayer. A parts shop.">Multijugador. Tienda de refacciones.</dd></div>
+          <div><dt data-es="Plataforma y motor" data-en="Platform and engine">Plataforma y motor</dt><dd data-es="PC, en Godot." data-en="PC, in Godot.">PC, en Godot.</dd></div>
+          <div><dt data-es="Equipo y horas por semana" data-en="Team and hours per week">Equipo y horas por semana</dt><dd data-es="Dos personas, 12 horas cada una." data-en="Two people, 12 hours each.">Dos personas, 12 horas cada una.</dd></div>
+          <div><dt data-es="Primer jugable" data-en="First playable">Primer jugable</dt><dd data-es="15 de marzo." data-en="March 15.">15 de marzo.</dd></div>
+          <div><dt data-es="El riesgo más grande" data-en="The biggest risk">El riesgo más grande</dt><dd data-es="Que manejar no dé gusto. Se prueba primero, con cajas grises." data-en="That driving isn't fun. We test it first, with grey boxes.">Que manejar no dé gusto. Se prueba primero, con cajas grises.</dd></div>
+        </dl>
+      </article>
     </header>
 
     <section class="wrap inner-section" id="templates" aria-labelledby="templates-title">
-      <h2 class="sr-only" id="templates-title" data-es="Las tres plantillas" data-en="The three templates">Las tres plantillas</h2>
-      <div class="tl-grid">
-        <article class="tl-hoja" id="gdd"><span data-moki="arriba" data-moki-id="gamedev-tools-gdd" style="--moki-r:10%"></span>
-          <div class="tl-hoja__top">
-            <h3 data-es="Documento de diseño (GDD) de una página" data-en="One-page game design document (GDD)">Documento de diseño (GDD) de una página</h3>
-            <p data-es="12 puntos para dejar claro qué juego haces, qué entra en la primera versión y qué no. Gratis: se copia o se imprime." data-en="12 points to pin down what game you're making, what goes into the first version and what stays out. Free: copy it or print it.">12 puntos para dejar claro qué juego haces, qué entra en la primera versión y qué no. Gratis: se copia o se imprime.</p>
+      <h2 id="templates-title" data-es="Lo que sigue" data-en="What comes next">Lo que sigue</h2>
+      <div class="tl-dos">
+        <article class="tl-pieza">
+          <div class="tl-muestra">
+            <p class="tl-muestra__total">USD 31,200</p>
+            <p><span data-es="5,572 copias para recuperarlo" data-en="5,572 copies to earn it back">5,572 copias para recuperarlo</span></p>
+            <div class="calc__mix" aria-hidden="true"><i style="flex-grow:24"></i><i style="flex-grow:2"></i><i style="flex-grow:5.2"></i></div>
+            <small data-es="Ejemplo con números inventados" data-en="Example with made-up numbers">Ejemplo con números inventados</small>
           </div>
-          <ol>
-            <li><b data-es="Nombre de trabajo." data-en="Working title.">Nombre de trabajo.</b> <span data-es="El que usas hoy. Se puede cambiar." data-en="The one you use today. It can change.">El que usas hoy. Se puede cambiar.</span></li>
-            <li><b data-es="El juego en una frase." data-en="The game in one sentence.">El juego en una frase.</b> <span data-es="Quién eres, qué haces y qué te lo impide." data-en="Who you are, what you do and what stands in the way.">Quién eres, qué haces y qué te lo impide.</span></li>
-            <li><b data-es="El verbo." data-en="The verb.">El verbo.</b> <span data-es="Lo que el jugador hace casi todo el tiempo: saltar, construir, negociar." data-en="What the player does most of the time: jump, build, negotiate.">Lo que el jugador hace casi todo el tiempo: saltar, construir, negociar.</span></li>
-            <li><b data-es="Los primeros 30 segundos." data-en="The first 30 seconds.">Los primeros 30 segundos.</b> <span data-es="Qué ve, qué toca y qué pasa cuando lo toca." data-en="What they see, what they touch and what happens when they do.">Qué ve, qué toca y qué pasa cuando lo toca.</span></li>
-            <li><b data-es="Por qué jugaría otra vez." data-en="Why they'd play again.">Por qué jugaría otra vez.</b> <span data-es="Una razón concreta, no «porque es divertido»." data-en="One concrete reason, not “because it's fun”.">Una razón concreta, no «porque es divertido».</span></li>
-          </ol>
-          <a class="btn btn--ink" href="kit.html#gdd" data-es="Abrir los 12 puntos" data-en="Open all 12 points">Abrir los 12 puntos</a>
-        </article>
-
-        <article class="ia-card tl-card"><span class="moki-ancho" data-moki="arriba" data-moki-id="gamedev-tools-budget" style="--moki-r:8%"></span>
-          <svg class="tl-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg>
           <h3 data-es="Presupuesto del proyecto" data-en="Project budget">Presupuesto del proyecto</h3>
-          <p data-es="Calculadora con equipo, meses, gastos y colchón. Te da el total y cuántas copias necesitas vender para recuperarlo. Gratis y sin registro." data-en="A calculator for team, months, expenses and buffer. It gives you the total and how many copies you need to sell to earn it back. Free, no sign-up.">Calculadora con equipo, meses, gastos y colchón. Te da el total y cuántas copias necesitas vender para recuperarlo. Gratis y sin registro.</p>
+          <p data-es="Pones equipo, meses, gastos y colchón. Te da el total y cuántas copias necesitas vender para recuperarlo." data-en="Enter team, months, expenses and buffer. It gives you the total and how many copies you need to sell to earn it back.">Pones equipo, meses, gastos y colchón. Te da el total y cuántas copias necesitas vender para recuperarlo.</p>
           <a class="btn btn--ghost" href="presupuesto.html" data-es="Calcular mi presupuesto" data-en="Work out my budget">Calcular mi presupuesto</a>
         </article>
-
-        <article class="ia-card tl-card"><span class="moki-ancho" data-moki="asoma" data-moki-id="gamedev-tools-checklist" style="--moki:60px;--moki-y:calc(100% - 68px)"></span>
-          <svg class="tl-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5 5.5 8 8.5 5M4 12.5 5.5 14l3-3M4 18.5 5.5 20l3-3M12 6.5h8M12 12.5h8M12 18.5h8"/></svg>
+        <article class="tl-pieza"><span class="moki-ancho" data-moki="arriba" data-moki-id="gamedev-tools-checklist" style="--moki-r:8%"></span>
+          <ul class="tl-muestra tl-muestra--lista">
+            <li class="is-ok" data-es="Se entiende sin sonido." data-en="It makes sense with the sound off.">Se entiende sin sonido.</li>
+            <li class="is-ok" data-es="Cada captura enseña algo distinto del juego." data-en="Each screenshot shows something different about the game.">Cada captura enseña algo distinto del juego.</li>
+            <li data-es="Abriste la página en el celular y se ve bien." data-en="You opened the page on a phone and it looks right.">Abriste la página en el celular y se ve bien.</li>
+          </ul>
           <h3 data-es="Checklist de tu página de tienda" data-en="Store page checklist">Checklist de tu página de tienda</h3>
-          <p data-es="18 puntos antes de publicar en Steam: primera impresión, tráiler, texto, ficha y revisión final. Se abre al compartir el kit o con tu correo." data-en="18 points to check before you publish on Steam: first impression, trailer, copy, listing and final review. It opens when you share the kit or with your email.">18 puntos antes de publicar en Steam: primera impresión, tráiler, texto, ficha y revisión final. Se abre al compartir el kit o con tu correo.</p>
+          <p data-es="18 puntos antes de publicar en Steam. Se abre al compartir el kit o con tu correo." data-en="18 points to check before you publish on Steam. It opens when you share the kit or with your email.">18 puntos antes de publicar en Steam. Se abre al compartir el kit o con tu correo.</p>
           <a class="btn btn--ghost" href="kit.html#tienda" data-es="Abrir la checklist" data-en="Open the checklist">Abrir la checklist</a>
         </article>
       </div>
@@ -2124,7 +2250,7 @@ html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: no
     </section>
 
     <section class="wrap inner-section" id="gamestory" aria-labelledby="gamestory-title">
-      <div class="tl-franja">
+      <div class="tl-franja"><span data-moki="arriba" data-moki-id="gamedev-tools-hero" style="--moki-r:12%"></span>
         <div>
           <h2 id="gamestory-title" data-es="GameStory: un video de 20 segundos de tu juego" data-en="GameStory: a 20-second video of your game">GameStory: un video de 20 segundos de tu juego</h2>
           <p data-es="Producto de Jorge Suárez. Sale de tu página en Steam, App Store o Play. 19 USD, con un retoque. Si no hay video, no hay cobro." data-en="A Jorge Suárez product. Made from your Steam, App Store or Play page. 19 USD, one revision included. No video, no charge.">Producto de Jorge Suárez. Sale de tu página en Steam, App Store o Play. 19 USD, con un retoque. Si no hay video, no hay cobro.</p>
