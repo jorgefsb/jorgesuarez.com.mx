@@ -22,7 +22,9 @@ class MPBApp {
         applyLang(getLang());
 
         // Verificar sesión de Supabase
-        const { data: { session } } = await supabase.auth.getSession();
+        let session = null;
+        try { session = (await supabase?.auth.getSession())?.data?.session || null; }
+        catch (err) { console.warn('Sesión no disponible:', err); }
         this.user = session?.user || null;
 
         // Verificar si hay datos guardados localmente
@@ -37,7 +39,7 @@ class MPBApp {
         }
 
         // Suscribirse a cambios de autenticación
-        supabase.auth.onAuthStateChange((event, session) => {
+        supabase?.auth.onAuthStateChange((event, session) => {
             if (event === 'SIGNED_IN') {
                 this.user = session.user;
                 this.handleUserLoggedIn(this.user);
@@ -209,6 +211,7 @@ class MPBApp {
     }
 
     async signInWithProvider(provider) {
+        if (!supabase) return;
         const { error } = await supabase.auth.signInWithOAuth({
             provider,
             options: {
