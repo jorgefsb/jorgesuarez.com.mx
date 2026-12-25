@@ -1,0 +1,21 @@
+# Recorre la portada pública por tramos y mide peso y velocidad. Sólo lectura.
+name: portada
+on:
+  push:
+    branches: [claude/capturas-gauntlet]
+    paths: ['portada.mjs', 'portada.json', 'lote/portada**', '.github/workflows/portada.yml']
+permissions: { contents: write }
+jobs:
+  portada:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - run: npm i --no-save playwright@1.56.1 && npx playwright install --with-deps chromium
+      - run: node portada.mjs
+      - run: |
+          git config user.name "capturas" && git config user.email "capturas@users.noreply.github.com"
+          rm -rf node_modules; git add -A out && git commit -qm "Portada [skip ci]" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin claude/capturas-gauntlet && git push -q && exit 0; sleep $((i*4)); done; exit 1
