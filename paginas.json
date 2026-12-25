@@ -1,1 +1,1 @@
-[{"id": "vivo-productos-es", "url": "https://jorgesuarez.com.mx", "path": "/productos/?lang=es&v=54"}, {"id": "vivo-productos-en", "url": "https://jorgesuarez.com.mx", "path": "/productos/?lang=en&v=54"}, {"id": "gamedev360", "dir": "gamedev", "cel": 360}, {"id": "mpb360", "dir": "mpb", "cel": 360}]
+[{"id": "vivo-mpb-es", "url": "https://mpb.jorgesuarez.com.mx", "path": "/?v=2", "ls": {"mpb-lang": "es"}, "cel": 360}, {"id": "vivo-mpb-en", "url": "https://mpb.jorgesuarez.com.mx", "path": "/?lang=en&v=2", "ls": {"mpb-lang": "en"}}]
