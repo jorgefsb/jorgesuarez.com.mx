@@ -1,9 +1,9 @@
 {
- "productos-pagina": {
+ "mpb": {
   "d": {
    "ancho": 1920,
    "W": 1920,
-   "alto": 2352,
+   "alto": 4465,
    "des": [],
    "chico": 0,
    "chicoEj": [],
@@ -11,8 +11,9 @@
    "conEj": [],
    "toque": 0,
    "fam": {
-    "Outfit": 150,
-    "Inter": 954
+    "Inter": 1986,
+    "Outfit": 437,
+    "ui-monospace": 6
    },
    "h1": 1,
    "err": []
@@ -20,7 +21,7 @@
   "m": {
    "ancho": 390,
    "W": 390,
-   "alto": 2991,
+   "alto": 6091,
    "des": [],
    "chico": 0,
    "chicoEj": [],
@@ -28,8 +29,44 @@
    "conEj": [],
    "toque": 0,
    "fam": {
-    "Outfit": 150,
-    "Inter": 872
+    "Inter": 1965,
+    "Outfit": 404
+   },
+   "h1": 1,
+   "err": []
+  }
+ },
+ "gamedev": {
+  "d": {
+   "ancho": 1920,
+   "W": 1920,
+   "alto": 4056,
+   "des": [],
+   "chico": 0,
+   "chicoEj": [],
+   "contraste": 0,
+   "conEj": [],
+   "toque": 0,
+   "fam": {
+    "Inter": 4100,
+    "Outfit": 802
+   },
+   "h1": 1,
+   "err": []
+  },
+  "m": {
+   "ancho": 390,
+   "W": 390,
+   "alto": 7994,
+   "des": [],
+   "chico": 0,
+   "chicoEj": [],
+   "contraste": 0,
+   "conEj": [],
+   "toque": 0,
+   "fam": {
+    "Inter": 4037,
+    "Outfit": 802
    },
    "h1": 1,
    "err": []
