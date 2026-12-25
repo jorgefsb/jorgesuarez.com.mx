@@ -1,0 +1,587 @@
+/* Portada de MPB y barra más tranquila. Brandkit 0.6: Outfit 700, Inter 400, tinta sobre papel. */
+[hidden] {
+    display: none !important;
+}
+
+/* ---------- Títulos ---------- */
+h1 {
+    font-size: 56px;
+    line-height: 60px;
+}
+
+h2 {
+    font-size: 40px;
+    line-height: 46px;
+}
+
+/* ---------- Barra: dos acciones con nombre y el resto en iconos ---------- */
+.ps-home .wordmark,
+.ps-bar .ps-tools > .ps-btn:not(.ps-btn--sala) .ps-btn__txt,
+.ps-bar .ps-tools > .ps-btn:not(.ps-btn--sala) .ps-kbd,
+.ps-bar .juice-sfx__label,
+.ps-tools .mpb-buscar {
+    display: none;
+}
+
+.ps-crumbs [aria-current=page] {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.ps-tools .ps-acciones {
+    margin-right: 8px;
+}
+
+.ps-acciones .btn {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    border-radius: 6px;
+}
+
+.ps-acciones #how-btn {
+    background: transparent;
+    border-color: transparent;
+}
+
+.ps-acciones #how-btn:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--orange);
+    text-underline-offset: 6px;
+}
+
+.ps-bar .ps-tools > .ps-btn:not(.ps-btn--sala),
+.ps-bar .ps-tools > .juice-sfx {
+    width: 44px;
+    padding: 0;
+    background: transparent;
+    border-color: transparent;
+}
+
+.ps-bar .ps-tools > .ps-btn:not(.ps-btn--sala):hover,
+.ps-bar .ps-tools > .juice-sfx:hover {
+    background: var(--surface);
+    border-color: var(--border);
+}
+
+.ps-bar .ps-tools > .lang {
+    background: transparent;
+    border-color: transparent;
+}
+
+.ps-bar .lang button {
+    position: relative;
+    min-width: 44px;
+    min-height: 44px;
+}
+
+.ps-bar .lang button[aria-pressed=true] {
+    background: transparent;
+    color: var(--brand-text-on-dark, #FFFFFF);
+    font-weight: 400;
+    text-decoration: underline;
+    text-decoration-color: var(--orange);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+.ps-bar .lang button + button::before {
+    content: "|";
+    position: absolute;
+    left: -3px;
+    color: var(--border);
+}
+
+/* Bocina y perillas de línea en vez de emoji. El botón ya trae su nombre en aria-label. */
+.ps-bar .juice-sfx > span[aria-hidden],
+.mpb-pie__controles .jz-lvl > span[aria-hidden] {
+    width: 20px;
+    height: 20px;
+    overflow: hidden;
+    text-indent: 40px;
+    white-space: nowrap;
+    background: currentColor;
+    -webkit-mask: var(--icono) center / 20px no-repeat;
+    mask: var(--icono) center / 20px no-repeat;
+}
+
+.juice-sfx {
+    --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9.5v5h3.5L12 18.5v-13L7.500 9.500zM16 9.500l5 5M21 9.500l-5 5'/%3E%3C/svg%3E");
+}
+
+.juice-sfx[aria-pressed=true] {
+    --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11'/%3E%3C/svg%3E");
+}
+
+.jz-lvl {
+    --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M4 8h8M18 8h2M4 16h2M12 16h8'/%3E%3Ccircle cx='15' cy='8' r='2.500'/%3E%3Ccircle cx='9' cy='16' r='2.500'/%3E%3C/svg%3E");
+}
+
+/* Un solo renglón: abajo de 1000 px la barra deja el nombre del sitio; Moki ya lleva a JorgeSuarez.com.mx. */
+@media (max-width: 1000px) {
+    .ps-crumbs li:not(:last-child),
+    .ps-crumbs li + li::before {
+        display: none;
+    }
+}
+
+@media (max-width: 860px) {
+    .ps-bar .os-chrome-row,
+    .ps-bar__row {
+        flex-wrap: nowrap;
+        padding: 6px 8px;
+    }
+
+    .ps-crumbs {
+        order: 0;
+        flex-basis: auto;
+    }
+
+    .ps-bar .ps-tools > .lang {
+        display: flex;
+    }
+
+    /* El menú de la izquierda ya abre los sitios y trae «Buscar otro sitio». */
+    .ps-bar .ps-tools > .ps-lang-1,
+    .ps-bar .ps-tools > [data-ps-accion=apps],
+    .ps-bar .ps-tools > [data-ps-accion=buscar] {
+        display: none;
+    }
+
+    .ps-crumbs [aria-current=page] {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0;
+        font-size: 14px;
+        line-height: 18px;
+        white-space: normal;
+    }
+
+    .ps-apps__sitio .ps-acciones .btn {
+        border-color: var(--border);
+    }
+}
+
+@media (max-width: 359px) {
+    .ps-crumbs {
+        visibility: hidden;
+    }
+}
+
+/* ---------- Portada ---------- */
+.landing-page p {
+    margin: 0;
+}
+
+.mpb-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+    gap: 48px;
+    align-items: center;
+    padding-block: 64px 40px;
+}
+
+.mpb-hero h1 {
+    text-wrap: balance;
+}
+
+.mpb-hero h1 .text-gradient {
+    white-space: nowrap;
+}
+
+.landing-page .mpb-lead {
+    max-width: 34em;
+    margin: 24px 0 32px;
+    color: var(--brand-text-on-dark, #FFFFFF);
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.landing-page .btn-lg {
+    min-height: 60px;
+    padding: 16px 28px;
+    border: 0;
+    border-radius: 12px;
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.landing-page .mpb-note {
+    margin-top: 16px;
+    color: var(--brand-text-on-dark, #FFFFFF);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+/* La hoja: lo que te llevas, a tamaño de lectura */
+.mpb-hoja {
+    position: relative;
+    padding: 32px;
+    border-radius: 6px;
+    background: var(--paper);
+    color: var(--ink);
+}
+
+.mpb-hoja::before {
+    content: "";
+    position: absolute;
+    top: -14px;
+    left: 32px;
+    width: 104px;
+    height: 28px;
+    background: var(--brand-kraft, #B99168);
+    transform: rotate(-3deg);
+}
+
+.mpb-hoja p {
+    color: var(--ink);
+}
+
+.mpb-hoja .mpb-hoja__archivo {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.mpb-hoja .mpb-hoja__t {
+    margin-top: 20px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 28px;
+}
+
+.mpb-hoja__fin {
+    padding-right: 116px;
+}
+
+.mpb-hoja__moki {
+    position: absolute;
+    right: -12px;
+    bottom: -28px;
+    width: 136px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.mpb-hoja__moki img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Mismo aire entre todas las secciones: 80 px en compu, 64 px en celular. */
+.mpb-sec {
+    padding-block: 40px;
+}
+
+.mpb-sec__head {
+    max-width: 640px;
+}
+
+.landing-page .mpb-sec__head p {
+    margin-top: 16px;
+    color: var(--brand-text-on-dark, #FFFFFF);
+}
+
+.mpb-chats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.mpb-chat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 32px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.mpb-chat h3 {
+    margin-bottom: 8px;
+    font-size: 24px;
+    line-height: 30px;
+}
+
+.landing-page .mpb-msg {
+    max-width: 88%;
+    padding: 12px 16px;
+    border: 1px solid transparent;
+    border-radius: 12px 12px 12px 2px;
+    background: var(--surface);
+    color: var(--brand-text-on-dark, #FFFFFF);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.landing-page .mpb-msg--tu {
+    align-self: flex-end;
+    border-color: var(--border);
+    border-radius: 12px 12px 2px 12px;
+    background: transparent;
+}
+
+.mpb-msg b {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+.landing-page .mpb-chat__fin {
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+.mpb-chat--con {
+    border-color: var(--paper);
+    background: var(--paper);
+}
+
+.mpb-chat--con h3,
+.landing-page .mpb-chat--con .mpb-chat__fin {
+    color: var(--ink);
+}
+
+.landing-page .mpb-chat--con .mpb-msg {
+    background: var(--ink);
+}
+
+.landing-page .mpb-chat--con .mpb-msg--tu {
+    border-color: var(--ink);
+    background: transparent;
+    color: var(--ink);
+}
+
+/* Título a la izquierda, renglones a la derecha */
+.mpb-sec--dos {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 48px;
+    align-items: start;
+    scroll-margin-top: 80px;
+}
+
+.mpb-sec--dos:focus {
+    outline: none;
+}
+
+.mpb-lista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.mpb-lista li {
+    padding-block: 24px;
+    border-top: 1px solid var(--border);
+}
+
+.mpb-lista h3 {
+    font-size: 24px;
+    line-height: 30px;
+}
+
+.mpb-lista p {
+    margin-top: 8px;
+}
+
+.mpb-cierre {
+    padding-block: 40px 80px;
+}
+
+.mpb-cierre h2 {
+    max-width: 14em;
+    margin-bottom: 32px;
+}
+
+/* ---------- Pie ---------- */
+footer.papacito-footer {
+    display: block;
+    padding: 40px 0;
+}
+
+footer.papacito-footer .container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px 48px;
+    align-items: start;
+}
+
+.papacito-footer p {
+    margin: 0;
+}
+
+footer.papacito-footer .wordmark {
+    min-height: 44px;
+    color: var(--brand-text-on-dark, #FFFFFF);
+    font-size: 20px;
+    line-height: 28px;
+}
+
+footer.papacito-footer .papacito-footer__signature {
+    white-space: nowrap;
+}
+
+footer.papacito-footer .papacito-footer__signature a {
+    text-decoration: underline;
+}
+
+.papacito-footer .mpb-pie__nota {
+    max-width: 60ch;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 20px;
+}
+
+/* 12 px: el renglón queda a la altura de la marca, que mide 44. */
+.mpb-pie__datos .mpb-pie__nota {
+    padding-top: 12px;
+}
+
+.mpb-pie__controles {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 24px;
+    margin-top: 12px;
+}
+
+footer.papacito-footer .mpb-pie__controles a {
+    min-width: 44px;
+    color: var(--brand-text-on-dark, #FFFFFF);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.mpb-pie__controles .jz-lvl {
+    display: inline-flex;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--brand-text-on-dark, #FFFFFF);
+}
+
+.mpb-pie__controles .jz-lvl:hover .jz-lvl__label {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.mpb-pie__controles .jz-lvl__label {
+    display: inline;
+}
+
+.mpb-pie__controles .jz-panel {
+    top: auto;
+    right: auto;
+    bottom: calc(100% + 8px);
+    left: 0;
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 999px) {
+    .mpb-hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 56px;
+        padding-block: 48px 40px;
+    }
+
+    .mpb-hoja {
+        max-width: 560px;
+    }
+
+    .mpb-hoja__moki {
+        right: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 36px;
+        line-height: 40px;
+    }
+
+    h2 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .mpb-hero {
+        gap: 48px;
+        padding-block: 32px;
+    }
+
+    .landing-page .mpb-lead {
+        margin: 16px 0 24px;
+    }
+
+    .mpb-hero .btn-lg,
+    .mpb-cierre .btn-lg {
+        width: 100%;
+    }
+
+    .mpb-hoja,
+    .mpb-chat {
+        padding: 24px 20px;
+    }
+
+    .mpb-hoja .mpb-hoja__t {
+        font-size: 20px;
+    }
+
+    .mpb-hoja__fin {
+        padding-right: 84px;
+    }
+
+    .mpb-hoja__moki {
+        right: -4px;
+        width: 100px;
+    }
+
+    .mpb-sec {
+        padding-block: 32px;
+    }
+
+    .mpb-chats {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        margin-top: 24px;
+    }
+
+    .landing-page .mpb-msg {
+        max-width: 94%;
+    }
+
+    .mpb-sec--dos {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        scroll-margin-top: 64px;
+    }
+
+    .mpb-lista li {
+        padding-block: 20px;
+    }
+
+    .mpb-lista h3,
+    .mpb-chat h3 {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .mpb-cierre {
+        padding-block: 32px 64px;
+    }
+
+    footer.papacito-footer .container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .mpb-pie__datos .mpb-pie__nota {
+        padding-top: 0;
+    }
+}

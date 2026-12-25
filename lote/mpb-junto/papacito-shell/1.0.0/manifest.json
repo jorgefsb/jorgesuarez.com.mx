@@ -1,0 +1,10 @@
+{
+ "name": "papacito-shell",
+ "version": "1.0.0",
+ "copia": "ligera: sin fuentes ni Moki (este sitio ya trae Outfit/Inter en fonts/ y Moki en brand/0.3/)",
+ "files": {
+  "directorio.json": "3cd86792a50f2b02e7056a081e097774f3a1ab93b5fa7217055b18c205a5675d",
+  "papacito-shell.css": "3c174024d7bd4da46172f0d95d2801499b4585b1e854466bba832c54f2624c94",
+  "papacito-shell.js": "1ad1bc32196caec1e7dd17eb006bd1da71143f7d68cf9aee735e2d6f2c7be57e"
+ }
+}

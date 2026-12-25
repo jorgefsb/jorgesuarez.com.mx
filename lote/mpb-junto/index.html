@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPB - Master Prompt Builder</title>
+    <meta name="description"
+        content="Crea tu Master Prompt personal para ChatGPT, Claude y Gemini. Contestas unas preguntas sobre ti y te llevas un texto listo para pegar.">
+    <meta name="theme-color" content="#0A0A0A">
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="preload" href="fonts/outfit-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+
+    <link rel="stylesheet" href="/brand/0.3/tokens.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/papacito-footer.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="/juice/1.0.1/juice.css">
+    <link rel="stylesheet" href="/juice/1.0.1/juice-menu.css">
+    <link rel="stylesheet" href="css/juice-overrides.css">
+    <link rel="stylesheet" href="/papacito-shell/1.0.0/papacito-shell.css">
+    <link rel="stylesheet" href="css/papacito-shell-puente.css">
+    <link rel="stylesheet" href="css/portada.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+    <papacito-barra moki-src="/brand/0.3/moki-parche-derecho-80.webp" sitio="Master Prompt Builder" sitio-url="https://mpb.jorgesuarez.com.mx/" alcance="publico" idioma-clave="mpb-lang">
+        <div data-ps-slot="acciones">
+            <a href="#how-it-works" class="btn btn-secondary btn-sm" id="how-btn" data-tip="Te lleva a los 3 pasos para armar tu prompt" data-tip-en="Takes you to the 3 steps to build your prompt">
+                <span data-lang="es">Cómo funciona</span>
+                <span data-lang="en" hidden>How it works</span>
+            </a>
+            <button class="btn btn-secondary btn-sm jz-antic" id="login-btn" type="button" data-jz="jz-tap" data-tip="Entra con tu cuenta para guardar tus prompts" data-tip-en="Sign in to save your prompts">
+                <span data-lang="es">Acceso VIP</span>
+                <span data-lang="en" hidden>VIP Access</span>
+            </button>
+            <button class="btn btn-secondary btn-sm mpb-buscar" type="button" data-ps-accion="buscar" data-jz="jz-tap">
+                <span data-lang="es">Buscar otro sitio</span>
+                <span data-lang="en" hidden>Find another site</span>
+            </button>
+        </div>
+    </papacito-barra>
+
+    <div id="app"></div>
+
+    <footer class="papacito-footer" data-footer-version="1.0.0">
+        <div class="container">
+            <div class="mpb-pie__marca">
+                <a class="wordmark" href="https://jorgesuarez.com.mx/">JorgeSuarez<span>.com.mx</span></a>
+                <p class="papacito-footer__signature">
+                    <span data-lang="es">Hecho con amor ❤️🎮 por <a href="https://jorgesuarez.com.mx/">JorgeSuarez.com.mx</a></span>
+                    <span data-lang="en" hidden>Made with love ❤️🎮 by <a href="https://jorgesuarez.com.mx/">JorgeSuarez.com.mx</a></span>
+                </p>
+                <p class="mpb-pie__nota">© 2026 Master Prompt Builder</p>
+            </div>
+            <div class="mpb-pie__datos">
+                <p class="mpb-pie__nota">
+                    <span data-lang="es">Privacidad: tus respuestas se guardan en este navegador. Si dejas tu correo en Acceso VIP, ese sí lo guardamos.</span>
+                    <span data-lang="en" hidden>Privacy: your answers are saved in this browser. If you leave your email in VIP Access, we do store that.</span>
+                </p>
+                <!-- js/juice-bind.js pone aquí el control de animación; el de sonido se queda en la barra. -->
+                <div class="mpb-pie__controles" id="mpb-controles">
+                    <a href="https://github.com/jorgefsb/master-prompt-builder">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/papacito-shell/1.0.0/papacito-shell.js" defer></script>
+    <script src="/juice/1.0.1/juice.js" defer></script>
+    <script src="/juice/1.0.1/juice-menu.js" defer></script>
+    <script src="js/juice-bind.js" defer></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

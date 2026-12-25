@@ -1,0 +1,6 @@
+/* Puente entre MPB y la barra común de PapacitoOS (papacito-shell 1.0.0).
+   La barra común es sticky, así que el cuerpo ya no necesita el hueco de la barra fija vieja. */
+body.ps-body{padding-top:0!important}
+/* La textura oficial del brandkit es la de puntos (la pone el shell); la cuadrícula vieja se apaga. */
+.bg-grid{display:none!important}
+.ps-acciones .btn{white-space:nowrap}

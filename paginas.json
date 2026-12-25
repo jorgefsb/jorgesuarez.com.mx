@@ -1,4 +1,14 @@
-[{"id":"vivo-home","url":"https://jorgesuarez.com.mx","path":"/?c=6e55f0f","dw":1440,"abred":["text=Laboratorio"]},
-{"id":"vivo-home-en","url":"https://jorgesuarez.com.mx","path":"/?lang=en&c=6e55f0f","dw":1280,"cel":360},
-{"id":"vivo-prod","url":"https://jorgesuarez.com.mx","path":"/productos/?c=6e55f0f","dw":1440,"cel":360},
-{"id":"vivo-prod-en","url":"https://jorgesuarez.com.mx","path":"/productos/?lang=en&c=6e55f0f","dw":1280,"cel":390}]
+[
+ {
+  "id": "mpb-junto",
+  "dir": "mpb-junto",
+  "dw": 1440,
+  "cel": 360
+ },
+ {
+  "id": "mpb-junto-en",
+  "dir": "mpb-junto",
+  "path": "/?lang=en",
+  "dw": 1280
+ }
+]
