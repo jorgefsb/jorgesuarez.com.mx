@@ -1,0 +1,5865 @@
+{
+ "home": {
+  "url": "https://jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-default": "full",
+    "data-jz-sound": "on",
+    "data-moki-show": "5",
+    "data-jz-shake": ".jzh-layer",
+    "data-jz-level": "full",
+    "class": "sc-ready",
+    "data-game-feel-cursor": "liquid"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki",
+    "PapacitoJuice"
+   ],
+   "sonido": [
+    {
+     "t": "🔊\nSonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      1104,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Mucho",
+     "a": "Juega: Mucho",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1156,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "",
+     "a": "Amber Product Reel 2025",
+     "p": null,
+     "x": null,
+     "c": "vframe__play",
+     "svg": false,
+     "r": [
+      162,
+      8225,
+      386,
+      216
+     ],
+     "v": true,
+     "bg": "rgb(0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "0px none rgb(255, 255, 255)",
+     "ra": "0px"
+    },
+    {
+     "t": "",
+     "a": "Brandcade Roblox Experience",
+     "p": null,
+     "x": null,
+     "c": "vframe__play",
+     "svg": false,
+     "r": [
+      676,
+      14723,
+      630,
+      353
+     ],
+     "v": true,
+     "bg": "rgb(0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "0px none rgb(255, 255, 255)",
+     "ra": "0px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 68,
+   "conTap": 10,
+   "mokis": 5,
+   "favicon": [
+    "favicon.svg",
+    "favicon-32.png",
+    "apple-touch-icon.png"
+   ],
+   "pie": "en Spotify GitHub Kit de prensa REDES Instagram TikTok LinkedIn Facebook Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego. Sitio v2.0 · build 12 oct 2026 · 10:01 · America/Mexico_City · DS v2.0",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 728,
+   "dom": 1169,
+   "menu": [],
+   "ac1": 1,
+   "arch": {
+    "jorgesuarez.com.mx/vfx/papacito-juice/1.0.1/papacito-juice.js": "2f3705c79a8d",
+    "jorgesuarez.com.mx/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "jorgesuarez.com.mx/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "jorgesuarez.com.mx/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "jorgesuarez.com.mx/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "jorgesuarez.com.mx/vfx/papacito-juice/1.0.1/papacito-juice.css": "f8588c731f5b",
+    "jorgesuarez.com.mx/js/banderas-juice.js": "21164657f37d",
+    "jorgesuarez.com.mx/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "jorgesuarez.com.mx/vfx/game-feel/1.0.1/game-feel-cursor.css": "da9ec736ac75",
+    "jorgesuarez.com.mx/vfx/game-feel/1.0.1/game-feel-cursor.js": "a6ff2126157a",
+    "jorgesuarez.com.mx/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "jorgesuarez.com.mx/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "jorgesuarez.com.mx/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5"
+   },
+   "err": [],
+   "kb": 3837,
+   "pet": 57
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-default": "full",
+    "data-jz-sound": "on",
+    "data-moki-show": "5",
+    "data-jz-shake": ".jzh-layer",
+    "data-jz-level": "full",
+    "class": "sc-ready",
+    "data-game-feel-cursor": "liquid"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki",
+    "PapacitoJuice"
+   ],
+   "sonido": [
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮\nSonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      274,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Mucho",
+     "a": "Juega: Mucho",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "",
+     "a": "Amber Product Reel 2025",
+     "p": null,
+     "x": null,
+     "c": "vframe__play",
+     "svg": false,
+     "r": [
+      60,
+      7561,
+      271,
+      151
+     ],
+     "v": true,
+     "bg": "rgb(0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "0px none rgb(255, 255, 255)",
+     "ra": "0px"
+    },
+    {
+     "t": "",
+     "a": "Brandcade Roblox Experience",
+     "p": null,
+     "x": null,
+     "c": "vframe__play",
+     "svg": false,
+     "r": [
+      28,
+      18541,
+      334,
+      187
+     ],
+     "v": true,
+     "bg": "rgb(0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "0px none rgb(255, 255, 255)",
+     "ra": "0px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 66,
+   "conTap": 9,
+   "mokis": 5,
+   "favicon": [
+    "favicon.svg",
+    "favicon-32.png",
+    "apple-touch-icon.png"
+   ],
+   "pie": "en Spotify GitHub Kit de prensa REDES Instagram TikTok LinkedIn Facebook Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego. Sitio v2.0 · build 12 oct 2026 · 10:01 · America/Mexico_City · DS v2.0",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 512,
+   "dom": 1169,
+   "ac1": 0,
+   "arch": {
+    "jorgesuarez.com.mx/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "jorgesuarez.com.mx/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "jorgesuarez.com.mx/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "jorgesuarez.com.mx/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "jorgesuarez.com.mx/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "jorgesuarez.com.mx/js/banderas-juice.js": "21164657f37d",
+    "jorgesuarez.com.mx/vfx/papacito-juice/1.0.1/papacito-juice.css": "f8588c731f5b",
+    "jorgesuarez.com.mx/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "jorgesuarez.com.mx/vfx/game-feel/1.0.1/game-feel-cursor.css": "da9ec736ac75",
+    "jorgesuarez.com.mx/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "jorgesuarez.com.mx/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "jorgesuarez.com.mx/vfx/papacito-juice/1.0.1/papacito-juice.js": "2f3705c79a8d",
+    "jorgesuarez.com.mx/vfx/game-feel/1.0.1/game-feel-cursor.js": "a6ff2126157a"
+   },
+   "err": [],
+   "kb": 2664,
+   "pet": 57
+  }
+ },
+ "productos": {
+  "url": "https://jorgesuarez.com.mx/productos/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇\nSonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      1226,
+      14,
+      90,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(244, 232, 213)",
+     "co": "rgb(34, 33, 31)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(244, 232, 213)",
+     "co": "rgb(34, 33, 31)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(244, 232, 213)",
+     "co": "rgb(34, 33, 31)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1324,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(244, 232, 213)",
+     "co": "rgb(34, 33, 31)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 9,
+   "conTap": 2,
+   "mokis": 0,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/apple-touch-icon.png"
+   ],
+   "pie": "TORIO Moki Studio Método Moki GameStory Gamedev PapacitoOS COMUNIDAD Acceso al Club Substack y podcast Kit de prensa REDES Instagram LinkedIn X Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego.",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 564,
+   "dom": 208,
+   "menu": [],
+   "ac1": 0,
+   "arch": {
+    "jorgesuarez.com.mx/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "jorgesuarez.com.mx/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "jorgesuarez.com.mx/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "jorgesuarez.com.mx/juice/1.2.0/juice.css": "2d02b3e2d968"
+   },
+   "err": [],
+   "kb": 270,
+   "pet": 17
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇Sonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(244, 232, 213)",
+     "co": "rgb(34, 33, 31)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮\nSonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      326,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(244, 232, 213)",
+     "co": "rgb(34, 33, 31)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(244, 232, 213)",
+     "co": "rgb(34, 33, 31)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(244, 232, 213)",
+     "co": "rgb(34, 33, 31)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 7,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/apple-touch-icon.png"
+   ],
+   "pie": "TORIO Moki Studio Método Moki GameStory Gamedev PapacitoOS COMUNIDAD Acceso al Club Substack y podcast Kit de prensa REDES Instagram LinkedIn X Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego.",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 284,
+   "dom": 208,
+   "ac1": 0,
+   "arch": {
+    "jorgesuarez.com.mx/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "jorgesuarez.com.mx/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "jorgesuarez.com.mx/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "jorgesuarez.com.mx/juice/1.2.0/juice-menu.js": "00f0edeb1246"
+   },
+   "err": [],
+   "kb": 270,
+   "pet": 17
+  }
+ },
+ "presskit": {
+  "url": "https://presskit.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-sound": "on",
+    "data-moki-show": "5",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "🔊\nSonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      1163,
+      15,
+      90,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1261,
+      15,
+      144,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Expertos en videojuegos, anima",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "0px none rgb(255, 255, 255)",
+     "ra": "0px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 69,
+   "conTap": 7,
+   "mokis": 5,
+   "favicon": [
+    "favicon.svg",
+    "favicon-32.png",
+    "/favicon.ico"
+   ],
+   "pie": "Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← Volver a JorgeSuarez.com.mx BrandKit Moki Gamedev PapacitoOS Press Kit v2.5.0 · build 20 oct 2026 · 15:59 · America/Mexico_City · Spark (Claude) · juice 1.2.0 · brandkit 0.3",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 572,
+   "dom": 5106,
+   "menu": [],
+   "ac1": 1,
+   "arch": {
+    "presskit/juice/1.2.0/moki/moki.js": "1d0ab9888293",
+    "presskit/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "presskit/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "presskit/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "presskit/juice.bind.js": "f200332da070",
+    "presskit/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "presskit/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "presskit/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "presskit/juice/1.2.0/moki/moki.css": "cf3d67c72dbb"
+   },
+   "err": [],
+   "kb": 1109,
+   "pet": 26
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-sound": "on",
+    "data-moki-show": "5",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      330,
+      15,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Expertos en videojuegos, anima",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "0px none rgb(255, 255, 255)",
+     "ra": "0px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 69,
+   "conTap": 7,
+   "mokis": 5,
+   "favicon": [
+    "favicon.svg",
+    "favicon-32.png",
+    "/favicon.ico"
+   ],
+   "pie": "Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← Volver a JorgeSuarez.com.mx BrandKit Moki Gamedev PapacitoOS Press Kit v2.5.0 · build 20 oct 2026 · 15:59 · America/Mexico_City · Spark (Claude) · juice 1.2.0 · brandkit 0.3",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 316,
+   "dom": 5106,
+   "ac1": 0,
+   "arch": {
+    "presskit/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "presskit/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "presskit/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "presskit/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "presskit/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "presskit/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "presskit/juice/1.2.0/moki/moki.js": "1d0ab9888293",
+    "presskit/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "presskit/juice.bind.js": "f200332da070"
+   },
+   "err": [],
+   "kb": 1181,
+   "pet": 26
+  }
+ },
+ "gamedev": {
+  "url": "https://gamedev.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-sound": "on",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      1172,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1224,
+      14,
+      144,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 21,
+   "conTap": 5,
+   "mokis": 5,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/apple-touch-icon.png"
+   ],
+   "pie": "/ · build 10 nov 2026 · America/Mexico_City · Spark · juice 1.2.0 · brandkit 0.3 Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego. Fuentes y gracias · Para ChatGPT, Claude y Grok · Qué contamos",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.002,
+   "lcp": 308,
+   "dom": 513,
+   "menu": [],
+   "ac1": 1,
+   "arch": {
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e"
+   },
+   "err": [],
+   "kb": 475,
+   "pet": 35
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-sound": "on",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮\nSonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      286,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 15,
+   "conTap": 4,
+   "mokis": 5,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/apple-touch-icon.png"
+   ],
+   "pie": "/ · build 10 nov 2026 · America/Mexico_City · Spark · juice 1.2.0 · brandkit 0.3 Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego. Fuentes y gracias · Para ChatGPT, Claude y Grok · Qué contamos",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 324,
+   "dom": 513,
+   "ac1": 0,
+   "arch": {
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732",
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246"
+   },
+   "err": [],
+   "kb": 396,
+   "pet": 31
+  }
+ },
+ "muro": {
+  "url": "https://muro.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es"
+   },
+   "glob": [],
+   "sonido": [
+    {
+     "t": "INSTAGRAM\n· hace 2 días\nJorge ",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card",
+     "svg": true,
+     "r": [
+      373,
+      2366,
+      339,
+      784
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 255, 255, 0.08)",
+     "ra": "16px"
+    },
+    {
+     "t": "X\n· hace 2 días\nJorge Suárez @",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card quote",
+     "svg": false,
+     "r": [
+      729,
+      2061,
+      339,
+      257
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.22)",
+     "ra": "16px"
+    },
+    {
+     "t": "TIKTOK\n· hace 2 días\nJorge Suá",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card",
+     "svg": true,
+     "r": [
+      729,
+      2336,
+      339,
+      671
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 255, 255, 0.08)",
+     "ra": "16px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "FACEBOOK\n· hace 13 h\nJorge Suá",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card",
+     "svg": false,
+     "r": [
+      16,
+      389,
+      339,
+      660
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 255, 255, 0.08)",
+     "ra": "16px"
+    },
+    {
+     "t": "LINKEDIN\n· ayer\nJorge Suárez @",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card quote",
+     "svg": false,
+     "r": [
+      16,
+      2545,
+      339,
+      257
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.22)",
+     "ra": "16px"
+    },
+    {
+     "t": "X\n· ayer\nJorge Suárez @jorgefs",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card quote",
+     "svg": false,
+     "r": [
+      373,
+      1541,
+      339,
+      257
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.22)",
+     "ra": "16px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 9,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "/favicon.svg"
+   ],
+   "pie": "",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.179,
+   "lcp": 472,
+   "dom": 1310,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 535,
+   "pet": 31
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es"
+   },
+   "glob": [],
+   "sonido": [
+    {
+     "t": "X\n· hace 2 días\nJorge Suárez @",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card quote",
+     "svg": false,
+     "r": [
+      16,
+      8921,
+      358,
+      257
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.22)",
+     "ra": "16px"
+    },
+    {
+     "t": "TIKTOK\n· hace 2 días\nJorge Suá",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card",
+     "svg": true,
+     "r": [
+      16,
+      10021,
+      358,
+      202
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 255, 255, 0.08)",
+     "ra": "16px"
+    },
+    {
+     "t": "INSTAGRAM\n· hace 2 días\nJorge ",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card",
+     "svg": true,
+     "r": [
+      16,
+      10693,
+      358,
+      264
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 255, 255, 0.08)",
+     "ra": "16px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "FACEBOOK\n· hace 13 h\nJorge Suá",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card",
+     "svg": false,
+     "r": [
+      16,
+      1948,
+      358,
+      685
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 255, 255, 0.08)",
+     "ra": "16px"
+    },
+    {
+     "t": "X\n· ayer\nJorge Suárez @jorgefs",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card quote",
+     "svg": false,
+     "r": [
+      16,
+      7585,
+      358,
+      257
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.22)",
+     "ra": "16px"
+    },
+    {
+     "t": "LINKEDIN\n· ayer\nJorge Suárez @",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "card quote",
+     "svg": false,
+     "r": [
+      16,
+      8371,
+      358,
+      257
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.22)",
+     "ra": "16px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 9,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "/favicon.svg"
+   ],
+   "pie": "",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 352,
+   "dom": 1307,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 253,
+   "pet": 14
+  }
+ },
+ "moki-prueba": {
+  "url": "https://moki-prueba.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "data-ps-lang": "es",
+    "data-jz-level": "subtle",
+    "style": "--os-chrome-h: 65px; --ps-bar-real: 65px"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇\nSonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      1184,
+      10,
+      90,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1282,
+      10,
+      144,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Moki StudioMoki StudioJugar. C",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "ps-tile",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(22, 22, 22, 0.6)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(0, 0, 0, 0)",
+     "ra": "12px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 7,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [
+    "./favicon.ico",
+    "./favicon.svg",
+    "./apple-touch-icon.png"
+   ],
+   "pie": "",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.003,
+   "lcp": 324,
+   "dom": 288,
+   "menu": [],
+   "ac1": 1,
+   "arch": {
+    "moki-prueba/papacito-shell/1.0.0/papacito-shell.js": "1ad1bc32196c",
+    "moki-prueba/papacito-shell/1.0.0/papacito-shell.css": "ff79e1f6a332",
+    "moki-prueba/papacito-shell/1.0.0/vendor/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "moki-prueba/papacito-shell/1.0.0/vendor/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "moki-prueba/papacito-shell/1.0.0/vendor/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "moki-prueba/papacito-shell/1.0.0/vendor/juice/1.2.0/juice-menu.js": "00f0edeb1246"
+   },
+   "err": [],
+   "kb": 1523,
+   "pet": 18
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "data-ps-lang": "es",
+    "data-jz-level": "subtle",
+    "style": "--os-chrome-h: 94px; --ps-bar-real: 94px"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      296,
+      4,
+      40,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      344,
+      4,
+      40,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Moki StudioMoki StudioJugar. C",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "ps-tile",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(22, 22, 22, 0.6)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(0, 0, 0, 0)",
+     "ra": "12px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 7,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [
+    "./favicon.ico",
+    "./favicon.svg",
+    "./apple-touch-icon.png"
+   ],
+   "pie": "",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 396,
+   "dom": 288,
+   "ac1": 0,
+   "arch": {
+    "moki-prueba/papacito-shell/1.0.0/papacito-shell.css": "ff79e1f6a332",
+    "moki-prueba/papacito-shell/1.0.0/papacito-shell.js": "1ad1bc32196c",
+    "moki-prueba/papacito-shell/1.0.0/vendor/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "moki-prueba/papacito-shell/1.0.0/vendor/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "moki-prueba/papacito-shell/1.0.0/vendor/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "moki-prueba/papacito-shell/1.0.0/vendor/juice/1.2.0/juice-menu.js": "00f0edeb1246"
+   },
+   "err": [],
+   "kb": 1523,
+   "pet": 18
+  }
+ },
+ "music": {
+  "url": "https://music.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX"
+   },
+   "glob": [
+    "mokiText"
+   ],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 27,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "/shared/senal-icon.svg"
+   ],
+   "pie": "Emociones humanas. Posibilidades infinitas. Jorge Suárez Moki Studio Contacto Créditos y proceso Privacidad y datos Jorge Suárez · Moki Studio Music Volver al inicio",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.013,
+   "lcp": 376,
+   "dom": 409,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 1269,
+   "pet": 32
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX"
+   },
+   "glob": [
+    "mokiText"
+   ],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 27,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "/shared/senal-icon.svg"
+   ],
+   "pie": "Emociones humanas. Posibilidades infinitas. Jorge Suárez Moki Studio Contacto Créditos y proceso Privacidad y datos Jorge Suárez · Moki Studio Music Volver al inicio",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 848,
+   "dom": 409,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 1169,
+   "pet": 32
+  }
+ },
+ "moki": {
+  "url": "https://moki.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es"
+   },
+   "glob": [
+    "__mokiMetricool",
+    "__mokiMenu",
+    "__mokiData"
+   ],
+   "sonido": [
+    {
+     "t": "DOMINGO, 1 DE NOVIEMBRE\nCajas ",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "v-link",
+     "svg": false,
+     "r": [
+      182,
+      14621,
+      1093,
+      20
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "0px none rgb(244, 232, 213)",
+     "ra": "0px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "Juega",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "nav-play",
+     "svg": false,
+     "r": [
+      1158,
+      16,
+      74,
+      40
+     ],
+     "v": true,
+     "bg": "rgb(255, 107, 53)",
+     "co": "rgb(10, 10, 10)",
+     "bo": "0px none rgb(10, 10, 10)",
+     "ra": "999px"
+    },
+    {
+     "t": "Juega su juego",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "btn btn-ghost",
+     "svg": false,
+     "r": [
+      386,
+      628,
+      183,
+      56
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "2px solid rgba(244, 232, 213, 0.14)",
+     "ra": "999px"
+    },
+    {
+     "t": "▶\nJugar aquí",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "game-play",
+     "svg": false,
+     "r": [
+      141,
+      2867,
+      713,
+      401
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(10, 10, 10)",
+     "bo": "0px none rgb(10, 10, 10)",
+     "ra": "0px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 20,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "assets/favicon.png"
+   ],
+   "pie": "Hecho con amor ❤️🎮 por JorgeSuarez.com.mx MOKI · Jugar. Crear. Volver a intentar. ← JorgeSuarez.com.mx",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.01,
+   "lcp": 536,
+   "dom": 5677,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 3169,
+   "pet": 41
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es"
+   },
+   "glob": [
+    "__mokiMetricool",
+    "__mokiData",
+    "__mokiMenu"
+   ],
+   "sonido": [
+    {
+     "t": "DOMINGO, 1 DE NOVIEMBRE\nCajas ",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "v-link",
+     "svg": false,
+     "r": [
+      62,
+      22505,
+      283,
+      65
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "0px none rgb(244, 232, 213)",
+     "ra": "0px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "Juega",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "nav-play",
+     "svg": false,
+     "r": [
+      215,
+      16,
+      61,
+      40
+     ],
+     "v": true,
+     "bg": "rgb(255, 107, 53)",
+     "co": "rgb(10, 10, 10)",
+     "bo": "0px none rgb(10, 10, 10)",
+     "ra": "999px"
+    },
+    {
+     "t": "Juega su juego",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "btn btn-ghost",
+     "svg": false,
+     "r": [
+      20,
+      749,
+      158,
+      49
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "2px solid rgba(244, 232, 213, 0.14)",
+     "ra": "999px"
+    },
+    {
+     "t": "▶\nJugar aquí",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "game-play",
+     "svg": false,
+     "r": [
+      21,
+      3458,
+      348,
+      464
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(10, 10, 10)",
+     "bo": "0px none rgb(10, 10, 10)",
+     "ra": "0px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 16,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "assets/favicon.png"
+   ],
+   "pie": "Hecho con amor ❤️🎮 por JorgeSuarez.com.mx MOKI · Jugar. Crear. Volver a intentar. ← JorgeSuarez.com.mx",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 688,
+   "dom": 5677,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 3216,
+   "pet": 41
+  }
+ },
+ "brandkit": {
+  "url": "https://brandkit.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-sound": "on",
+    "data-jz-level": "subtle",
+    "style": "--topbar-h: 79px;"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "🔊\nSonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      276,
+      17340,
+      95,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "8px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "8px"
+    },
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "8px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "07 · Juega",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "",
+     "svg": false,
+     "r": [
+      22,
+      667,
+      172,
+      36
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(196, 192, 187)",
+     "bo": "",
+     "ra": "0px"
+    },
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      379,
+      17340,
+      145,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "8px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 44,
+   "conTap": 1,
+   "mokis": 4,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/favicon.ico"
+   ],
+   "pie": "ificado 0.6 Hecho con amor ❤️🎮 por JorgeSuarez.com.mx Actualizado por Spark · Papacito OS · entorno de nube Kit 0.6 · Maestros 1.0 · Cuaderno 1.0 · edición del sitio 20 oct 2026 · Guadalajara Registro de actualizaciones",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.001,
+   "lcp": 648,
+   "dom": 1407,
+   "menu": [],
+   "ac1": 1,
+   "arch": {
+    "brandkit/papacito-footer.css": "4791abec97d9",
+    "brandkit/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "brandkit/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "brandkit/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "brandkit/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "brandkit/juice/1.2.0/moki/moki.js": "1d0ab9888293",
+    "brandkit/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "brandkit/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "brandkit/juice/1.2.0/moki/moki.css": "cf3d67c72dbb"
+   },
+   "err": [],
+   "kb": 1361,
+   "pet": 33
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-sound": "on",
+    "data-jz-level": "subtle",
+    "style": "--topbar-h: 69px;"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "8px"
+    },
+    {
+     "t": "🎮\nSonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      20,
+      25451,
+      145,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "8px"
+    },
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "8px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "07 · Juega",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(196, 192, 187)",
+     "bo": "",
+     "ra": "0px"
+    },
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "8px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 44,
+   "conTap": 1,
+   "mokis": 4,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/favicon.ico"
+   ],
+   "pie": "ificado 0.6 Hecho con amor ❤️🎮 por JorgeSuarez.com.mx Actualizado por Spark · Papacito OS · entorno de nube Kit 0.6 · Maestros 1.0 · Cuaderno 1.0 · edición del sitio 20 oct 2026 · Guadalajara Registro de actualizaciones",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 516,
+   "dom": 1407,
+   "ac1": 0,
+   "arch": {
+    "brandkit/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "brandkit/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "brandkit/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "brandkit/juice/1.2.0/moki/moki.js": "1d0ab9888293",
+    "brandkit/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "brandkit/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "brandkit/papacito-footer.css": "4791abec97d9",
+    "brandkit/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "brandkit/juice/1.2.0/juice.js": "79ef95b5ee10"
+   },
+   "err": [],
+   "kb": 803,
+   "pet": 25
+  }
+ },
+ "richlife": {
+  "url": "https://richlife.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 5,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [],
+   "pie": "JorgeSuarez.com.mx → RichLife es un nombre de trabajo. Una propuesta independiente. Fuente del enfoque Privacidad Contacto → Vista previa · 2026-10-10.3",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.001,
+   "lcp": 644,
+   "dom": 160,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 327,
+   "pet": 3
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 5,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [],
+   "pie": "JorgeSuarez.com.mx → RichLife es un nombre de trabajo. Una propuesta independiente. Fuente del enfoque Privacidad Contacto → Vista previa · 2026-10-10.3",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 484,
+   "dom": 160,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 327,
+   "pet": 3
+  }
+ },
+ "mpb": {
+  "url": "https://mpb.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-ps-lang": "es",
+    "data-jz-level": "subtle",
+    "style": "--os-chrome-h: 65px; --ps-bar-real: 65px"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇\nSonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      1186,
+      10,
+      90,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "✨Sonido y juice",
+     "a": "Sonido y juice",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "Moki StudioMoki StudioJugar. C",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "ps-tile",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(22, 22, 22, 0.6)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(0, 0, 0, 0)",
+     "ra": "12px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 11,
+   "conTap": 5,
+   "mokis": 0,
+   "favicon": [
+    "assets/favicon.svg"
+   ],
+   "pie": "JorgeSuarez .com.mx Master Prompt Builder Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← JorgeSuarez.com.mx © 2026 MPB · The Professional Standard for AI Collaboration. Privacidad · GitHub",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.004,
+   "lcp": 648,
+   "dom": 522,
+   "ac1": 0,
+   "arch": {
+    "mpb/juice/1.0.1/juice-menu.css": "3e4dcb2ccd83",
+    "mpb/css/papacito-shell-puente.css": "90b8df7865d1",
+    "mpb/papacito-shell/1.0.0/papacito-shell.css": "3c174024d7bd",
+    "mpb/css/papacito-footer.css": "713abaf35215",
+    "mpb/css/juice-overrides.css": "b2fdf821a997",
+    "mpb/juice/1.0.1/juice.css": "2d02b3e2d968",
+    "mpb/js/juice-bind.js": "39ff6cf93850",
+    "mpb/papacito-shell/1.0.0/papacito-shell.js": "1ad1bc32196c",
+    "mpb/juice/1.0.1/juice.js": "03d7702ea203",
+    "mpb/juice/1.0.1/juice-menu.js": "2dfad631d104"
+   },
+   "err": [],
+   "kb": 529,
+   "pet": 31
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-ps-lang": "es",
+    "data-jz-level": "subtle",
+    "style": "--os-chrome-h: 93px; --ps-bar-real: 93px"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      286,
+      4,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "✨",
+     "a": "Sonido y juice",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel",
+     "svg": false,
+     "r": [
+      338,
+      4,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "Moki StudioMoki StudioJugar. C",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "ps-tile",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(22, 22, 22, 0.6)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(0, 0, 0, 0)",
+     "ra": "12px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 9,
+   "conTap": 4,
+   "mokis": 0,
+   "favicon": [
+    "assets/favicon.svg"
+   ],
+   "pie": "JorgeSuarez .com.mx Master Prompt Builder Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← JorgeSuarez.com.mx © 2026 MPB · The Professional Standard for AI Collaboration. Privacidad · GitHub",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 420,
+   "dom": 526,
+   "ac1": 0,
+   "arch": {
+    "mpb/css/juice-overrides.css": "b2fdf821a997",
+    "mpb/css/papacito-shell-puente.css": "90b8df7865d1",
+    "mpb/css/papacito-footer.css": "713abaf35215",
+    "mpb/juice/1.0.1/juice.css": "2d02b3e2d968",
+    "mpb/juice/1.0.1/juice-menu.css": "3e4dcb2ccd83",
+    "mpb/papacito-shell/1.0.0/papacito-shell.css": "3c174024d7bd",
+    "mpb/papacito-shell/1.0.0/papacito-shell.js": "1ad1bc32196c",
+    "mpb/js/juice-bind.js": "39ff6cf93850",
+    "mpb/juice/1.0.1/juice-menu.js": "2dfad631d104",
+    "mpb/juice/1.0.1/juice.js": "03d7702ea203"
+   },
+   "err": [],
+   "kb": 522,
+   "pet": 30
+  }
+ },
+ "pulso": {
+  "url": "https://pulso.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 0,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "https://jorgesuarez.com.mx/favicon.ico"
+   ],
+   "pie": "",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.017,
+   "lcp": 204,
+   "dom": 42,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 67,
+   "pet": 5
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 0,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "https://jorgesuarez.com.mx/favicon.ico"
+   ],
+   "pie": "",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 196,
+   "dom": 42,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 67,
+   "pet": 5
+  }
+ },
+ "talacha": {
+  "url": "https://talacha.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-sound": "on",
+    "data-moki-show": "1",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "🔊\nSonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      1079,
+      8,
+      90,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1177,
+      8,
+      144,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 19,
+   "conTap": 3,
+   "mokis": 1,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/apple-touch-icon.png"
+   ],
+   "pie": "Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← JorgeSuarez.com.mx Comparar versiones Privacidad Talacha v0.1 · en construcción · build 24 nov 2026 · 18:07 · America/Mexico_City · brandkit 0.3 · juice 1.2.0",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 364,
+   "dom": 114,
+   "menu": [],
+   "ac1": 1,
+   "arch": {
+    "talacha/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "talacha/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "talacha/juice/1.2.0/moki/moki.js": "1d0ab9888293",
+    "talacha/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "talacha/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "talacha/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "talacha/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "talacha/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5"
+   },
+   "err": [],
+   "kb": 207,
+   "pet": 21
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-sound": "on",
+    "data-moki-show": "1",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮\nSonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      238,
+      6,
+      142,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔊Sonido",
+     "a": "Sonido",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 17,
+   "conTap": 2,
+   "mokis": 1,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/apple-touch-icon.png"
+   ],
+   "pie": "Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← JorgeSuarez.com.mx Comparar versiones Privacidad Talacha v0.1 · en construcción · build 24 nov 2026 · 18:07 · America/Mexico_City · brandkit 0.3 · juice 1.2.0",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 248,
+   "dom": 114,
+   "ac1": 0,
+   "arch": {
+    "talacha/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "talacha/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "talacha/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "talacha/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "talacha/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "talacha/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "talacha/juice/1.2.0/moki/moki.js": "1d0ab9888293",
+    "talacha/juice/1.2.0/moki/moki.css": "cf3d67c72dbb"
+   },
+   "err": [],
+   "kb": 207,
+   "pet": 21
+  }
+ },
+ "prueba": {
+  "url": "https://prueba.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "class": "sc-ready"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [
+    {
+     "t": "",
+     "a": "Amber Product Reel 2025",
+     "p": null,
+     "x": null,
+     "c": "vframe__play",
+     "svg": false,
+     "r": [
+      162,
+      7672,
+      386,
+      216
+     ],
+     "v": true,
+     "bg": "rgb(0, 0, 0)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "0px none rgb(244, 232, 213)",
+     "ra": "0px"
+    },
+    {
+     "t": "",
+     "a": "Brandcade Roblox Experience",
+     "p": null,
+     "x": null,
+     "c": "vframe__play",
+     "svg": false,
+     "r": [
+      676,
+      13455,
+      630,
+      353
+     ],
+     "v": true,
+     "bg": "rgb(0, 0, 0)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "0px none rgb(244, 232, 213)",
+     "ra": "0px"
+    },
+    {
+     "t": "",
+     "a": "Jorge Suárez en Shark Tank México",
+     "p": null,
+     "x": null,
+     "c": "vframe__play",
+     "svg": false,
+     "r": [
+      134,
+      14802,
+      638,
+      358
+     ],
+     "v": true,
+     "bg": "rgb(0, 0, 0)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "0px none rgb(244, 232, 213)",
+     "ra": "0px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 50,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "favicon.svg",
+    "favicon-32.png",
+    "apple-touch-icon.png"
+   ],
+   "pie": "Hecho con amor ❤️🎮 por JorgeSuarez.com.mx Jorge Suárez | © 2026 | Built on our values of Kaizen & Play. Sitio v2.0 · build 12 oct 2026 · 10:06 · America/Mexico_City · Spark (Claude Code) · prueba · DS v2.0",
+   "regreso": false,
+   "ac0": 0,
+   "cls": 0.023,
+   "lcp": 388,
+   "dom": 875,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 3874,
+   "pet": 22
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "class": "sc-ready"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [
+    {
+     "t": "",
+     "a": "Amber Product Reel 2025",
+     "p": null,
+     "x": null,
+     "c": "vframe__play",
+     "svg": false,
+     "r": [
+      60,
+      6934,
+      271,
+      151
+     ],
+     "v": true,
+     "bg": "rgb(0, 0, 0)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "0px none rgb(244, 232, 213)",
+     "ra": "0px"
+    },
+    {
+     "t": "",
+     "a": "Brandcade Roblox Experience",
+     "p": null,
+     "x": null,
+     "c": "vframe__play",
+     "svg": false,
+     "r": [
+      28,
+      17054,
+      334,
+      187
+     ],
+     "v": true,
+     "bg": "rgb(0, 0, 0)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "0px none rgb(244, 232, 213)",
+     "ra": "0px"
+    },
+    {
+     "t": "",
+     "a": "Jorge Suárez en Shark Tank México",
+     "p": null,
+     "x": null,
+     "c": "vframe__play",
+     "svg": false,
+     "r": [
+      28,
+      18313,
+      334,
+      187
+     ],
+     "v": true,
+     "bg": "rgb(0, 0, 0)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "0px none rgb(244, 232, 213)",
+     "ra": "0px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 50,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "favicon.svg",
+    "favicon-32.png",
+    "apple-touch-icon.png"
+   ],
+   "pie": "Hecho con amor ❤️🎮 por JorgeSuarez.com.mx Jorge Suárez | © 2026 | Built on our values of Kaizen & Play. Sitio v2.0 · build 12 oct 2026 · 10:06 · America/Mexico_City · Spark (Claude Code) · prueba · DS v2.0",
+   "regreso": false,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 380,
+   "dom": 875,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 3074,
+   "pet": 25
+  }
+ },
+ "os": {
+  "url": "https://os.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "id": "public-entry",
+    "class": "estilo-c",
+    "data-jz-default": "subtle",
+    "data-jz-sound": "off",
+    "data-jz-off": "jz-pay",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇\nSonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      1016,
+      10,
+      114,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "✨",
+     "a": "Sonido y juice",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 13,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [],
+   "pie": "JorgeSuarez .com.mx ← JorgeSuarez.com.mx Hecho con amor ❤️🎮 por JorgeSuarez.com.mx",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.004,
+   "lcp": 460,
+   "dom": 1286,
+   "ac1": 0,
+   "arch": {
+    "os/juice/1.0.0/juice-menu.css": "969ad17347ea",
+    "os/juice/1.0.0/juice.css": "e4777a7ee533",
+    "os/landing/juice-host.js": "3e8b671af064",
+    "os/juice/1.0.0/juice-menu.js": "a7e13fd89981",
+    "os/juice/1.0.0/juice.js": "bcae1e5c22e6"
+   },
+   "err": [],
+   "kb": 669,
+   "pet": 29
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "id": "public-entry",
+    "class": "estilo-c",
+    "data-jz-default": "subtle",
+    "data-jz-sound": "off",
+    "data-jz-off": "jz-pay",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "✨",
+     "a": "Sonido y juice",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel",
+     "svg": false,
+     "r": [
+      326,
+      156,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 12,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [],
+   "pie": "JorgeSuarez .com.mx ← JorgeSuarez.com.mx Hecho con amor ❤️🎮 por JorgeSuarez.com.mx",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 136,
+   "dom": 1286,
+   "ac1": 0,
+   "arch": {
+    "os/juice/1.0.0/juice-menu.css": "969ad17347ea",
+    "os/juice/1.0.0/juice.css": "e4777a7ee533",
+    "os/juice/1.0.0/juice.js": "bcae1e5c22e6",
+    "os/juice/1.0.0/juice-menu.js": "a7e13fd89981",
+    "os/landing/juice-host.js": "3e8b671af064"
+   },
+   "err": [],
+   "kb": 669,
+   "pet": 29
+  }
+ },
+ "disenador": {
+  "url": "https://disenador.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇\nSonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      1056,
+      14,
+      114,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "✨",
+     "a": "Sonido y juice",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 12,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [
+    "/favicon.svg"
+   ],
+   "pie": "Modo Diseñador es un proyecto de Jorge Suárez. jorgesuarez.com.mx · brandkit",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 608,
+   "dom": 707,
+   "ac1": 0,
+   "arch": {
+    "disenador/js/juice-bind.js": "e968544e2a4d",
+    "disenador/juice/1.0.0/juice-menu.js": "a7e13fd89981",
+    "disenador/juice/1.0.0/juice.js": "bcae1e5c22e6",
+    "disenador/juice/1.0.0/juice.css": "e4777a7ee533",
+    "disenador/juice/1.0.0/juice-menu.css": "969ad17347ea"
+   },
+   "err": [],
+   "kb": 5438,
+   "pet": 33
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "✨",
+     "a": "Sonido y juice",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel",
+     "svg": false,
+     "r": [
+      330,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 10,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [
+    "/favicon.svg"
+   ],
+   "pie": "Modo Diseñador es un proyecto de Jorge Suárez. jorgesuarez.com.mx · brandkit",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 340,
+   "dom": 707,
+   "ac1": 0,
+   "arch": {
+    "disenador/juice/1.0.0/juice-menu.css": "969ad17347ea",
+    "disenador/juice/1.0.0/juice.css": "e4777a7ee533",
+    "disenador/juice/1.0.0/juice-menu.js": "a7e13fd89981",
+    "disenador/juice/1.0.0/juice.js": "bcae1e5c22e6",
+    "disenador/js/juice-bind.js": "e968544e2a4d"
+   },
+   "err": [],
+   "kb": 5230,
+   "pet": 32
+  }
+ },
+ "gamestory": {
+  "url": "https://gamestory.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇\nSonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      994,
+      30,
+      152,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    },
+    {
+     "t": "✨",
+     "a": "Sonido y juice",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 8,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/favicon.ico"
+   ],
+   "pie": "GameStory. GameStory es de la marca personal de Jorge Suárez. Brandkit · Ecosistema · luna.vega@jorgesuarez.com.mx",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 376,
+   "dom": 225,
+   "ac1": 0,
+   "arch": {
+    "gamestory/juice/1.0.0/juice.js": "bcae1e5c22e6",
+    "gamestory/juice/1.0.0/juice-menu.js": "a7e13fd89981",
+    "gamestory/juice/1.0.0/juice-menu.css": "969ad17347ea",
+    "gamestory/juice/1.0.0/juice.css": "e4777a7ee533"
+   },
+   "err": [],
+   "kb": 570,
+   "pet": 18
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    },
+    {
+     "t": "✨",
+     "a": "Sonido y juice",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel",
+     "svg": false,
+     "r": [
+      322,
+      16,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 7,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/favicon.ico"
+   ],
+   "pie": "GameStory. GameStory es de la marca personal de Jorge Suárez. Brandkit · Ecosistema · luna.vega@jorgesuarez.com.mx",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 352,
+   "dom": 225,
+   "ac1": 0,
+   "arch": {
+    "gamestory/juice/1.0.0/juice.css": "e4777a7ee533",
+    "gamestory/juice/1.0.0/juice.js": "bcae1e5c22e6",
+    "gamestory/juice/1.0.0/juice-menu.js": "a7e13fd89981",
+    "gamestory/juice/1.0.0/juice-menu.css": "969ad17347ea"
+   },
+   "err": [],
+   "kb": 570,
+   "pet": 18
+  }
+ },
+ "v2": {
+  "url": "https://v2.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "class": "sc-ready"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 17,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "favicon.png"
+   ],
+   "pie": "Hecho con amor ❤️ por el Yorch | jorgesuarez.com.mx Jorge Suárez | © 2026 | Built on our values of Kaizen & Play.",
+   "regreso": false,
+   "ac0": 0,
+   "cls": 0.001,
+   "lcp": 580,
+   "dom": 707,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 39204,
+   "pet": 141
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "class": "sc-ready"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 18,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "favicon.png"
+   ],
+   "pie": "Hecho con amor ❤️ por el Yorch | jorgesuarez.com.mx Jorge Suárez | © 2026 | Built on our values of Kaizen & Play.",
+   "regreso": false,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 356,
+   "dom": 707,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 38835,
+   "pet": 138
+  }
+ },
+ "descargar": {
+  "url": "https://descargar.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 9,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [],
+   "pie": "© 2026 Jorge Suárez · JorgeSuarezOS",
+   "regreso": false,
+   "ac0": 0,
+   "cls": 0.046,
+   "lcp": 348,
+   "dom": 216,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 299,
+   "pet": 5
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 9,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [],
+   "pie": "© 2026 Jorge Suárez · JorgeSuarezOS",
+   "regreso": false,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 368,
+   "dom": 216,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 299,
+   "pet": 5
+  }
+ },
+ "gamedev-tools": {
+  "url": "https://gamedev.jorgesuarez.com.mx/tools",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      1172,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1224,
+      14,
+      144,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 22,
+   "conTap": 5,
+   "mokis": 5,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/favicon.ico"
+   ],
+   "pie": " .com.mx Kaizen y Juego Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← JorgeSuarez .com.mx gamedev /tools · build 23 oct 2026 · 18:30 · America/Mexico_City · Spark (Claude) · Cloudflare Workers · juice 1.2.0 · brandkit 0.3",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.046,
+   "lcp": 244,
+   "dom": 263,
+   "menu": [],
+   "ac1": 0,
+   "arch": {
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732"
+   },
+   "err": [],
+   "kb": 390,
+   "pet": 33
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮\nSonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      280,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 16,
+   "conTap": 4,
+   "mokis": 5,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/favicon.ico"
+   ],
+   "pie": " .com.mx Kaizen y Juego Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← JorgeSuarez .com.mx gamedev /tools · build 23 oct 2026 · 18:30 · America/Mexico_City · Spark (Claude) · Cloudflare Workers · juice 1.2.0 · brandkit 0.3",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 156,
+   "dom": 263,
+   "ac1": 0,
+   "arch": {
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732",
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246"
+   },
+   "err": [],
+   "kb": 390,
+   "pet": 33
+  }
+ },
+ "pepeteayuda": {
+  "url": "https://pepeteayuda.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "data-jz-default": "subtle",
+    "data-jz-sound": "off",
+    "data-moki-show": "5",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "🔇\nSonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jzc__sfx",
+     "svg": false,
+     "r": [
+      1021,
+      15,
+      92,
+      30
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(183, 179, 173)",
+     "bo": "1px solid rgb(42, 42, 42)",
+     "ra": "999px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jzc__toggle",
+     "svg": false,
+     "r": [
+      1119,
+      15,
+      141,
+      30
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(183, 179, 173)",
+     "bo": "1px solid rgb(42, 42, 42)",
+     "ra": "999px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 9,
+   "conTap": 0,
+   "mokis": 5,
+   "favicon": [
+    "favicon.svg",
+    "favicon-32.png",
+    "favicon.ico"
+   ],
+   "pie": "PepeTeAyuda es uno de mis proyectos: productos y experimentos. jorgesuarez.com.mx Marca: brandkit.jorgesuarez.com.mx",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.002,
+   "lcp": 336,
+   "dom": 210,
+   "menu": [],
+   "ac1": 0,
+   "arch": {
+    "pepeteayuda/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "pepeteayuda/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "pepeteayuda/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "pepeteayuda/juice/1.2.0/moki/moki.js": "1d0ab9888293"
+   },
+   "err": [],
+   "kb": 463,
+   "pet": 20
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "data-jz-default": "subtle",
+    "data-jz-sound": "off",
+    "data-moki-show": "5",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "🔇\nSonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jzc__sfx",
+     "svg": false,
+     "r": [
+      179,
+      63,
+      92,
+      30
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(183, 179, 173)",
+     "bo": "1px solid rgb(42, 42, 42)",
+     "ra": "999px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jzc__toggle",
+     "svg": false,
+     "r": [
+      277,
+      57,
+      97,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(183, 179, 173)",
+     "bo": "1px solid rgb(42, 42, 42)",
+     "ra": "999px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 9,
+   "conTap": 0,
+   "mokis": 5,
+   "favicon": [
+    "favicon.svg",
+    "favicon-32.png",
+    "favicon.ico"
+   ],
+   "pie": "PepeTeAyuda es uno de mis proyectos: productos y experimentos. jorgesuarez.com.mx Marca: brandkit.jorgesuarez.com.mx",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 192,
+   "dom": 210,
+   "menu": [],
+   "ac1": 0,
+   "arch": {
+    "pepeteayuda/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "pepeteayuda/juice/1.2.0/moki/moki.js": "1d0ab9888293",
+    "pepeteayuda/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "pepeteayuda/juice/1.2.0/juice.css": "2d02b3e2d968"
+   },
+   "err": [],
+   "kb": 432,
+   "pet": 18
+  }
+ },
+ "gamedev-noticias": {
+  "url": "https://gamedev.jorgesuarez.com.mx/noticias/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 10,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "../favicon.svg",
+    "../favicon-32.png",
+    "../apple-touch-icon.png"
+   ],
+   "pie": "JorgeSuarez .com.mx Kaizen y Juego Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← JorgeSuarez .com.mx gamedev /noticias · build 9 nov 2026 · America/Mexico_City · Spark · brandkit 0.3",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 264,
+   "dom": 574,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 255,
+   "pet": 15
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5"
+   },
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 5,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [
+    "../favicon.svg",
+    "../favicon-32.png",
+    "../apple-touch-icon.png"
+   ],
+   "pie": "JorgeSuarez .com.mx Kaizen y Juego Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← JorgeSuarez .com.mx gamedev /noticias · build 9 nov 2026 · America/Mexico_City · Spark · brandkit 0.3",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 156,
+   "dom": 574,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 255,
+   "pet": 15
+  }
+ },
+ "gamedev-presupuesto": {
+  "url": "https://gamedev.jorgesuarez.com.mx/presupuesto",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-sound": "on",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      1172,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1224,
+      14,
+      144,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 25,
+   "conTap": 3,
+   "mokis": 3,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/apple-touch-icon.png"
+   ],
+   "pie": "o · build 10 nov 2026 · America/Mexico_City · Spark · juice 1.2.0 · brandkit 0.3 Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego. Fuentes y gracias · Para ChatGPT, Claude y Grok · Qué contamos",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.036,
+   "lcp": 148,
+   "dom": 366,
+   "menu": [],
+   "ac1": 1,
+   "arch": {
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994"
+   },
+   "err": [],
+   "kb": 379,
+   "pet": 33
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-sound": "on",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮\nSonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      286,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 19,
+   "conTap": 2,
+   "mokis": 3,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/apple-touch-icon.png"
+   ],
+   "pie": "o · build 10 nov 2026 · America/Mexico_City · Spark · juice 1.2.0 · brandkit 0.3 Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego. Fuentes y gracias · Para ChatGPT, Claude y Grok · Qué contamos",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 272,
+   "dom": 366,
+   "ac1": 0,
+   "arch": {
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994"
+   },
+   "err": [],
+   "kb": 341,
+   "pet": 31
+  }
+ },
+ "gamedev-guides": {
+  "url": "https://gamedev.jorgesuarez.com.mx/guides/",
+  "d": {
+   "estado": 404,
+   "attrs": {},
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 0,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [],
+   "pie": "",
+   "regreso": false,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 0,
+   "dom": 3,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 0,
+   "pet": 1
+  },
+  "m": {
+   "estado": 404,
+   "attrs": {},
+   "glob": [],
+   "sonido": [],
+   "juega": [],
+   "hayMenu": false,
+   "botones": 0,
+   "conTap": 0,
+   "mokis": 0,
+   "favicon": [],
+   "pie": "",
+   "regreso": false,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 0,
+   "dom": 3,
+   "ac1": 0,
+   "arch": {},
+   "err": [],
+   "kb": 0,
+   "pet": 1
+  }
+ },
+ "cheatcode1k": {
+  "url": "https://cheatcode1k.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "data-ps-lang": "es",
+    "data-jz-level": "subtle",
+    "style": "--os-chrome-h: 65px; --ps-bar-real: 65px"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇\nSonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      1162,
+      10,
+      114,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "✨",
+     "a": "Sonido y juice",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "Moki StudioMoki StudioJugar. C",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "ps-tile",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(22, 22, 22, 0.6)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(0, 0, 0, 0)",
+     "ra": "12px"
+    },
+    {
+     "t": "El video se ofrece como refere",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "",
+     "svg": false,
+     "r": [
+      1113,
+      24976,
+      87,
+      197
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(138, 44, 12)",
+     "bo": "0px none rgb(138, 44, 12)",
+     "ra": "0px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 25,
+   "conTap": 3,
+   "mokis": 0,
+   "favicon": [
+    "favicon.svg",
+    "favicon-32.png",
+    "favicon.ico"
+   ],
+   "pie": "sis es propio. Las capturas, logos y cápsulas viven en las tiendas originales. Moki es de Jorge Suárez: visor puesto, parche en su oreja derecha, sin espejo ni retoque. Jorge Suárez · Todos los derechos reservados · 2026",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 848,
+   "dom": 1110,
+   "ac1": 0,
+   "arch": {
+    "cheatcode1k/juice/1.0.0/juice.css": "e4777a7ee533",
+    "cheatcode1k/juice/1.0.0/juice-menu.css": "969ad17347ea",
+    "cheatcode1k/juice/1.0.0/juice-menu.js": "a7e13fd89981",
+    "cheatcode1k/papacito-shell-puente.css": "e48e9ef1541d",
+    "cheatcode1k/juice/1.0.0/juice.js": "bcae1e5c22e6",
+    "cheatcode1k/papacito-shell/1.0.0/papacito-shell.js": "1ad1bc32196c",
+    "cheatcode1k/papacito-shell/1.0.0/papacito-shell.css": "ff79e1f6a332"
+   },
+   "err": [],
+   "kb": 1836,
+   "pet": 29
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "data-ps-lang": "es",
+    "data-jz-level": "subtle",
+    "style": "--os-chrome-h: 93px; --ps-bar-real: 93px"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      292,
+      4,
+      40,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "✨",
+     "a": "Sonido y juice",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel",
+     "svg": false,
+     "r": [
+      340,
+      4,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido: no",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "Moki StudioMoki StudioJugar. C",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "ps-tile",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(22, 22, 22, 0.6)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(0, 0, 0, 0)",
+     "ra": "12px"
+    },
+    {
+     "t": "El video se ofrece como refere",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "",
+     "svg": false,
+     "r": [
+      883,
+      31138,
+      85,
+      217
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(138, 44, 12)",
+     "bo": "0px none rgb(138, 44, 12)",
+     "ra": "0px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 17,
+   "conTap": 3,
+   "mokis": 0,
+   "favicon": [
+    "favicon.svg",
+    "favicon-32.png",
+    "favicon.ico"
+   ],
+   "pie": "sis es propio. Las capturas, logos y cápsulas viven en las tiendas originales. Moki es de Jorge Suárez: visor puesto, parche en su oreja derecha, sin espejo ni retoque. Jorge Suárez · Todos los derechos reservados · 2026",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 360,
+   "dom": 1094,
+   "ac1": 0,
+   "arch": {
+    "cheatcode1k/juice/1.0.0/juice-menu.css": "969ad17347ea",
+    "cheatcode1k/papacito-shell/1.0.0/papacito-shell.css": "ff79e1f6a332",
+    "cheatcode1k/papacito-shell-puente.css": "e48e9ef1541d",
+    "cheatcode1k/papacito-shell/1.0.0/papacito-shell.js": "1ad1bc32196c",
+    "cheatcode1k/juice/1.0.0/juice.js": "bcae1e5c22e6",
+    "cheatcode1k/juice/1.0.0/juice-menu.js": "a7e13fd89981",
+    "cheatcode1k/juice/1.0.0/juice.css": "e4777a7ee533"
+   },
+   "err": [],
+   "kb": 1836,
+   "pet": 29
+  }
+ },
+ "gamedev-database": {
+  "url": "https://gamedev.jorgesuarez.com.mx/database",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      1172,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1224,
+      14,
+      144,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 22,
+   "conTap": 2,
+   "mokis": 5,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/favicon.ico"
+   ],
+   "pie": "om.mx Kaizen y Juego Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← JorgeSuarez .com.mx gamedev /database · build 23 oct 2026 · 18:30 · America/Mexico_City · Spark (Claude) · Cloudflare Workers · juice 1.2.0 · brandkit 0.3",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.078,
+   "lcp": 196,
+   "dom": 387,
+   "menu": [],
+   "ac1": 0,
+   "arch": {
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e"
+   },
+   "err": [],
+   "kb": 417,
+   "pet": 35
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮\nSonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      280,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 16,
+   "conTap": 1,
+   "mokis": 5,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/favicon.ico"
+   ],
+   "pie": "om.mx Kaizen y Juego Hecho con amor ❤️🎮 por JorgeSuarez.com.mx ← JorgeSuarez .com.mx gamedev /database · build 23 oct 2026 · 18:30 · America/Mexico_City · Spark (Claude) · Cloudflare Workers · juice 1.2.0 · brandkit 0.3",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 240,
+   "dom": 387,
+   "ac1": 0,
+   "arch": {
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732",
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66"
+   },
+   "err": [],
+   "kb": 367,
+   "pet": 33
+  }
+ },
+ "productos-sub": {
+  "url": "https://productos.jorgesuarez.com.mx/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "data-ps-lang": "es",
+    "data-jz-level": "subtle",
+    "style": "--os-chrome-h: 65px; --ps-bar-real: 65px"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇\nSonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      1186,
+      10,
+      90,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "Moki StudioMoki StudioJugar. C",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "ps-tile",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(22, 22, 22, 0.6)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(0, 0, 0, 0)",
+     "ra": "12px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 17,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [
+    "https://productos.jorgesuarez.com.mx/papacito-shell/1.0.0/assets/favicon.svg"
+   ],
+   "pie": "Hecho por Jorge Suárez · jorgesuarez.com.mx ¿Eres del equipo? Entra por apps.jorgesuarez.com.mx y úsalas sin pagar.",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.03,
+   "lcp": 372,
+   "dom": 607,
+   "ac1": 0,
+   "arch": {
+    "productos/papacito-shell/1.0.0/papacito-shell.css": "ff79e1f6a332",
+    "productos/papacito-shell-puente.css": "a5ce017f5d69",
+    "productos/papacito-shell/1.0.0/papacito-shell.js": "1ad1bc32196c",
+    "productos/papacito-shell/1.0.0/vendor/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "productos/papacito-shell/1.0.0/vendor/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "productos/papacito-shell/1.0.0/vendor/juice/1.2.0/juice.js": "25ea78d6d44a",
+    "productos/papacito-shell/1.0.0/vendor/juice/1.2.0/juice-menu.js": "bc043fd97aa1"
+   },
+   "err": [],
+   "kb": 483,
+   "pet": 27
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es-MX",
+    "data-ps-lang": "es",
+    "data-jz-level": "subtle",
+    "style": "--os-chrome-h: 93px; --ps-bar-real: 93px"
+   },
+   "glob": [
+    "JZ"
+   ],
+   "sonido": [
+    {
+     "t": "🔇",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": false,
+     "r": [
+      296,
+      4,
+      40,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      344,
+      4,
+      40,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "🔇Sonido",
+     "a": "Sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "Moki StudioMoki StudioJugar. C",
+     "a": null,
+     "p": null,
+     "x": null,
+     "c": "ps-tile",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgba(22, 22, 22, 0.6)",
+     "co": "rgb(244, 232, 213)",
+     "bo": "1px solid rgba(0, 0, 0, 0)",
+     "ra": "12px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 16,
+   "conTap": 1,
+   "mokis": 0,
+   "favicon": [
+    "https://productos.jorgesuarez.com.mx/papacito-shell/1.0.0/assets/favicon.svg"
+   ],
+   "pie": "Hecho por Jorge Suárez · jorgesuarez.com.mx ¿Eres del equipo? Entra por apps.jorgesuarez.com.mx y úsalas sin pagar.",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 276,
+   "dom": 611,
+   "ac1": 0,
+   "arch": {
+    "productos/papacito-shell-puente.css": "a5ce017f5d69",
+    "productos/papacito-shell/1.0.0/papacito-shell.css": "ff79e1f6a332",
+    "productos/papacito-shell/1.0.0/papacito-shell.js": "1ad1bc32196c",
+    "productos/papacito-shell/1.0.0/vendor/juice/1.2.0/juice.js": "25ea78d6d44a",
+    "productos/papacito-shell/1.0.0/vendor/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "productos/papacito-shell/1.0.0/vendor/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "productos/papacito-shell/1.0.0/vendor/juice/1.2.0/juice-menu.js": "bc043fd97aa1"
+   },
+   "err": [],
+   "kb": 354,
+   "pet": 21
+  }
+ },
+ "gamedev-ia": {
+  "url": "https://gamedev.jorgesuarez.com.mx/ia/",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      1172,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1224,
+      14,
+      144,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Animación\n5",
+     "a": null,
+     "p": "false",
+     "x": null,
+     "c": "ia-chip",
+     "svg": false,
+     "r": [
+      685,
+      1535,
+      117,
+      44
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "999px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 24,
+   "conTap": 4,
+   "mokis": 5,
+   "favicon": [
+    "assets/moki-parche-derecho.webp"
+   ],
+   "pie": "Hecho con amor ❤️🎮 por JorgeSuarez .com.mx Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego. Para ChatGPT, Claude y Grok",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.002,
+   "lcp": 328,
+   "dom": 807,
+   "menu": [],
+   "ac1": 0,
+   "arch": {
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994"
+   },
+   "err": [],
+   "kb": 555,
+   "pet": 52
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮\nSonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      280,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Activar sonido",
+     "a": "Activar sonido",
+     "p": "false",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Animación\n5",
+     "a": null,
+     "p": "false",
+     "x": null,
+     "c": "ia-chip",
+     "svg": false,
+     "r": [
+      585,
+      2012,
+      117,
+      44
+     ],
+     "v": true,
+     "bg": "rgba(0, 0, 0, 0)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgb(138, 126, 112)",
+     "ra": "999px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 30,
+   "conTap": 3,
+   "mokis": 5,
+   "favicon": [
+    "assets/moki-parche-derecho.webp"
+   ],
+   "pie": "Hecho con amor ❤️🎮 por JorgeSuarez .com.mx Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego. Para ChatGPT, Claude y Grok",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 168,
+   "dom": 807,
+   "ac1": 0,
+   "arch": {
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732",
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e"
+   },
+   "err": [],
+   "kb": 510,
+   "pet": 37
+  }
+ },
+ "gamedev-kit": {
+  "url": "https://gamedev.jorgesuarez.com.mx/kit",
+  "d": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-sound": "on",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      1172,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮Sonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮\nJuega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      1224,
+      14,
+      144,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 32,
+   "conTap": 14,
+   "mokis": 5,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/apple-touch-icon.png"
+   ],
+   "pie": "t · build 10 nov 2026 · America/Mexico_City · Spark · juice 1.2.0 · brandkit 0.3 Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego. Fuentes y gracias · Para ChatGPT, Claude y Grok · Qué contamos",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0.002,
+   "lcp": 172,
+   "dom": 832,
+   "menu": [],
+   "ac1": 1,
+   "arch": {
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994",
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732"
+   },
+   "err": [],
+   "kb": 426,
+   "pet": 33
+  },
+  "m": {
+   "estado": 200,
+   "attrs": {
+    "lang": "es",
+    "data-moki-show": "5",
+    "data-jz-sound": "on",
+    "data-jz-level": "subtle"
+   },
+   "glob": [
+    "JZ",
+    "JZH",
+    "Moki"
+   ],
+   "sonido": [
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    },
+    {
+     "t": "🎮\nSonido y juego",
+     "a": "Sonido y juego",
+     "p": null,
+     "x": "false",
+     "c": "jz-feel jz-invite",
+     "svg": false,
+     "r": [
+      286,
+      14,
+      44,
+      44
+     ],
+     "v": true,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    },
+    {
+     "t": "Silenciar",
+     "a": "Silenciar",
+     "p": "true",
+     "x": null,
+     "c": "juice-sfx jz-panel__sfx",
+     "svg": true,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 107, 53)",
+     "bo": "1px solid rgb(255, 107, 53)",
+     "ra": "6px"
+    }
+   ],
+   "juega": [
+    {
+     "t": "🎮Juega: Poquito",
+     "a": "Juega: Poquito",
+     "p": null,
+     "x": "false",
+     "c": "jz-lvl jz-invite",
+     "svg": false,
+     "r": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "v": false,
+     "bg": "rgb(22, 22, 22)",
+     "co": "rgb(255, 255, 255)",
+     "bo": "1px solid rgba(255, 107, 53, 0.6)",
+     "ra": "6px"
+    }
+   ],
+   "hayMenu": false,
+   "botones": 26,
+   "conTap": 13,
+   "mokis": 5,
+   "favicon": [
+    "/favicon.svg",
+    "/favicon-32.png",
+    "/apple-touch-icon.png"
+   ],
+   "pie": "t · build 10 nov 2026 · America/Mexico_City · Spark · juice 1.2.0 · brandkit 0.3 Jorge Suárez | © 2026 | Construido sobre nuestros valores de Kaizen y Juego. Fuentes y gracias · Para ChatGPT, Claude y Grok · Qué contamos",
+   "regreso": true,
+   "ac0": 0,
+   "cls": 0,
+   "lcp": 144,
+   "dom": 832,
+   "ac1": 0,
+   "arch": {
+    "gamedev/styles/juice-120.css": "164dd956f09d",
+    "gamedev/styles/juice-sfx.css": "14c4d42ca588",
+    "gamedev/juice/1.2.0/hardcore/hardcore.css": "0c727d475e66",
+    "gamedev/juice/1.2.0/juice.css": "2d02b3e2d968",
+    "gamedev/juice/1.2.0/juice-menu.css": "1e6d00d4e95c",
+    "gamedev/juice/1.2.0/moki/moki.css": "cf3d67c72dbb",
+    "gamedev/scripts/juice.sfx.js": "1f27fc637732",
+    "gamedev/scripts/juice.bind.120.js": "7e5983a8b994",
+    "gamedev/juice/1.2.0/moki/moki.js": "8457adc3276e",
+    "gamedev/juice/1.2.0/juice-menu.js": "00f0edeb1246",
+    "gamedev/juice/1.2.0/juice.js": "79ef95b5ee10",
+    "gamedev/juice/1.2.0/hardcore/hardcore.js": "b4671dfaf0b5"
+   },
+   "err": [],
+   "kb": 426,
+   "pet": 33
+  }
+ }
+}
