@@ -39,7 +39,7 @@
   .musica__texto .kicker { font-size: 11px; letter-spacing: .15em; }
 }
 
-/* La cabecera conserva el club y el selector de idioma con la séptima entrada. */
+/* La cabecera conserva el club y el selector de idioma en pantallas medianas. */
 @media (min-width: 1041px) and (max-width: 1240px) {
   .hud__burger { display: block; }
   .hud__nav {

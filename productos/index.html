@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title data-es="Productos | Jorge Suárez" data-en="Products | Jorge Suárez">Productos | Jorge Suárez</title>
-  <meta name="description" content="CheatCode1k, El Diseñador y GameStory: proyectos de la marca de Jorge Suárez que ya puedes usar." data-es="CheatCode1k, El Diseñador y GameStory: proyectos de la marca de Jorge Suárez que ya puedes usar." data-en="CheatCode1k, El Diseñador and GameStory: projects from Jorge Suárez's personal brand that you can use today.">
+  <meta name="description" content="CheatCode1k, El Diseñador y GameStory: las herramientas para gamedevs de la marca de Jorge Suárez, y qué hace hoy cada una." data-es="CheatCode1k, El Diseñador y GameStory: las herramientas para gamedevs de la marca de Jorge Suárez, y qué hace hoy cada una." data-en="CheatCode1k, El Diseñador and GameStory: game dev tools from Jorge Suárez's personal brand, and what each one does today.">
   <meta name="author" content="Jorge Suárez">
   <link rel="canonical" href="https://jorgesuarez.com.mx/productos/">
   <link rel="alternate" hreflang="es" href="https://jorgesuarez.com.mx/productos/?lang=es">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jorgesuarez.com.mx/productos/">
   <meta property="og:title" content="Productos | Jorge Suárez" data-es="Productos | Jorge Suárez" data-en="Products | Jorge Suárez">
-  <meta property="og:description" content="CheatCode1k, El Diseñador y GameStory: proyectos de la marca que ya puedes usar." data-es="CheatCode1k, El Diseñador y GameStory: proyectos de la marca que ya puedes usar." data-en="CheatCode1k, El Diseñador and GameStory: projects from the brand you can use today.">
+  <meta property="og:description" content="CheatCode1k, El Diseñador y GameStory: herramientas para gamedevs, y qué hace hoy cada una." data-es="CheatCode1k, El Diseñador y GameStory: herramientas para gamedevs, y qué hace hoy cada una." data-en="CheatCode1k, El Diseñador and GameStory: tools for game devs, and what each one does today.">
   <meta property="og:image" content="https://jorgesuarez.com.mx/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://jorgesuarez.com.mx/productos/">
   <meta name="twitter:title" content="Productos | Jorge Suárez" data-es="Productos | Jorge Suárez" data-en="Products | Jorge Suárez">
-  <meta name="twitter:description" content="CheatCode1k, El Diseñador y GameStory: proyectos de la marca que ya puedes usar." data-es="CheatCode1k, El Diseñador y GameStory: proyectos de la marca que ya puedes usar." data-en="CheatCode1k, El Diseñador and GameStory: projects from the brand you can use today.">
+  <meta name="twitter:description" content="CheatCode1k, El Diseñador y GameStory: herramientas para gamedevs, y qué hace hoy cada una." data-es="CheatCode1k, El Diseñador y GameStory: herramientas para gamedevs, y qué hace hoy cada una." data-en="CheatCode1k, El Diseñador and GameStory: tools for game devs, and what each one does today.">
   <meta name="twitter:image" content="https://jorgesuarez.com.mx/og-image.jpg">
   <meta name="twitter:creator" content="@yorgenmeister">
   <meta name="robots" content="index, follow">
@@ -41,12 +41,126 @@
   <link rel="stylesheet" href="/juice/1.2.0/juice-menu.css">
   <link rel="stylesheet" href="/css/jz-aa.css">
   <style>
+    /* v2.css espera el reset del motor de la portada, que aquí no se carga.
+       Sin esto .wrap mide 100% + 2 gutters y corta el texto en celular. */
+    *,*::before,*::after{box-sizing:border-box}
     .hud{position:fixed;inset:0 0 auto 0;height:72px;z-index:40}
-    .productos{padding: calc(72px + var(--sp-8, 64px)) 0 var(--sp-9, 80px);}
-    .productos > .wrap{display:block;max-width:760px;}
-    .productos .sec-head{margin-bottom:var(--sp-7, 40px);}
-    @media (prefers-reduced-motion: reduce){
-      .row{transition:none;}
+    .productos{padding:calc(72px + 56px) 0 80px}
+    .productos > .wrap{display:block;max-width:1200px}
+    .productos .sec-head{margin-bottom:48px;max-width:720px}
+    .productos h1{font-size:56px;line-height:60px;margin:0;text-wrap:balance}
+    .productos .lead{font-size:18px;line-height:28px;margin-top:16px}
+    .prods{list-style:none;margin:0;padding:0;display:grid;gap:32px}
+    .prod{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#0A0A0A;color:#FFFFFF;border-radius:20px;overflow:hidden}
+    .prod:nth-child(even) .prod__img{order:2}
+    .prod__img{display:block;background:#0A0A0A}
+    .prod__img > img{display:block;width:100%;height:auto}
+    .prod__txt{padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}
+    .prod h2{font-size:40px;line-height:46px;margin:0;color:#FFFFFF}
+    .prod p{margin:0;font-size:18px;line-height:28px;color:#FFFFFF}
+    .prod .prod__dato{font-size:16px;line-height:24px;color:#B7B3AD}
+    .prod__cta{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;margin-top:8px;border-radius:12px;background:#FF6B35;color:#22211F;font:700 16px/24px Outfit,sans-serif;text-decoration:none}
+    .prod__cta::after{content:"";position:absolute;inset:0}
+    .prod__cta:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
+    .prods__mas{margin:40px 0 0;font-size:18px;line-height:28px;color:#22211F}
+    .prods__mas .prods__liga{display:inline-flex;align-items:center;min-height:44px;color:#22211F;text-decoration:underline;text-underline-offset:4px}
+    /* El Diseñador va al frente; las otras dos comparten renglón. */
+    @media (min-width:861px){
+      .productos .sec-head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:end;max-width:none}
+      .productos .lead{margin:0 0 4px}
+      .prods{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .prod{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+      .prod:nth-child(even) .prod__img{order:0}
+      .prod__txt{justify-content:flex-start;padding:32px 40px 40px}
+      .prod__cta{margin-top:auto}
+      .prod--frente{grid-column:1/-1;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto}
+      .prod--frente .prod__img{display:flex;flex-direction:column;justify-content:center;padding:48px 0 48px 48px}
+      .prod--frente .prod__txt{justify-content:center;padding:40px 48px}
+      .prod--frente .prod__cta{margin-top:8px}
+    }
+    /* CheatCode1k apenas empieza: kraft y botón en tinta. */
+    .prod--kraft,.prod--kraft .prod__img{background:#B99168}
+    .prod--kraft h2,.prod--kraft p,.prod--kraft .prod__dato{color:#22211F}
+    .prod--kraft .prod__cta{background:#22211F;color:#FFFFFF}
+    .prod--kraft .prod__cta:focus-visible{outline-color:#22211F}
+    .prod--kraft .prod__img{position:relative;display:flex;flex-direction:column;justify-content:center;padding:40px}
+    .ficha{position:relative;padding:28px 28px 32px;border-radius:6px;background:#F4E8D5;transform:rotate(-1.5deg)}
+    .ficha::before{content:"";position:absolute;top:-13px;left:50%;width:96px;height:26px;margin-left:-48px;background:#8A7E70;transform:rotate(2deg)}
+    .prod .ficha p{font-size:14px;line-height:20px;color:#22211F}
+    .prod .ficha .ficha__juego{margin-top:12px;font:700 32px/38px Outfit,sans-serif}
+    .ficha dl{margin:16px 0 0;padding-right:112px}
+    .ficha dl div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #8A7E70}
+    .ficha dt,.ficha dd{margin:0;font-size:16px;line-height:24px;color:#22211F}
+    .ficha dd{font-family:Outfit,sans-serif;font-weight:700}
+    .prod .ficha .ficha__fuente{margin-top:8px;padding-right:112px}
+    .prod__img .ficha__moki{position:absolute;right:-12px;bottom:-20px;width:128px;height:auto}
+    /* Lo que antes venía dibujado dentro de la imagen: texto real, en el idioma de la página. */
+    .prod .ficha .ficha__t{font:700 20px/26px Outfit,sans-serif}
+    .ficha__cabeza{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:4px}
+    .ficha__pill{padding:4px 12px;border-radius:999px;background:#FF6B35;color:#22211F;font:700 14px/20px Outfit,sans-serif;white-space:nowrap}
+    .n{display:block;width:28px;height:28px;border-radius:50%;background:#22211F;color:#FFFFFF;font:700 14px/28px Outfit,sans-serif;text-align:center}
+    .antes{display:grid;grid-template-columns:28px minmax(0,1fr);gap:16px 12px;align-items:start;margin-top:16px;padding:16px 16px 20px;border-radius:6px;background:#0A0A0A}
+    .antes .n{background:#FF6B35;color:#22211F}
+    .prod .ficha .antes__menu{display:flex;flex-wrap:wrap;gap:0 16px;padding-top:5px;font-size:12px;line-height:18px;color:#B7B3AD}
+    .prod .ficha .antes__t{font:700 28px/34px Outfit,sans-serif;color:#FFFFFF;text-wrap:balance}
+    .prod .ficha .antes__corte{padding-top:4px;color:#B7B3AD}
+    .cambios{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
+    .cambios li{display:flex;align-items:flex-start;gap:12px;font-size:16px;line-height:24px;color:#22211F}
+    .cambios li > span:last-child{min-width:0;padding-top:2px}
+    .cambios .n{flex:none}
+    .ficha--corte{margin:-28px 20px 20px;padding:20px 20px 16px}
+    .corte{list-style:none;display:flex;justify-content:space-between;gap:8px;margin:8px 0 12px;padding:0 0 12px;border-bottom:1px solid #8A7E70;font:700 16px/24px Outfit,sans-serif;color:#22211F}
+    .corte li + li::before{content:"\2192";content:"\2192" / "";margin-right:8px;font-family:Inter,sans-serif;font-weight:400}
+    .prod .corte__pie{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px}
+    .corte__pie b{font-family:Outfit,sans-serif;font-weight:700}
+    .prod__img .ficha--auditoria .ficha__moki{display:none}
+    @media (min-width:861px){
+      .prod:not(.prod--frente) .prod__img{min-height:520px}
+      .ficha dl div{padding:12px 0}
+      .ficha--auditoria{padding:28px 32px 32px}
+      .ficha--corte{margin:-36px 32px 0;padding:24px 28px 20px}
+      .corte{font-size:20px;line-height:26px}
+    }
+    @media (min-width:1100px){
+      .prod__img .ficha--auditoria .ficha__moki{display:block;right:16px;bottom:24px;width:144px}
+      .cambios{padding-right:140px}
+    }
+    .foot{padding-inline:var(--gutter,20px);text-align:center}
+    /* Pie: títulos normales, ligas de 44 px y todas a la misma línea izquierda. */
+    .foot__map .foot__h{font-family:Outfit,sans-serif;font-size:16px;line-height:24px;letter-spacing:0;text-transform:none;color:#FFFFFF}
+    .foot__map ul{gap:0}
+    .foot__map .foot__link{min-height:44px;padding-inline:0;justify-content:flex-start;text-align:left}
+    /* Sobre papel el naranja no se lee (2.34:1): marca e idioma van en tinta. */
+    .hud[data-ground="papel"].is-scrolled .js-wordmark span{color:#22211F}
+    .lang-switcher a{opacity:1}
+    .lang-switcher a.active{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+    @media (min-width:350px){.hud .js-wordmark span{display:inline}}
+    /* En celular acostado v2.css pinta la barra oscura: ahí sí va el naranja. */
+    @media (orientation:landscape) and (max-height:500px){
+      .hud[data-ground="papel"].is-scrolled .js-wordmark span{color:#FF6B35}
+      .hud[data-ground="papel"].is-scrolled .lang-switcher a.active{color:#FFFFFF}
+    }
+    @media (max-width:1040px){.prod--kraft .prod__img{padding:28px 20px}}
+    @media (hover:hover) and (prefers-reduced-motion:no-preference){
+      .ficha{transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+      .prod:hover .ficha{transform:rotate(0)}
+    }
+    @media (max-width:860px){
+      .productos{padding:calc(72px + 32px) 0 56px}
+      .productos .sec-head{margin-bottom:32px}
+      .productos h1{font-size:36px;line-height:40px}
+      .prod{grid-template-columns:minmax(0,1fr)}
+      .prod:nth-child(even) .prod__img{order:0}
+      .prod__txt{padding:24px}
+      .prod h2{font-size:28px;line-height:34px}
+      .prod__cta{width:100%;justify-content:center}
+      .prod--kraft .prod__img{padding:36px 20px 28px}
+      .prod--frente .prod__img{padding:36px 20px 4px}
+      .prod .ficha .antes__t{font-size:24px;line-height:30px}
+      .ficha{padding:24px 20px 28px}
+      .ficha dl,.prod .ficha .ficha__fuente{padding-right:76px}
+      .ficha dl div{gap:8px}
+      .prod__img .ficha__moki{right:-8px;bottom:-16px;width:92px}
     }
   </style>
 <script type="application/ld+json" id="productos-schema">
@@ -62,9 +176,9 @@
       "position": 1,
       "item": {
         "@type": "Product",
-        "name": "CheatCode1k",
-        "url": "https://cheatcode1k.jorgesuarez.com.mx/",
-        "description": "Los 1000 juegos más exitosos de la historia, desarmados para creadoras, estudios y agentes de IA.",
+        "name": "El Diseñador",
+        "url": "https://disenador.jorgesuarez.com.mx/",
+        "description": "Pega la liga de tu sitio y recibe qué cambiar, con un ejemplo al lado. La primera auditoría es gratis.",
         "brand": {
           "@type": "Brand",
           "name": "Jorge Suárez"
@@ -74,36 +188,6 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "item": {
-        "@type": "Product",
-        "name": "El Diseñador",
-        "url": "https://disenador.jorgesuarez.com.mx/",
-        "description": "Auditoría de diseño contra 12 reglas de gusto. Sitio, logo, cápsula, gameplay o tráiler. Una auditoría gratis en la página para que veas el formato. Luego 100 MXN por uso, o 100 MXN al mes.",
-        "brand": {
-          "@type": "Brand",
-          "name": "Jorge Suárez"
-        },
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "Auditoría por uso",
-            "price": "100",
-            "priceCurrency": "MXN",
-            "url": "https://disenador.jorgesuarez.com.mx/"
-          },
-          {
-            "@type": "Offer",
-            "name": "Suscripción mensual",
-            "price": "100",
-            "priceCurrency": "MXN",
-            "url": "https://disenador.jorgesuarez.com.mx/"
-          }
-        ]
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
       "item": {
         "@type": "Product",
         "name": "GameStory",
@@ -118,6 +202,20 @@
           "price": "19",
           "priceCurrency": "USD",
           "url": "https://gamestory.jorgesuarez.com.mx/"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Product",
+        "name": "CheatCode1k",
+        "url": "https://cheatcode1k.jorgesuarez.com.mx/",
+        "description": "Lista de 1000 juegos que sí pegaron, para buscar por nombre y filtrar por plataforma o década. El análisis a fondo de cada juego viene en camino.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Jorge Suárez"
         }
       }
     }
@@ -140,6 +238,7 @@
       <div class="hud__sub" id="hud-lab">
         <a class="hud__subitem" href="https://moki.jorgesuarez.com.mx/" target="_blank" rel="noopener"><span class="hud__subt" data-es="Moki Studio" data-en="Moki Studio">Moki Studio</span><span class="hud__subd" data-es="Agentes de IA hacen juegos de Moki, en público" data-en="AI agents make Moki games, in public">Agentes de IA hacen juegos de Moki, en público</span></a>
         <a class="hud__subitem" href="/#frameworks"><span class="hud__subt" data-es="Método Moki" data-en="Moki Method">Método Moki</span><span class="hud__subd" data-es="Mi método para hacer juegos con IA" data-en="My method to make games with AI">Mi método para hacer juegos con IA</span></a>
+        <a class="hud__subitem" href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=es" data-i18n data-es-attr-href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=es" data-en-attr-href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=en" referrerpolicy="no-referrer"><span class="hud__subt" data-es="Música" data-en="Music">Música</span><span class="hud__subd" data-es="Hago mi primera rola y tú me dices cómo suena" data-en="I am making my first song and you tell me how it sounds">Hago mi primera rola y tú me dices cómo suena</span></a>
         <a class="hud__subitem" href="https://gamestory.jorgesuarez.com.mx/" target="_blank" rel="noopener"><span class="hud__subt" data-es="GameStory" data-en="GameStory">GameStory</span><span class="hud__subd" data-es="El video de 20 segundos de tu juego" data-en="The 20-second video of your game">El video de 20 segundos de tu juego</span></a>
         <a class="hud__subitem" href="https://gamedev.jorgesuarez.com.mx/" target="_blank" rel="noopener"><span class="hud__subt" data-es="Gamedev" data-en="Gamedev">Gamedev</span><span class="hud__subd" data-es="Recursos para game devs de LATAM" data-en="Resources for LATAM game devs">Recursos para game devs de LATAM</span></a>
         <a class="hud__subitem" href="https://os.jorgesuarez.com.mx/" target="_blank" rel="noopener"><span class="hud__subt" data-es="PapacitoOS" data-en="PapacitoOS">PapacitoOS</span><span class="hud__subd" data-es="El sistema con el que opero mi vida con IA" data-en="The AI system I run my life with">El sistema con el que opero mi vida con IA</span></a>
@@ -158,28 +257,82 @@
   <section class="chapter productos" data-theme="papel">
     <div class="wrap">
       <header class="sec-head">
-        <p class="kicker" data-es="Marca personal" data-en="Personal brand">Marca personal</p>
-        <h1 class="h2" data-es="Productos que ya puedes usar" data-en="Products you can use today">Productos que ya puedes usar</h1>
-        <p class="lead" data-es="Tres proyectos de mi marca, cada uno en su propia página. Aquí están juntos para que no tengas que adivinar la liga." data-en="Three projects from my personal brand, each on its own page. They are listed here so you don't have to guess the link.">Tres proyectos de mi marca, cada uno en su propia página. Aquí están juntos para que no tengas que adivinar la liga.</p>
+        <h1 class="h2" data-es="Tres herramientas para mejorar tu juego" data-en="Three tools to improve your game">Tres herramientas para mejorar tu juego</h1>
+        <p class="lead" data-es="Revisa tu diseño, consigue el video de tu juego y aprende de los que sí pegaron. Son de mi marca, y la tercera apenas empieza." data-en="Check your design, get your game video and learn from the ones that hit. They are from my own brand, and the third one is just starting.">Revisa tu diseño, consigue el video de tu juego y aprende de los que sí pegaron. Son de mi marca, y la tercera apenas empieza.</p>
       </header>
 
-      <ul class="rows">
-        <li class="row">
-          <h2 class="row__title"><span data-es="CheatCode1k" data-en="CheatCode1k">CheatCode1k</span></h2>
-          <p class="row__body" data-es="Los 1000 juegos más exitosos de la historia, desarmados para creadoras, estudios y agentes de IA." data-en="The 1,000 most successful games in history, taken apart for creators, studios and AI agents.">Los 1000 juegos más exitosos de la historia, desarmados para creadoras, estudios y agentes de IA.</p>
-          <a class="row__cta" href="https://cheatcode1k.jorgesuarez.com.mx/"><span data-es="Abrir CheatCode1k →" data-en="Open CheatCode1k →">Abrir CheatCode1k →</span></a>
+      <ul class="prods">
+        <li class="prod prod--frente">
+          <div class="prod__img">
+            <div class="ficha ficha--auditoria">
+              <div class="ficha__cabeza"><p class="ficha__t" data-es="Auditoría real" data-en="Real audit">Auditoría real</p><span class="ficha__pill" data-es="3 cambios" data-en="3 fixes">3 cambios</span></div>
+              <p data-es="Se la hicimos a la propia página de El Diseñador. Así estaba:" data-en="We ran it on El Diseñador&#39;s own page. This is how it looked:">Se la hicimos a la propia página de El Diseñador. Así estaba:</p>
+              <div class="antes">
+                <span class="n">3</span>
+                <p class="antes__menu"><span>Demo</span><span data-es="Ofertas" data-en="Offers">Ofertas</span><span data-es="Caso" data-en="Case">Caso</span></p>
+                <span class="n">1</span>
+                <p class="antes__t" data-es="Tu pieza, medida contra 12 reglas de gusto." data-en="Your piece, measured against 12 rules of taste.">Tu pieza, medida contra 12 reglas de gusto.</p>
+                <span class="n">2</span>
+                <p class="antes__corte" data-es="Aquí se acababa la pantalla. El botón iba más abajo." data-en="The screen ended here. The button came further down.">Aquí se acababa la pantalla. El botón iba más abajo.</p>
+              </div>
+              <ol class="cambios">
+                <li><span class="n" aria-hidden="true">1</span><span data-es="El título no decía qué te llevas" data-en="The headline did not say what you get">El título no decía qué te llevas</span></li>
+                <li><span class="n" aria-hidden="true">2</span><span data-es="Había que bajar para poder probar" data-en="You had to scroll to try it">Había que bajar para poder probar</span></li>
+                <li><span class="n" aria-hidden="true">3</span><span data-es="Links muy chiquitos para el dedo" data-en="Links too small for a finger">Links muy chiquitos para el dedo</span></li>
+              </ol>
+              <img class="ficha__moki" src="/juice/1.2.0/moki/moki-verifica.webp" width="353" height="260" alt="" loading="lazy">
+            </div>
+          </div>
+          <div class="prod__txt">
+            <h2>El Diseñador</h2>
+            <p data-es="Pega la liga de tu sitio y recibe qué cambiar, con un ejemplo al lado." data-en="Paste the link to your site and get what to change, with an example next to it.">Pega la liga de tu sitio y recibe qué cambiar, con un ejemplo al lado.</p>
+            <p class="prod__dato" data-es="La primera auditoría es gratis, sin cuenta ni tarjeta." data-en="The first audit is free, no account or card needed.">La primera auditoría es gratis, sin cuenta ni tarjeta.</p>
+            <a class="prod__cta" href="https://disenador.jorgesuarez.com.mx/"><span data-es="Hacer una auditoría gratis" data-en="Get a free audit">Hacer una auditoría gratis</span></a>
+          </div>
         </li>
-        <li class="row">
-          <h2 class="row__title"><span data-es="El Diseñador" data-en="El Diseñador">El Diseñador</span></h2>
-          <p class="row__body" data-es="Auditoría de diseño contra 12 reglas de gusto. Sitio, logo, cápsula, gameplay o tráiler. Una auditoría gratis en la página para que veas el formato. Luego 100 MXN por uso, o 100 MXN al mes." data-en="A design audit against 12 taste rules. Site, logo, capsule, gameplay or trailer. One free audit on the page so you can see the format. Then 100 MXN per use, or 100 MXN a month.">Auditoría de diseño contra 12 reglas de gusto. Sitio, logo, cápsula, gameplay o tráiler. Una auditoría gratis en la página para que veas el formato. Luego 100 MXN por uso, o 100 MXN al mes.</p>
-          <a class="row__cta" href="https://disenador.jorgesuarez.com.mx/"><span data-es="Abrir El Diseñador →" data-en="Open El Diseñador →">Abrir El Diseñador →</span></a>
+        <li class="prod">
+          <div class="prod__img">
+            <img src="/productos/img/gamestory-escena.webp" width="1080" height="720" alt="Moki construye un nivel de plataformas con piezas de cartón" data-i18n data-es-attr-alt="Moki construye un nivel de plataformas con piezas de cartón" data-en-attr-alt="Moki builds a platformer level out of cardboard pieces" loading="lazy">
+            <div class="ficha ficha--corte">
+              <p data-es="La idea del corte" data-en="The idea behind the cut">La idea del corte</p>
+              <ol class="corte">
+                <li data-es="El nombre" data-en="The name">El nombre</li>
+                <li data-es="Una jugada" data-en="One play">Una jugada</li>
+                <li data-es="El botón" data-en="The button">El botón</li>
+              </ol>
+              <p class="corte__pie"><span data-es="Se entiende sin sonido." data-en="Works with the sound off.">Se entiende sin sonido.</span> <b>20 s / MP4</b></p>
+            </div>
+          </div>
+          <div class="prod__txt">
+            <h2>GameStory</h2>
+            <p data-es="Pegas la liga de Steam, App Store o Play y te armamos un video de 20 segundos de tu juego." data-en="Paste your Steam, App Store or Play link and we cut a 20-second video of your game.">Pegas la liga de Steam, App Store o Play y te armamos un video de 20 segundos de tu juego.</p>
+            <p class="prod__dato" data-es="19 USD. Si no hay video, no hay cobro." data-en="19 USD. If there is no video, there is no charge.">19 USD. Si no hay video, no hay cobro.</p>
+            <a class="prod__cta" href="https://gamestory.jorgesuarez.com.mx/"><span data-es="Pedir mi video" data-en="Order my video">Pedir mi video</span></a>
+          </div>
         </li>
-        <li class="row">
-          <h2 class="row__title"><span data-es="GameStory" data-en="GameStory">GameStory</span></h2>
-          <p class="row__body" data-es="Pegas la liga de Steam, App Store o Play. Te armamos un corte de 20 segundos: el nombre, una jugada, el botón. 19 USD. Si no hay video, no hay cobro." data-en="Paste your Steam, App Store or Play link. We cut a 20-second video: the name, a play, the button. 19 USD. If there is no video, there is no charge.">Pegas la liga de Steam, App Store o Play. Te armamos un corte de 20 segundos: el nombre, una jugada, el botón. 19 USD. Si no hay video, no hay cobro.</p>
-          <a class="row__cta" href="https://gamestory.jorgesuarez.com.mx/"><span data-es="Pedir GameStory →" data-en="Order GameStory →">Pedir GameStory →</span></a>
+        <li class="prod prod--kraft">
+          <div class="prod__img">
+            <div class="ficha">
+              <p data-es="Así se ve un juego en la lista" data-en="This is what a game on the list looks like">Así se ve un juego en la lista</p>
+              <p class="ficha__juego" translate="no">Minecraft</p>
+              <p data-es="2011, en PC, PlayStation, Xbox y Switch" data-en="2011, on PC, PlayStation, Xbox and Switch">2011, en PC, PlayStation, Xbox y Switch</p>
+              <dl>
+                <div><dt data-es="Ventas" data-en="Sales">Ventas</dt><dd>425M</dd></div>
+                <div><dt data-es="Premio" data-en="Award">Premio</dt><dd>GOTY</dd></div>
+              </dl>
+              <p class="ficha__fuente" data-es="Fuente de ventas: Wikipedia" data-en="Sales source: Wikipedia">Fuente de ventas: Wikipedia</p>
+              <img class="ficha__moki" src="/juice/1.2.0/moki/moki-saluda.webp" width="199" height="260" alt="" loading="lazy">
+            </div>
+          </div>
+          <div class="prod__txt">
+            <h2>CheatCode1k</h2>
+            <p data-es="Hojea 1000 juegos que sí pegaron. Busca por nombre y filtra por plataforma o por década." data-en="Browse 1,000 games that hit. Search by name, or filter by platform and decade.">Hojea 1000 juegos que sí pegaron. Busca por nombre y filtra por plataforma o por década.</p>
+            <p class="prod__dato" data-es="Cada juego dice por qué entró. El análisis a fondo viene en camino." data-en="Each game says why it made the list. The deep breakdowns are on the way.">Cada juego dice por qué entró. El análisis a fondo viene en camino.</p>
+            <a class="prod__cta" href="https://cheatcode1k.jorgesuarez.com.mx/#catalogo"><span data-es="Ver la lista" data-en="See the list">Ver la lista</span></a>
+          </div>
         </li>
       </ul>
+      <p class="prods__mas"><a class="prods__liga" href="https://productos.jorgesuarez.com.mx/"><span data-es="Ver todo lo que he construido" data-en="See everything I have built">Ver todo lo que he construido</span></a></p>
     </div>
   </section>
 </main>
@@ -203,6 +356,7 @@
       <ul>
         <li><a class="foot__link" href="https://moki.jorgesuarez.com.mx/" target="_blank" rel="noopener" data-es="Moki Studio" data-en="Moki Studio">Moki Studio</a></li>
         <li><a class="foot__link" href="/#frameworks" data-es="Método Moki" data-en="Moki Method">Método Moki</a></li>
+        <li><a class="foot__link" href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=es" data-i18n data-es-attr-href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=es" data-en-attr-href="https://music.jorgesuarez.com.mx/?ref=jorge&amp;lang=en" referrerpolicy="no-referrer" data-es="Música" data-en="Music">Música</a></li>
         <li><a class="foot__link" href="https://gamestory.jorgesuarez.com.mx/" target="_blank" rel="noopener" data-es="GameStory" data-en="GameStory">GameStory</a></li>
         <li><a class="foot__link" href="https://gamedev.jorgesuarez.com.mx/" target="_blank" rel="noopener" data-es="Gamedev" data-en="Gamedev">Gamedev</a></li>
         <li><a class="foot__link" href="https://os.jorgesuarez.com.mx/" target="_blank" rel="noopener" data-es="PapacitoOS" data-en="PapacitoOS">PapacitoOS</a></li>

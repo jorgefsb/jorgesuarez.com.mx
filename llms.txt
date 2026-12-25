@@ -14,7 +14,7 @@ Sitio personal en español e inglés. Todo lo que sigue sale del propio sitio.
 ## Productos
 
 - [GameStory](https://gamestory.jorgesuarez.com.mx/): pegas la liga de Steam, App Store o Play y recibes un video de 20 segundos de tu juego. 19 USD. Si no hay video, no hay cobro.
-- [CheatCode1k](https://cheatcode1k.jorgesuarez.com.mx/): los 1000 juegos más exitosos de la historia, desarmados para creadoras, estudios y agentes de IA.
+- [CheatCode1k](https://cheatcode1k.jorgesuarez.com.mx/): lista de 1000 juegos que sí pegaron, para buscar por nombre y filtrar por plataforma o década. El análisis a fondo de cada juego viene en camino.
 - [El Diseñador](https://disenador.jorgesuarez.com.mx/): auditoría de diseño contra 12 reglas de gusto. Una auditoría gratis, luego 100 MXN por uso o 100 MXN al mes.
 
 ## Proyectos y empresas
