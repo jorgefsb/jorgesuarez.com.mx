@@ -286,7 +286,8 @@
   }
   })();
 
-  /* 7. Lo último: 6 publicaciones con imagen desde el muro en vivo (lógica del v1).
+  /* 7. Lo último: la más nueva de cada red, con imagen y texto y sin repetidas, desde el muro en vivo.
+        Van 3 o 6 para no dejar renglones a medias; el celular enseña 3 (css/v2.css).
         Si el muro no responde, la sección se queda oculta. */
   (function initLatest() {
     var section = document.getElementById('lo-ultimo');
@@ -307,13 +308,35 @@
       var d = Math.round(h / 24);
       return es ? (d === 1 ? 'ayer' : 'hace ' + d + ' días') : (d === 1 ? 'yesterday' : d + ' days ago');
     };
+    var clean = function (t) { return String(t || '').replace(/\s*https?:\/\/\S+/g, '').trim(); };
+    /* Mismo texto = igual sin acentos, signos, emojis ni etiquetas. Vacío = no trae ni una letra o número. */
+    var flat = function (t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim(); };
+    var textKey = function (p) { var t = clean(p.text); return flat(t.replace(/[#@][\p{L}\p{N}_.]+/gu, ' ')) || flat(t); };
+    /* La firma de una imagen (?…) cambia en cada carga; sólo se ignora si la dirección ya nombra un archivo. */
+    var imageKey = function (p) { return String(p.image).replace(/(\.(?:jpe?g|png|webp|avif|gif|heic))\?.*$/i, '$1'); };
+    var pick = function (posts) {
+      var texts = [], images = {}, nets = {}, out = [];
+      var same = function (a, b) { return a === b || (Math.min(a.length, b.length) >= 24 && (a.indexOf(b) === 0 || b.indexOf(a) === 0)); };
+      var take = function (perNet, max) {
+        posts.forEach(function (p) {
+          if (out.length >= max || (perNet && nets[p.network])) return;
+          var t = textKey(p), i = imageKey(p);
+          if (!t || images[i] || texts.some(function (x) { return same(x, t); })) return;
+          texts.push(t); images[i] = 1; nets[p.network] = 1;
+          out.push(p);
+        });
+      };
+      take(true, 6);
+      if (out.length < 3) take(false, 3);
+      return out.length > 3 && out.length < 6 ? out.slice(0, 3) : out;
+    };
     var render = function () {
       var lang = document.documentElement.lang === 'en' ? 'en' : 'es';
       grid.innerHTML = items.map(function (p) {
         return '<a class="latest-card" href="' + esc(p.url) + '" target="_blank" rel="noopener">' +
           '<img src="' + API + '/img?u=' + encodeURIComponent(p.image) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' +
           '<div class="latest-body"><div class="latest-meta"><b>' + (NAMES[p.network] || esc(p.network)) + '</b> · ' + ago(p.date, lang) + '</div>' +
-          '<p class="latest-text">' + esc((p.text || '').replace(/\s*https?:\/\/\S+/g, '')) + '</p></div></a>';
+          '<p class="latest-text">' + esc(clean(p.text)) + '</p></div></a>';
       }).join('');
     };
     var load = window.requestIdleCallback || function (fn) { return setTimeout(fn, 1200); };
@@ -321,9 +344,7 @@
       .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
       .then(function (d) {
         var posts = (d.posts || []).filter(function (p) { return p.image && p.source === 'own'; });
-        var seen = {};
-        items = posts.filter(function (p) { if (seen[p.network]) return false; seen[p.network] = 1; return true; }).slice(0, 6);
-        if (items.length < 6) items = items.concat(posts.filter(function (p) { return items.indexOf(p) < 0; }).slice(0, 6 - items.length));
+        items = pick(posts);
         if (!items.length) return;
         render();
         section.hidden = false;

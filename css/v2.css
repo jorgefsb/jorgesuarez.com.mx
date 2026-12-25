@@ -690,6 +690,7 @@ strong, b { font-weight: inherit; color: var(--text); }
   .scard .stat__lbl { letter-spacing: .1em; }
   .tiles--aaa .tile:nth-child(n) { grid-column: auto; }
   .podcast__media { min-height: 300px; }
+  .latest-card:nth-child(n+4) { display: none; } /* tres en celular; lo demás está en el muro */
   .fw__scene { position: relative; width: 100%; height: auto; aspect-ratio: 3 / 2; border-radius: var(--r-editorial); -webkit-mask-image: none; mask-image: none; margin-bottom: var(--sp-6); }
   .eco__fig { margin-bottom: var(--sp-6); }
   /* sin minmax(0, …) la columna crece hasta el hijo más ancho y se corta a la derecha */
