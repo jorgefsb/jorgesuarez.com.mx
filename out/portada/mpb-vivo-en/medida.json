@@ -1,0 +1,145 @@
+{
+ "m": {
+  "cortados": [],
+  "alto": 4245,
+  "ancho": 390,
+  "perf": {
+   "lcp": 232,
+   "el": "P.mpb-lead ",
+   "cls": 0,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "DIV",
+    "id": "",
+    "c": "mpb-hero__text",
+    "y": 97,
+    "h": 492,
+    "palabras": 59,
+    "titulo": "No more empty chats.\nYour AI finally knows you."
+   },
+   {
+    "t": "DIV",
+    "id": "",
+    "c": "mpb-hoja",
+    "y": 637,
+    "h": 464,
+    "palabras": 52,
+    "titulo": ""
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "papacito-footer",
+    "y": 3936,
+    "h": 309,
+    "palabras": 38,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    3341,
+    "136x39",
+    "Skip to content",
+    "#ps-main"
+   ],
+   [
+    3411,
+    "44x44",
+    "Menú",
+    ""
+   ],
+   [
+    3411,
+    "34x44",
+    "",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    3411,
+    "44x44",
+    "ES",
+    ""
+   ],
+   [
+    3411,
+    "44x44",
+    "EN",
+    ""
+   ],
+   [
+    3411,
+    "44x44",
+    "🔊",
+    ""
+   ],
+   [
+    465,
+    "358x60",
+    "Create mine for free",
+    ""
+   ],
+   [
+    1022,
+    "100x107",
+    "",
+    ""
+   ],
+   [
+    3772,
+    "358x60",
+    "Create mine for free",
+    ""
+   ],
+   [
+    3977,
+    "197x44",
+    "JorgeSuarez .com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    4021,
+    "140x44",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx/"
+   ],
+   [
+    4161,
+    "45x44",
+    "GitHub",
+    "https://github.com/jorgefsb/master-prompt-builder"
+   ],
+   [
+    4161,
+    "140x44",
+    "🎮 Animation: A little",
+    ""
+   ]
+  ],
+  "kb": 361,
+  "archivos": 32,
+  "pesados": [
+   "48 KB /js/app.js",
+   "48 KB https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
+   "43 KB /papacito-shell/1.1.0/papacito-shell.js",
+   "32 KB /js/wizard.js",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "19 KB /css/styles.css",
+   "17 KB /fonts/inter-400.woff2",
+   "15 KB /papacito-shell/1.1.0/papacito-shell.css",
+   "14 KB /fonts/outfit-700.woff2",
+   "12 KB /css/portada.css",
+   "11 KB /juice/1.2.1/juice.js",
+   "8 KB /js/data.js",
+   "7 KB /brand/0.3/moki-parche-derecho-160.webp",
+   "7 KB /js/export.js",
+   "6 KB /css/animations.css",
+   "5 KB /js/generator.js",
+   "5 KB /",
+   "5 KB /juice/1.2.1/juice-menu.js"
+  ],
+  "err": []
+ }
+}
