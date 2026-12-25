@@ -5,10 +5,10 @@
   "alto": 31066,
   "ancho": 360,
   "perf": {
-   "lcp": 108,
+   "lcp": 152,
    "el": "IMG. https://jorgesuarez.com.mx/assets/v2/hero-jorge-moki-v3-m.webp",
    "cls": 0,
-   "larga": 0
+   "larga": 113
   },
   "secciones": [
    {
@@ -161,7 +161,7 @@
     "c": "chapter finale is-flow",
     "y": 29557,
     "h": 1509,
-    "palabras": 102,
+    "palabras": 105,
     "titulo": "Ready for the Next Level?"
    },
    {
@@ -1040,8 +1040,8 @@
     "https://www.facebook.com/jorgesuarez.com.mx/"
    ]
   ],
-  "kb": 3403,
-  "archivos": 77,
+  "kb": 3288,
+  "archivos": 71,
   "pesados": [
    "818 KB /assets/v2/hero-m.mp4",
    "242 KB /assets/ext/gotham-knights.webp",
@@ -1056,11 +1056,11 @@
    "72 KB /assets/ext/amber.svg",
    "62 KB /engine/scrollcraft.js",
    "60 KB /assets/ext/station-58.webp",
-   "57 KB /css/v2.css",
+   "58 KB /css/v2.css",
    "56 KB /assets/ext/monument-valley-3.webp",
    "53 KB /assets/v2/hero-jorge-moki-v3-m.webp",
    "41 KB https://music.jorgesuarez.com.mx/art/salitre-sm.webp",
-   "38 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-verifica.webp"
+   "32 KB https://i.ytimg.com/vi/KVZP5Cn-8hs/hqdefault.jpg"
   ],
   "err": []
  }

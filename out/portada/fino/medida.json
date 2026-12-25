@@ -5,10 +5,10 @@
   "alto": 25099,
   "ancho": 1440,
   "perf": {
-   "lcp": 240,
+   "lcp": 308,
    "el": "IMG. https://jorgesuarez.com.mx/assets/v2/hero-jorge-moki-v3.webp",
    "cls": 0.00014358871313443073,
-   "larga": 106
+   "larga": 137
   },
   "secciones": [
    {
@@ -17,7 +17,7 @@
     "c": "chapter hero sc-act--pinned sc-has-clip",
     "y": 0,
     "h": 1980,
-    "palabras": 85,
+    "palabras": 87,
     "titulo": "Colaborando con el futuro del Gaming."
    },
    {
@@ -161,7 +161,7 @@
     "c": "chapter finale is-flow",
     "y": 23828,
     "h": 1271,
-    "palabras": 109,
+    "palabras": 111,
     "titulo": "¿Listo para el Siguiente Nivel?"
    },
    {
@@ -928,7 +928,7 @@
    [
     23264,
     "384x375",
-    "INSTAGRAM · HACE 18 H Growth slowed, but everyone ",
+    "INSTAGRAM · HACE 19 H Growth slowed, but everyone ",
     "https://www.instagram.com/reel/DhVr3sRAAyz/"
    ],
    [
@@ -1082,7 +1082,7 @@
     "https://www.facebook.com/jorgesuarez.com.mx/"
    ]
   ],
-  "kb": 4012,
+  "kb": 4037,
   "archivos": 77,
   "pesados": [
    "1383 KB /assets/v2/hero.mp4",
@@ -1099,7 +1099,7 @@
    "72 KB /assets/ext/amber.svg",
    "62 KB /engine/scrollcraft.js",
    "60 KB /assets/ext/station-58.webp",
-   "57 KB /css/v2.css",
+   "58 KB /css/v2.css",
    "56 KB /assets/ext/monument-valley-3.webp",
    "41 KB https://music.jorgesuarez.com.mx/art/salitre-sm.webp",
    "38 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-verifica.webp"
@@ -1112,10 +1112,10 @@
   "alto": 31605,
   "ancho": 390,
   "perf": {
-   "lcp": 128,
+   "lcp": 164,
    "el": "IMG. https://jorgesuarez.com.mx/assets/v2/hero-jorge-moki-v3-m.webp",
    "cls": 0,
-   "larga": 0
+   "larga": 109
   },
   "secciones": [
    {
@@ -1124,7 +1124,7 @@
     "c": "chapter hero sc-act--pinned sc-has-clip",
     "y": 0,
     "h": 1857,
-    "palabras": 85,
+    "palabras": 87,
     "titulo": "Colaborando con el futuro del Gaming."
    },
    {
@@ -1268,7 +1268,7 @@
     "c": "chapter finale is-flow",
     "y": 30090,
     "h": 1516,
-    "palabras": 109,
+    "palabras": 111,
     "titulo": "¿Listo para el Siguiente Nivel?"
    },
    {
@@ -1999,7 +1999,7 @@
    [
     29491,
     "350x354",
-    "INSTAGRAM · HACE 18 H Growth slowed, but everyone ",
+    "INSTAGRAM · HACE 19 H Growth slowed, but everyone ",
     "https://www.instagram.com/reel/DhVr3sRAAyz/"
    ],
    [
@@ -2147,8 +2147,8 @@
     "https://www.facebook.com/jorgesuarez.com.mx/"
    ]
   ],
-  "kb": 3428,
-  "archivos": 77,
+  "kb": 3288,
+  "archivos": 71,
   "pesados": [
    "818 KB /assets/v2/hero-m.mp4",
    "242 KB /assets/ext/gotham-knights.webp",
@@ -2163,11 +2163,11 @@
    "72 KB /assets/ext/amber.svg",
    "62 KB /engine/scrollcraft.js",
    "60 KB /assets/ext/station-58.webp",
-   "57 KB /css/v2.css",
+   "58 KB /css/v2.css",
    "56 KB /assets/ext/monument-valley-3.webp",
    "53 KB /assets/v2/hero-jorge-moki-v3-m.webp",
    "41 KB https://music.jorgesuarez.com.mx/art/salitre-sm.webp",
-   "38 KB https://moki.jorgesuarez.com.mx/assets/banco/juice/moki-verifica.webp"
+   "32 KB https://i.ytimg.com/vi/KVZP5Cn-8hs/hqdefault.jpg"
   ],
   "err": []
  }
