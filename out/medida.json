@@ -3,7 +3,7 @@
   "d": {
    "titulo": "MPB - Master Prompt Builder",
    "lang": "es-MX",
-   "texto": "Saltar al contenido JorgeSuarez.com.mx Master Prompt Builder Cómo funciona Acceso VIP ES EN 🔇 JorgeSuarez .com.mx Hecho con amor ❤️🎮 por JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacidad: tus respuestas se guardan en este navegador. Si dejas tu correo en Acceso VIP, ese sí lo guardamos. GitHub ✨ Animación: Discreta",
+   "texto": "Saltar al contenido JorgeSuarez.com.mx Master Prompt Builder Cómo funciona Acceso VIP ES EN 🔊 JorgeSuarez .com.mx Hecho con amor ❤️🎮 por JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacidad: tus respuestas se guardan en este navegador. Si dejas tu correo en Acceso VIP, ese sí lo guardamos. GitHub 🎮 Animación: Discreta",
    "ancho": 1440,
    "W": 1440,
    "alto": 1114,
@@ -12,45 +12,41 @@
    "chicoEj": [],
    "contraste": 2,
    "conEj": [
-    "1.0 🔇",
-    "1.0 ✨"
+    "1.0 🔊",
+    "1.0 🎮"
    ],
    "toque": 0,
    "fam": {
-    "Inter": 272,
+    "Inter": 273,
     "Outfit": 39
    },
    "h1": 0,
    "err": [
-    "404 /fonts/outfit-700.woff2",
-    "404 /fonts/inter-400.woff2",
     "TypeError: Cannot read properties of undefined (reading 'createClient')"
    ]
   },
   "m": {
    "titulo": "MPB - Master Prompt Builder",
    "lang": "es-MX",
-   "texto": "Saltar al contenido Master Prompt Builder ES EN 🔇 JorgeSuarez .com.mx Hecho con amor ❤️🎮 por JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacidad: tus respuestas se guardan en este navegador. Si dejas tu correo en Acceso VIP, ese sí lo guardamos. GitHub ✨ Animación: Discreta",
+   "texto": "Saltar al contenido Master Prompt Builder ES EN 🔊 JorgeSuarez .com.mx Hecho con amor ❤️🎮 por JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacidad: tus respuestas se guardan en este navegador. Si dejas tu correo en Acceso VIP, ese sí lo guardamos. GitHub 🎮 Animación: Discreta",
    "ancho": 360,
    "W": 360,
-   "alto": 1240,
+   "alto": 1238,
    "des": [],
    "chico": 0,
    "chicoEj": [],
    "contraste": 2,
    "conEj": [
-    "1.0 🔇",
-    "1.0 ✨"
+    "1.0 🔊",
+    "1.0 🎮"
    ],
    "toque": 0,
    "fam": {
-    "Inter": 231,
+    "Inter": 232,
     "Outfit": 39
    },
    "h1": 0,
    "err": [
-    "404 /fonts/outfit-700.woff2",
-    "404 /fonts/inter-400.woff2",
     "TypeError: Cannot read properties of undefined (reading 'createClient')"
    ]
   }
@@ -59,7 +55,7 @@
   "d": {
    "titulo": "MPB - Master Prompt Builder",
    "lang": "en",
-   "texto": "Skip to content JorgeSuarez.com.mx Master Prompt Builder How it works VIP Access ES EN 🔇 JorgeSuarez .com.mx Made with love ❤️🎮 by JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacy: your answers are saved in this browser. If you leave your email in VIP Access, we do store that. GitHub ✨ Animation: Subtle",
+   "texto": "Skip to content JorgeSuarez.com.mx Master Prompt Builder How it works VIP Access ES EN 🔊 JorgeSuarez .com.mx Made with love ❤️🎮 by JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacy: your answers are saved in this browser. If you leave your email in VIP Access, we do store that. GitHub 🎮 Animation: A little",
    "ancho": 1280,
    "W": 1280,
    "alto": 1114,
@@ -68,45 +64,41 @@
    "chicoEj": [],
    "contraste": 2,
    "conEj": [
-    "1.0 🔇",
-    "1.0 ✨"
+    "1.0 🔊",
+    "1.0 🎮"
    ],
    "toque": 0,
    "fam": {
-    "Inter": 258,
+    "Inter": 261,
     "Outfit": 39
    },
    "h1": 0,
    "err": [
-    "404 /fonts/outfit-700.woff2",
-    "404 /fonts/inter-400.woff2",
     "TypeError: Cannot read properties of undefined (reading 'createClient')"
    ]
   },
   "m": {
    "titulo": "MPB - Master Prompt Builder",
    "lang": "en",
-   "texto": "Skip to content Master Prompt Builder ES EN 🔇 JorgeSuarez .com.mx Made with love ❤️🎮 by JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacy: your answers are saved in this browser. If you leave your email in VIP Access, we do store that. GitHub ✨ Animation: Subtle",
+   "texto": "Skip to content Master Prompt Builder ES EN 🔊 JorgeSuarez .com.mx Made with love ❤️🎮 by JorgeSuarez.com.mx © 2026 Master Prompt Builder Privacy: your answers are saved in this browser. If you leave your email in VIP Access, we do store that. GitHub 🎮 Animation: A little",
    "ancho": 390,
    "W": 390,
-   "alto": 1238,
+   "alto": 1218,
    "des": [],
    "chico": 0,
    "chicoEj": [],
    "contraste": 2,
    "conEj": [
-    "1.0 🔇",
-    "1.0 ✨"
+    "1.0 🔊",
+    "1.0 🎮"
    ],
    "toque": 0,
    "fam": {
-    "Inter": 218,
+    "Inter": 221,
     "Outfit": 39
    },
    "h1": 0,
    "err": [
-    "404 /fonts/outfit-700.woff2",
-    "404 /fonts/inter-400.woff2",
     "TypeError: Cannot read properties of undefined (reading 'createClient')"
    ]
   }
