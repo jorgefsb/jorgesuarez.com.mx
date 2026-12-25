@@ -1,21 +1,27 @@
 [
  {
-  "id": "fallas",
+  "id": "pulido",
   "dir": "portada",
-  "como": "https://jorgesuarez.com.mx"
+  "como": "https://jorgesuarez.com.mx",
+  "abrem": [
+   ".hud__burger",
+   ".hud__burger"
+  ]
  },
  {
-  "id": "fallas-360-en",
+  "id": "pulido-en",
   "dir": "portada",
   "como": "https://jorgesuarez.com.mx",
   "path": "/?lang=en",
   "cel": 360,
   "ch": 700,
-  "dw": 1280,
-  "dh": 720,
-  "rapido": true,
-  "abrem": [
-   ".hud__burger"
-  ]
+  "dw": 1366,
+  "dh": 650,
+  "rapido": true
+ },
+ {
+  "id": "vivo2",
+  "url": "https://jorgesuarez.com.mx",
+  "path": "/?c=fallas2512"
  }
 ]
