@@ -3,7 +3,7 @@
   "d": {
    "ancho": 1920,
    "W": 1920,
-   "alto": 2164,
+   "alto": 2352,
    "des": [],
    "chico": 0,
    "chicoEj": [],
@@ -20,7 +20,7 @@
   "m": {
    "ancho": 390,
    "W": 390,
-   "alto": 2795,
+   "alto": 2991,
    "des": [],
    "chico": 0,
    "chicoEj": [],
@@ -30,115 +30,6 @@
    "fam": {
     "Outfit": 150,
     "Inter": 872
-   },
-   "h1": 1,
-   "err": []
-  }
- },
- "productos-pagina-en": {
-  "d": {
-   "ancho": 1920,
-   "W": 1920,
-   "alto": 2164,
-   "des": [],
-   "chico": 0,
-   "chicoEj": [],
-   "contraste": 0,
-   "conEj": [],
-   "toque": 0,
-   "fam": {
-    "Outfit": 134,
-    "Inter": 907
-   },
-   "h1": 1,
-   "err": []
-  },
-  "m": {
-   "ancho": 390,
-   "W": 390,
-   "alto": 2787,
-   "des": [],
-   "chico": 0,
-   "chicoEj": [],
-   "contraste": 0,
-   "conEj": [],
-   "toque": 0,
-   "fam": {
-    "Outfit": 134,
-    "Inter": 842
-   },
-   "h1": 1,
-   "err": []
-  }
- },
- "mpb": {
-  "d": {
-   "ancho": 1920,
-   "W": 1920,
-   "alto": 4522,
-   "des": [],
-   "chico": 0,
-   "chicoEj": [],
-   "contraste": 0,
-   "conEj": [],
-   "toque": 0,
-   "fam": {
-    "Inter": 1961,
-    "Outfit": 438,
-    "ui-monospace": 6
-   },
-   "h1": 1,
-   "err": []
-  },
-  "m": {
-   "ancho": 390,
-   "W": 390,
-   "alto": 6120,
-   "des": [],
-   "chico": 0,
-   "chicoEj": [],
-   "contraste": 0,
-   "conEj": [],
-   "toque": 0,
-   "fam": {
-    "Inter": 1940,
-    "Outfit": 405
-   },
-   "h1": 1,
-   "err": []
-  }
- },
- "gamedev": {
-  "d": {
-   "ancho": 1920,
-   "W": 1920,
-   "alto": 4026,
-   "des": [],
-   "chico": 0,
-   "chicoEj": [],
-   "contraste": 0,
-   "conEj": [],
-   "toque": 0,
-   "fam": {
-    "Inter": 4100,
-    "Outfit": 802
-   },
-   "h1": 1,
-   "err": []
-  },
-  "m": {
-   "ancho": 390,
-   "W": 390,
-   "alto": 7920,
-   "des": [],
-   "chico": 0,
-   "chicoEj": [],
-   "contraste": 0,
-   "conEj": [],
-   "toque": 0,
-   "fam": {
-    "Inter": 4037,
-    "Outfit": 802
    },
    "h1": 1,
    "err": []
