@@ -1,0 +1,530 @@
+{
+ "d": {
+  "cortados": [],
+  "pie": 0,
+  "alto": 2758,
+  "ancho": 1440,
+  "perf": {
+   "lcp": 692,
+   "el": "H1. ",
+   "cls": 0.0017825017146776406,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "DIV",
+    "id": "",
+    "c": "cmp wrap",
+    "y": 0,
+    "h": 1260,
+    "palabras": 239,
+    "titulo": "Descubre qué talacha de tu equipo puede hacer un agente de IA"
+   },
+   {
+    "t": "SECTION",
+    "id": "ejemplo",
+    "c": "ej",
+    "y": 498,
+    "h": 666,
+    "palabras": 168,
+    "titulo": "Tu reporte: la semana de un equipo de 8"
+   },
+   {
+    "t": "SECTION",
+    "id": "lista",
+    "c": "sec sec--lista",
+    "y": 1260,
+    "h": 879,
+    "palabras": 97,
+    "titulo": "Avísame cuando salga"
+   },
+   {
+    "t": "SECTION",
+    "id": "versiones",
+    "c": "cmp__ver cmp__ver--fin",
+    "y": 2139,
+    "h": 410,
+    "palabras": 145,
+    "titulo": "Esta página tiene otras dos versiones"
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 2549,
+    "h": 209,
+    "palabras": 16,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    8,
+    "150x49",
+    "Saltar a la lista",
+    "#lista"
+   ],
+   [
+    1866,
+    "174x44",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    1866,
+    "44x44",
+    "ES",
+    "?lang=es"
+   ],
+   [
+    1866,
+    "44x44",
+    "EN",
+    "?lang=en"
+   ],
+   [
+    1866,
+    "90x44",
+    "🔊 Sonido",
+    ""
+   ],
+   [
+    1866,
+    "144x44",
+    "🎮 Juega: Poquito",
+    ""
+   ],
+   [
+    1866,
+    "93x44",
+    "Avísame",
+    "#lista"
+   ],
+   [
+    402,
+    "211x48",
+    "Avísame cuando salga",
+    "#lista"
+   ],
+   [
+    653,
+    "505x44",
+    "La hace el agente solo",
+    ""
+   ],
+   [
+    764,
+    "505x44",
+    "El agente prepara, una persona decide",
+    ""
+   ],
+   [
+    875,
+    "505x44",
+    "El agente prepara, una persona decide",
+    ""
+   ],
+   [
+    1894,
+    "137x19",
+    "aviso de privacidad",
+    "/privacidad/"
+   ],
+   [
+    1948,
+    "125x48",
+    "Apúntame",
+    ""
+   ],
+   [
+    2257,
+    "176x104",
+    "En construcción · caso cero en curso Talacha ¿En q",
+    "/a/"
+   ],
+   [
+    2357,
+    "141x44",
+    "Abrir versión A",
+    "/a/"
+   ],
+   [
+    2409,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    2409,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    2409,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    2409,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    2409,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    2257,
+    "176x104",
+    "",
+    "/b/"
+   ],
+   [
+    2337,
+    "140x44",
+    "Abrir versión B",
+    "/b/"
+   ],
+   [
+    2389,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    2389,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    2389,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    2389,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    2389,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    2454,
+    "77x96",
+    "Moki está escondido aquí. Pícale.",
+    ""
+   ],
+   [
+    2642,
+    "157x44",
+    "← JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    2642,
+    "131x44",
+    "Comparar versiones",
+    "/#versiones"
+   ],
+   [
+    2642,
+    "70x44",
+    "Privacidad",
+    "/privacidad/"
+   ]
+  ],
+  "kb": 281,
+  "archivos": 23,
+  "pesados": [
+   "32 KB /",
+   "31 KB /juice/1.2.0/moki/moki-compu.webp",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "29 KB /fonts/Inter-Regular.woff2",
+   "20 KB /juice/1.2.0/moki/moki-saluda.webp",
+   "18 KB /assets/base.css",
+   "17 KB /juice/1.2.0/moki/moki-espalda.webp",
+   "16 KB /juice/1.2.0/moki/moki.js",
+   "14 KB /fonts/Outfit-Bold.woff2",
+   "11 KB /juice/1.2.0/juice.js",
+   "9 KB /assets/captura-b.webp",
+   "9 KB /escena/1.0.0/escena.js",
+   "9 KB /juice/1.2.0/moki/moki.css",
+   "8 KB /juice/1.2.0/hardcore/hardcore.js",
+   "5 KB /escena/1.0.0/escena.css",
+   "5 KB /juice/1.2.0/juice-menu.js",
+   "4 KB /juice/1.2.0/juice.css",
+   "4 KB /assets/app.js"
+  ],
+  "err": []
+ },
+ "m": {
+  "cortados": [],
+  "pie": 0,
+  "alto": 4208,
+  "ancho": 390,
+  "perf": {
+   "lcp": 252,
+   "el": "P.cmp__lead ",
+   "cls": 0,
+   "larga": 0
+  },
+  "secciones": [
+   {
+    "t": "DIV",
+    "id": "",
+    "c": "cmp wrap",
+    "y": 0,
+    "h": 2059,
+    "palabras": 239,
+    "titulo": "Descubre qué talacha de tu equipo puede hacer un agente de IA"
+   },
+   {
+    "t": "SECTION",
+    "id": "ejemplo",
+    "c": "ej",
+    "y": 740,
+    "h": 1263,
+    "palabras": 168,
+    "titulo": "Tu reporte: la semana de un equipo de 8"
+   },
+   {
+    "t": "SECTION",
+    "id": "lista",
+    "c": "sec sec--lista",
+    "y": 2059,
+    "h": 1157,
+    "palabras": 97,
+    "titulo": "Avísame cuando salga"
+   },
+   {
+    "t": "SECTION",
+    "id": "versiones",
+    "c": "cmp__ver cmp__ver--fin",
+    "y": 3216,
+    "h": 710,
+    "palabras": 145,
+    "titulo": "Esta página tiene otras dos versiones"
+   },
+   {
+    "t": "FOOTER",
+    "id": "",
+    "c": "foot",
+    "y": 3926,
+    "h": 282,
+    "palabras": 16,
+    "titulo": ""
+   }
+  ],
+  "ligas": [
+   [
+    8,
+    "150x49",
+    "Saltar a la lista",
+    "#lista"
+   ],
+   [
+    3370,
+    "156x44",
+    "JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    3370,
+    "44x44",
+    "ES",
+    "?lang=es"
+   ],
+   [
+    3370,
+    "44x44",
+    "EN",
+    "?lang=en"
+   ],
+   [
+    3370,
+    "44x44",
+    "🎮",
+    ""
+   ],
+   [
+    490,
+    "211x48",
+    "Avísame cuando salga",
+    "#lista"
+   ],
+   [
+    993,
+    "316x44",
+    "La hace el agente solo",
+    ""
+   ],
+   [
+    1128,
+    "316x44",
+    "El agente prepara, una persona decide",
+    ""
+   ],
+   [
+    1263,
+    "316x44",
+    "El agente prepara, una persona decide",
+    ""
+   ],
+   [
+    3010,
+    "137x19",
+    "aviso de privacidad",
+    "/privacidad/"
+   ],
+   [
+    3064,
+    "125x48",
+    "Apúntame",
+    ""
+   ],
+   [
+    3334,
+    "96x57",
+    "En construcción · caso cero en curso Talacha ¿En q",
+    "/a/"
+   ],
+   [
+    3478,
+    "141x44",
+    "Abrir versión A",
+    "/a/"
+   ],
+   [
+    3530,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    3530,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    3530,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    3530,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    3530,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    3614,
+    "96x57",
+    "",
+    "/b/"
+   ],
+   [
+    3714,
+    "140x44",
+    "Abrir versión B",
+    "/b/"
+   ],
+   [
+    3766,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    3766,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    3766,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    3766,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    3766,
+    "44x44",
+    "☆",
+    ""
+   ],
+   [
+    3855,
+    "58x72",
+    "Moki está escondido aquí. Pícale.",
+    ""
+   ],
+   [
+    4044,
+    "157x44",
+    "← JorgeSuarez.com.mx",
+    "https://jorgesuarez.com.mx"
+   ],
+   [
+    4044,
+    "131x44",
+    "Comparar versiones",
+    "/#versiones"
+   ],
+   [
+    4092,
+    "70x44",
+    "Privacidad",
+    "/privacidad/"
+   ]
+  ],
+  "kb": 281,
+  "archivos": 23,
+  "pesados": [
+   "32 KB /",
+   "31 KB /juice/1.2.0/moki/moki-compu.webp",
+   "31 KB https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+   "29 KB /fonts/Inter-Regular.woff2",
+   "20 KB /juice/1.2.0/moki/moki-saluda.webp",
+   "18 KB /assets/base.css",
+   "17 KB /juice/1.2.0/moki/moki-espalda.webp",
+   "16 KB /juice/1.2.0/moki/moki.js",
+   "14 KB /fonts/Outfit-Bold.woff2",
+   "11 KB /juice/1.2.0/juice.js",
+   "9 KB /assets/captura-b.webp",
+   "9 KB /escena/1.0.0/escena.js",
+   "9 KB /juice/1.2.0/moki/moki.css",
+   "8 KB /juice/1.2.0/hardcore/hardcore.js",
+   "5 KB /escena/1.0.0/escena.css",
+   "5 KB /juice/1.2.0/juice-menu.js",
+   "4 KB /juice/1.2.0/juice.css",
+   "4 KB /assets/app.js"
+  ],
+  "err": []
+ }
+}
