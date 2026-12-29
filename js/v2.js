@@ -145,14 +145,75 @@
   var quest = document.querySelector('[data-quest]');
   if (quest) (function () { /* /productos no trae riel: sin esto truena todo lo de abajo. */
   var flagsEl = quest.querySelector('.quest__flags');
-  var mokiSlot = quest.querySelector('.quest__moki-slot') || quest.querySelector('.quest__moki');
+  var mokiEl = quest.querySelector('.quest__moki');
   var track = quest.querySelector('.quest__track');
   var label = quest.querySelector('.quest__label');
   var chapters = Array.prototype.slice.call(document.querySelectorAll('[data-chapter]'));
   var flags = [], buttons = [], marks = [];
   var current = -1, started = false, scrolled = null;
   var max = 1, trackW = 0;
-  var announceT = 0, walkT = 0, lastY = window.scrollY;
+  var announceT = 0, lastY = window.scrollY;
+  var WALK_FRAMES = 12, WALK_CYCLE_MS = 700, WALK_STOP_MS = 270;
+  var walkPhase = 0, mokiDir = 0, mokiFrame = 0;
+  var walkRaf = 0, walkLastTs = 0, lastMoveTs = 0;
+  var reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  function nowMs() {
+    return window.performance && performance.now ? performance.now() : Date.now();
+  }
+
+  function motionOff() {
+    if (reduce || reduceMQ.matches) return true;
+    var jz = window.JZ;
+    if (jz && ((jz.red && jz.red()) || jz.level === 'off')) return true;
+    return document.documentElement.getAttribute('data-jz-level') === 'off';
+  }
+
+  function paintMoki(frame, dir) {
+    if (!mokiEl) return;
+    if (frame !== mokiFrame) {
+      mokiFrame = frame;
+      mokiEl.style.setProperty('--moki-f', String(frame));
+    }
+    if (dir !== mokiDir) {
+      mokiDir = dir;
+      mokiEl.style.setProperty('--moki-dir', String(dir));
+    }
+  }
+
+  function stopWalk(dir) {
+    if (walkRaf) { cancelAnimationFrame(walkRaf); walkRaf = 0; }
+    quest.classList.remove('is-walking');
+    paintMoki(0, dir == null ? mokiDir : dir);
+  }
+
+  function walkTick(ts) {
+    if (motionOff()) { stopWalk(mokiDir); return; }
+    if (ts - lastMoveTs >= WALK_STOP_MS) { stopWalk(mokiDir); return; }
+    var dt = Math.min(80, Math.max(0, ts - walkLastTs));
+    walkLastTs = ts;
+    walkPhase = (walkPhase + (dt / WALK_CYCLE_MS) * WALK_FRAMES) % WALK_FRAMES;
+    paintMoki(1 + (Math.floor(walkPhase) % WALK_FRAMES), mokiDir);
+    walkRaf = requestAnimationFrame(walkTick);
+  }
+
+  if (mokiEl) {
+    mokiEl.addEventListener('animationend', function (e) {
+      if (e.animationName === 'quest-moki-hop') mokiEl.classList.remove('jz-hop');
+    });
+  }
+
+  if (reduceMQ.addEventListener) {
+    reduceMQ.addEventListener('change', function () {
+      reduce = reduceMQ.matches;
+      if (motionOff()) stopWalk(mokiDir);
+    });
+  }
+  if (window.MutationObserver) {
+    new MutationObserver(function () {
+      if (motionOff()) stopWalk(mokiDir);
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-jz-level'] });
+  }
 
   function titleOf(sec) {
     var h = sec.querySelector('h1, h2');
@@ -211,8 +272,9 @@
   function update() {
     var y = window.scrollY;
     var q = Math.min(1, Math.max(0, y / max));
+    var qx = q * trackW;
     quest.style.setProperty('--q', q.toFixed(4));
-    quest.style.setProperty('--qx', (q * trackW).toFixed(1) + 'px');
+    quest.style.setProperty('--qx', qx.toFixed(1) + 'px');
 
     var probe = y + window.innerHeight * 0.4;
     var idx = 0;
@@ -244,18 +306,26 @@
 
     if ((y > 24) !== scrolled) { scrolled = y > 24; hud.classList.toggle('is-scrolled', scrolled); }
 
-    if (!reduce) {
-      var dy = y - lastY;
-      var tilt = Math.max(-8, Math.min(8, dy * 0.25));
-      mokiSlot.style.setProperty('--tilt', tilt.toFixed(1) + 'deg');
-      if (Math.abs(dy) > 0.5) {
-        quest.classList.add('is-walking');
-        clearTimeout(walkT);
-        walkT = setTimeout(function () {
-          quest.classList.remove('is-walking');
-          mokiSlot.style.setProperty('--tilt', '0deg');
-        }, 180);
+    var dy = y - lastY;
+    if (Math.abs(dy) > 0.5) {
+      var nextDir = dy > 0 ? 0 : 1;
+      if (motionOff()) {
+        stopWalk(nextDir);
+      } else {
+        var now = nowMs();
+        lastMoveTs = now;
+        if (!walkRaf) {
+          walkPhase = (walkPhase + 1) % WALK_FRAMES;
+          paintMoki(1 + (Math.floor(walkPhase) % WALK_FRAMES), nextDir);
+          quest.classList.add('is-walking');
+          walkLastTs = now;
+          walkRaf = requestAnimationFrame(walkTick);
+        } else {
+          paintMoki(mokiFrame, nextDir);
+        }
       }
+    } else if (motionOff() && (walkRaf || mokiFrame !== 0)) {
+      stopWalk(mokiDir);
     }
     lastY = y;
   }
