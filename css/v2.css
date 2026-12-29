@@ -235,17 +235,30 @@ strong, b { font-weight: inherit; color: var(--text); }
 .quest__flag.is-planted button::after { background: var(--accent); transform: scaleX(1); }
 .quest__flag button:focus-visible { box-shadow: var(--ring-focus); border-radius: var(--r-control); }
 .quest__moki-slot {
-  position: absolute; bottom: 10px; left: 28px;
-  transform: translateX(calc(var(--qx, 0px) - 50%)) rotate(var(--tilt, 0deg));
+  position: absolute; bottom: 2px; left: 28px;
+  transform: translateX(calc(var(--qx, 0px) - 50%));
   transform-origin: 50% 100%;
-  filter: drop-shadow(0 3px 4px rgba(0,0,0,.5));
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,.55));
   pointer-events: none;
   transition: opacity 220ms var(--ease);
 }
-.quest__moki { display: block; width: 36px; height: auto; }
+.quest__moki {
+  --moki-w: 34px;
+  --moki-h: 44px;
+  --moki-f: 0;
+  --moki-dir: 0;
+  display: block;
+  width: var(--moki-w);
+  height: var(--moki-h);
+  background-image: url("../assets/v2/moki-caminata-sheet.webp?v=caminata2912a");
+  background-repeat: no-repeat;
+  background-size: calc(var(--moki-w) * 13) calc(var(--moki-h) * 2);
+  background-position: calc(var(--moki-f) * var(--moki-w) * -1) calc(var(--moki-dir) * var(--moki-h) * -1);
+}
+/* Neutraliza transform inline de juice.js (moki-look/foreshadow) solo en el riel;
+   los saltos usan translate para no apilarse ni recortar el casco dentro de .quest. */
+.quest .quest__moki { transform: none !important; }
 .quest.is-foot-in .quest__moki-slot { opacity: 0; }
-.quest.is-walking .quest__moki-slot { animation: moki-step 360ms var(--ease) infinite alternate; }
-@keyframes moki-step { from { translate: 0 0; } to { translate: 0 -4px; } }
 .quest__label {
   position: fixed; left: 50%; bottom: calc(var(--quest-h) + var(--quest-offset) + 10px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%);
   white-space: nowrap; font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
@@ -267,7 +280,6 @@ strong, b { font-weight: inherit; color: var(--text); }
 .quest.is-started .quest__hint { opacity: 0; }
 @media (prefers-reduced-motion: no-preference) {
   .quest:not(.is-started) .quest__hint { animation: hint-bob 1.4s var(--ease) infinite; }
-  .quest:not(.is-started) .quest__moki-slot { animation: moki-step 700ms var(--ease) infinite alternate; }
 }
 @keyframes hint-bob { 50% { translate: 0 -6px; } }
 /* Phone landscape: URL-bar chrome already fights the scroll. Don't add
@@ -309,14 +321,15 @@ strong, b { font-weight: inherit; color: var(--text); }
     width: 44px; min-width: 44px; max-width: 44px; height: 44px; padding: 0;
   }
   .js-wordmark { font-size: 15px; }
-  .quest:not(.is-started) .quest__hint,
-  .quest:not(.is-started) .quest__moki-slot,
-  .quest.is-walking .quest__moki-slot {
+  .quest:not(.is-started) .quest__hint {
     animation: none;
   }
 }
-.quest.is-done .quest__moki-slot { animation: moki-cheer 700ms var(--ease) 2; }
-@keyframes moki-cheer { 50% { translate: 0 -10px; } }
+.quest.is-done .quest__moki { animation: moki-cheer 700ms var(--ease) 2; }
+.quest .quest__moki.jz-hop { animation: quest-moki-hop var(--jz-dur-slow, 320ms) var(--jz-ease-out, cubic-bezier(.2,.8,.2,1)); }
+html[data-jz-level="off"] .quest .quest__moki { animation: none; }
+@keyframes quest-moki-hop { 0%, 100% { translate: 0 0; } 45% { translate: 0 -7px; } }
+@keyframes moki-cheer { 50% { translate: 0 -7px; } }
 
 /* -------------------------------------------------------------- HERO (pico) -- */
 .hero__stage {
@@ -734,10 +747,10 @@ strong, b { font-weight: inherit; color: var(--text); }
   .quest__flag button { pointer-events: none; width: 16px; }
   .quest__flag button::before { left: 7px; }
   .quest__flag button::after { left: 9px; }
-  .quest__moki { width: 30px; }
+  .quest__moki { --moki-w: 28px; --moki-h: 36px; }
   .quest__hint { left: 24px; transform: none; } /* a un lado: al centro tapaba a Moki */
   .quest__label { max-width: calc(100vw - 48px); overflow: hidden; text-overflow: ellipsis; }
-  .quest__moki-slot { bottom: 8px; }
+  .quest__moki-slot { bottom: 2px; }
   .quote { width: 280px; }
 }
 /* teléfonos con la barra del navegador a la vista (menos de 780 px de alto): el texto no tapa la cara */
@@ -752,7 +765,7 @@ strong, b { font-weight: inherit; color: var(--text); }
   .marquee { overflow-x: auto; }
   .marquee__track { animation: none; }
   .hero__subject, .hero__front, .journey__fig img, .fw__scene, .finale__flag { transform: none; }
-  .quest.is-walking .quest__moki-slot, .quest.is-done .quest__moki-slot { animation: none; }
+  .quest .quest__moki, .quest .quest__moki.jz-hop { animation: none; }
 }
 
 
