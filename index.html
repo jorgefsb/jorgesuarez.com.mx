@@ -6,8 +6,8 @@
   <style>
     .hud{position:fixed;inset:0 0 auto 0;height:72px;z-index:40}
     .quest{position:fixed;left:0;right:0;bottom:14px;z-index:39;width:min(760px,calc(100% - 40px));height:56px;margin-inline:auto}
-    @media(max-width:760px){.quest{bottom:10px;width:calc(100% - 24px);height:48px}}
-    .quest__moki{width:36px;height:auto;max-width:36px;display:block}
+    .quest__moki{width:34px;height:44px;display:block}
+    @media(max-width:760px){.quest{bottom:10px;width:calc(100% - 24px);height:48px}.quest__moki{width:28px;height:36px}}
     .quest__flags{position:absolute;inset:0;margin:0;padding:0;list-style:none}
     .quest__flag{position:absolute}
     .quest__hint,.quest__label{position:fixed;left:50%;bottom:calc(48px + 10px + 10px);transform:translateX(-50%);white-space:nowrap;font-size:12px}
@@ -54,7 +54,7 @@
   <link rel="stylesheet" href="vfx/papacito-juice/1.0.1/papacito-juice.css">
   <link rel="stylesheet" href="brand/0.3/tokens.css">
   <link rel="stylesheet" href="engine/scrollcraft.css?v=d8f7ce998b">
-  <link rel="stylesheet" href="css/v2.css?v=pulido2512d">
+  <link rel="stylesheet" href="css/v2.css?v=caminata2912b">
   <link rel="stylesheet" href="juice/1.2.0/juice.css" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="juice/1.2.0/juice-menu.css" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="juice/1.2.0/hardcore/hardcore.css" media="print" onload="this.media='all'">
@@ -213,7 +213,7 @@
 <nav class="quest" data-quest data-liquid-obstacle aria-label="Capítulos" data-i18n data-es-attr-aria-label="Capítulos" data-en-attr-aria-label="Chapters" hidden>
   <div class="quest__track"><div class="quest__fill"></div></div>
   <ol class="quest__flags"></ol>
-  <span class="quest__moki-slot"><img class="quest__moki" data-jz-moki src="https://moki.jorgesuarez.com.mx/assets/banco/token-w01.webp" width="36" height="35" alt=""></span>
+  <span class="quest__moki-slot"><span class="quest__moki" data-jz-moki aria-hidden="true"></span></span>
   <p class="quest__label" aria-live="polite"></p>
   <p class="quest__hint" aria-hidden="true"><span data-es="Desliza" data-en="Scroll">Desliza</span><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></p>
 </nav>
@@ -502,7 +502,7 @@
 <script src="juice/1.2.0/hardcore/hardcore.js" defer></script>
 <script src="juice/1.2.0/moki/moki.js" defer></script>
 <script src="engine/scrollcraft.js?v=landscape2410" defer></script>
-<script src="js/v2.js?v=pulido2512c" defer></script>
+<script src="js/v2.js?v=caminata2912b" defer></script>
 <script src="js/banderas-juice.js?v=2" defer></script>
 <script src="vfx/cursor-liquido/1.0.1/fluid-engine.js" defer></script>
 <script src="vfx/cursor-liquido/1.0.1/engine-adapter.js" defer></script>
