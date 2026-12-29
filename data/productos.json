@@ -1,0 +1,1286 @@
+{
+  "version": 1,
+  "copy": {
+    "title": {
+      "es": "Productos e iniciativas",
+      "en": "Products and initiatives"
+    },
+    "intro": {
+      "es": "Herramientas, juegos, un libro y comunidades. Aquí reúno mis proyectos para que los pruebes.",
+      "en": "Tools, games, a book and communities. Here are my projects for you to try."
+    },
+    "cheatcode": {
+      "es": "Ir a CheatCode1k",
+      "en": "Go to CheatCode1k"
+    },
+    "topic": {
+      "es": "Tema",
+      "en": "Topic"
+    },
+    "state": {
+      "es": "Estado",
+      "en": "Status"
+    },
+    "all": {
+      "es": "Todos",
+      "en": "All"
+    },
+    "filtersLabel": {
+      "es": "Filtros y guía de estados",
+      "en": "Filters and status guide"
+    },
+    "topicLabel": {
+      "es": "Filtrar por tema",
+      "en": "Filter by topic"
+    },
+    "stateLabel": {
+      "es": "Filtrar por estado",
+      "en": "Filter by status"
+    },
+    "legend": {
+      "es": "Significado de las etiquetas",
+      "en": "What the labels mean"
+    },
+    "availableHelp": {
+      "es": "Ya se puede usar.",
+      "en": "Ready to use."
+    },
+    "devHelp": {
+      "es": "Se puede ver o probar, pero sigue cambiando.",
+      "en": "You can explore or try it, but it is still changing."
+    },
+    "companyHelp": {
+      "es": "Proyectos junto con Arden o Sparkplug.",
+      "en": "Projects with Arden or Sparkplug."
+    },
+    "count": {
+      "es": "{n} proyectos",
+      "en": "{n} projects"
+    },
+    "empty": {
+      "es": "No hay proyectos con esa combinación de tema y estado.",
+      "en": "No projects match that topic and status."
+    },
+    "reset": {
+      "es": "Ver todos mis proyectos",
+      "en": "See all my projects"
+    },
+    "owner": {
+      "es": "Un proyecto de {owner}",
+      "en": "A project by {owner}"
+    },
+    "openLabel": {
+      "es": "{cta}: {name}. Abre en una pestaña nueva.",
+      "en": "{cta}: {name}. Opens in a new tab."
+    },
+    "moreTitle": {
+      "es": "Más proyectos",
+      "en": "More projects"
+    },
+    "moreDesc": {
+      "es": "Experimentos abiertos, demos y proyectos junto con Arden y Sparkplug.",
+      "en": "Open experiments, demos and projects with Arden and Sparkplug."
+    },
+    "countOne": {
+      "es": "1 proyecto",
+      "en": "1 project"
+    }
+  },
+  "topics": {
+    "videojuegos": {
+      "es": "Videojuegos",
+      "en": "Video games"
+    },
+    "negocios": {
+      "es": "Negocios",
+      "en": "Business"
+    },
+    "ia": {
+      "es": "IA y uso personal",
+      "en": "AI and personal use"
+    },
+    "comunidad": {
+      "es": "Comunidad y contenido",
+      "en": "Community and content"
+    }
+  },
+  "states": {
+    "disponible": {
+      "es": "Disponible",
+      "en": "Available"
+    },
+    "desarrollo": {
+      "es": "En desarrollo / Beta",
+      "en": "In development / Beta"
+    },
+    "empresa": {
+      "es": "Arden y Sparkplug",
+      "en": "Arden and Sparkplug"
+    }
+  },
+  "groups": {
+    "featured": {
+      "title": {
+        "es": "Para empezar",
+        "en": "Start here"
+      },
+      "description": {
+        "es": "Las herramientas, guías y el libro con los que conviene arrancar.",
+        "en": "Tools, guides and a book to get you started."
+      }
+    },
+    "lab": {
+      "title": {
+        "es": "Desde el laboratorio",
+        "en": "From the lab"
+      },
+      "description": {
+        "es": "Ideas que sigo construyendo. Puedes asomarte y ver cómo van.",
+        "en": "Ideas I’m still building. Take a look at how they’re coming along."
+      }
+    },
+    "community": {
+      "title": {
+        "es": "Comunidad y contenido",
+        "en": "Community and content"
+      },
+      "description": {
+        "es": "Canales, grupos y código abierto para seguir mi trabajo de cerca.",
+        "en": "Channels, groups and open source to follow my work."
+      }
+    }
+  },
+  "products": [
+    {
+      "id": "cheatcode1k",
+      "name": {
+        "es": "CheatCode1k",
+        "en": "CheatCode1k"
+      },
+      "description": {
+        "es": "Explora 1000 juegos exitosos y consulta la fuente de cada cifra.",
+        "en": "Explore 1,000 successful games and check the source behind every figure."
+      },
+      "topic": "videojuegos",
+      "status": "desarrollo",
+      "label": {
+        "es": "En desarrollo",
+        "en": "In development"
+      },
+      "url": {
+        "es": "https://cheatcode1k.jorgesuarez.com.mx/",
+        "en": "https://cheatcode1k.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Explorar juegos",
+        "en": "Explore games"
+      },
+      "group": "featured",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/cheatcode1k.webp",
+        "width": 960,
+        "height": 600,
+        "alt": {
+          "es": "Moki examina un cartucho con una lupa.",
+          "en": "Moki examines a cartridge with a magnifying glass."
+        },
+        "source": "cheatcode1k.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "gamestory",
+      "name": {
+        "es": "GameStory",
+        "en": "GameStory"
+      },
+      "description": {
+        "es": "Convierte la página de tu juego en un video de 20 segundos.",
+        "en": "Turn your game’s store page into a 20-second video."
+      },
+      "topic": "videojuegos",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://gamestory.jorgesuarez.com.mx/",
+        "en": "https://gamestory.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Abrir herramienta",
+        "en": "Open tool"
+      },
+      "group": "featured",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/gamestory.webp",
+        "width": 960,
+        "height": 639,
+        "alt": {
+          "es": "Moki graba una escena de cartón moviendo una cámara sobre rieles.",
+          "en": "Moki films a cardboard scene by moving a camera along rails."
+        },
+        "source": "bk-mecanismo.webp",
+        "origin": "banco",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "gamedev",
+      "name": {
+        "es": "Gamedev",
+        "en": "Gamedev"
+      },
+      "description": {
+        "es": "Encuentra guías, plantillas y empleos gratis para hacer videojuegos en Latinoamérica.",
+        "en": "Find free guides, templates and jobs to build games in Latin America."
+      },
+      "topic": "videojuegos",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://gamedev.jorgesuarez.com.mx/",
+        "en": "https://gamedev.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Explorar recursos",
+        "en": "Explore resources"
+      },
+      "group": "featured",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/gamedev.webp",
+        "width": 960,
+        "height": 600,
+        "alt": {
+          "es": "Moki juega un videojuego con un control en su taller.",
+          "en": "Moki plays a video game with a controller in his workshop."
+        },
+        "source": "m-pinball.webp",
+        "origin": "banco",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "disenador",
+      "name": {
+        "es": "Modo Diseñador",
+        "en": "Modo Diseñador"
+      },
+      "description": {
+        "es": "Sube tu sitio, post o video y recibe recomendaciones para mejorar su diseño.",
+        "en": "Upload your website, post or video and get recommendations to improve its design."
+      },
+      "topic": "negocios",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://disenador.jorgesuarez.com.mx/",
+        "en": "https://disenador.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Abrir",
+        "en": "Open"
+      },
+      "group": "featured",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/disenador.webp",
+        "width": 960,
+        "height": 600,
+        "alt": {
+          "es": "Moki sostiene un pincel y una paleta junto a su caballete.",
+          "en": "Moki holds a brush and palette beside his easel."
+        },
+        "source": "dis-d-disenador-1536x1024.webp",
+        "origin": "banco",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "mpb",
+      "name": {
+        "es": "Master Prompt Builder",
+        "en": "Master Prompt Builder"
+      },
+      "description": {
+        "es": "Contesta unas preguntas y crea un texto para que la IA sepa quién eres.",
+        "en": "Answer a few questions and create a prompt that tells AI who you are."
+      },
+      "topic": "ia",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://mpb.jorgesuarez.com.mx/",
+        "en": "https://mpb.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Abrir",
+        "en": "Open"
+      },
+      "group": "featured",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/mpb.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki organiza tarjetas ilustradas en un escritorio.",
+          "en": "Moki organizes illustrated cards on a desk."
+        },
+        "source": "mpb.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "libro",
+      "name": {
+        "es": "Tu ayudante de IA en una hoja",
+        "en": "Tu ayudante de IA en una hoja"
+      },
+      "description": {
+        "es": "Aprende a usar IA con trece preguntas y una hoja para darle instrucciones.",
+        "en": "Learn to use AI with thirteen questions and a single sheet of instructions."
+      },
+      "topic": "ia",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible · Primer libro",
+        "en": "Available · First book"
+      },
+      "url": {
+        "es": "https://libro.jorgesuarez.com.mx/",
+        "en": "https://libro.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Ver libro",
+        "en": "See book"
+      },
+      "group": "featured",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/libro.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki escribe en una hoja junto a una pila de libros.",
+          "en": "Moki writes on a sheet beside a stack of books."
+        },
+        "source": "libro.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "moki",
+      "name": {
+        "es": "Moki Studio",
+        "en": "Moki Studio"
+      },
+      "description": {
+        "es": "Juega los juegos de Moki, mi avatar para experimentar con IA.",
+        "en": "Play games starring Moki, my avatar for experimenting with AI."
+      },
+      "topic": "videojuegos",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://moki.jorgesuarez.com.mx/",
+        "en": "https://moki.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Jugar ahora",
+        "en": "Play now"
+      },
+      "group": "videojuegos",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/moki.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki salta entre plataformas en un mundo de papel.",
+          "en": "Moki jumps between platforms in a paper world."
+        },
+        "source": "m-salto.webp",
+        "origin": "banco",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "music",
+      "name": {
+        "es": "Moki Studio Music",
+        "en": "Moki Studio Music"
+      },
+      "description": {
+        "es": "Escucha cómo hago mi primera canción y ayúdame a elegir entre versiones.",
+        "en": "Listen as I make my first song and help me choose between versions."
+      },
+      "topic": "videojuegos",
+      "status": "desarrollo",
+      "label": {
+        "es": "En desarrollo",
+        "en": "In development"
+      },
+      "url": {
+        "es": "https://music.jorgesuarez.com.mx/?ref=jorge&lang=es",
+        "en": "https://music.jorgesuarez.com.mx/?ref=jorge&lang=en"
+      },
+      "cta": {
+        "es": "Escuchar",
+        "en": "Listen"
+      },
+      "group": "videojuegos",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/music.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki toca un teclado rodeado de ondas y notas musicales de cartón.",
+          "en": "Moki plays a keyboard surrounded by cardboard waves and musical notes."
+        },
+        "source": "music.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "brandcade",
+      "name": {
+        "es": "Brandcade",
+        "en": "Brandcade"
+      },
+      "description": {
+        "es": "Parque temático en Roblox para marcas.",
+        "en": "A Roblox theme park for brands."
+      },
+      "topic": "videojuegos",
+      "status": "empresa",
+      "label": {
+        "es": "Arden",
+        "en": "Arden"
+      },
+      "url": {
+        "es": "https://brandcade.com/",
+        "en": "https://brandcade.com/"
+      },
+      "cta": {
+        "es": "Abrir",
+        "en": "Open"
+      },
+      "group": "videojuegos",
+      "owner": "Arden",
+      "image": {
+        "src": "assets/productos/brandcade.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki construye un parque con bloques de colores y una rueda de la fortuna.",
+          "en": "Moki builds a park with colorful blocks and a Ferris wheel."
+        },
+        "source": "brandcade.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "logrus",
+      "name": {
+        "es": "Logrus",
+        "en": "Logrus"
+      },
+      "description": {
+        "es": "Hace juegos para marcas en Roblox y Fortnite.",
+        "en": "Makes games for brands in Roblox and Fortnite."
+      },
+      "topic": "videojuegos",
+      "status": "empresa",
+      "label": {
+        "es": "Arden",
+        "en": "Arden"
+      },
+      "url": {
+        "es": "https://logrus.jorgesuarez.com.mx/",
+        "en": "https://logrus.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Abrir",
+        "en": "Open"
+      },
+      "group": "videojuegos",
+      "owner": "Arden",
+      "image": {
+        "src": "assets/productos/logrus.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki arma un vehículo sobre un camino de bloques de colores.",
+          "en": "Moki builds a vehicle on a path of colorful blocks."
+        },
+        "source": "logrus.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "sparkchatbots",
+      "name": {
+        "es": "Sparkchatbots",
+        "en": "Sparkchatbots"
+      },
+      "description": {
+        "es": "Automatiza la atención al cliente en Facebook e Instagram.",
+        "en": "Automates customer service on Facebook and Instagram."
+      },
+      "topic": "negocios",
+      "status": "empresa",
+      "label": {
+        "es": "Sparkplug",
+        "en": "Sparkplug"
+      },
+      "url": {
+        "es": "https://sparkchatbots.com/",
+        "en": "https://sparkchatbots.com/"
+      },
+      "cta": {
+        "es": "Abrir",
+        "en": "Open"
+      },
+      "group": "negocios",
+      "owner": "Sparkplug",
+      "image": {
+        "src": "assets/productos/sparkchatbots.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki conecta cables a una central de mensajes de cartón.",
+          "en": "Moki connects cables to a cardboard messaging console."
+        },
+        "source": "sparkchatbots.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "talacha",
+      "name": {
+        "es": "Talacha",
+        "en": "Talacha"
+      },
+      "description": {
+        "es": "Descubre qué trabajo repetitivo de tu equipo podría hacer un agente de IA.",
+        "en": "Find repetitive work on your team that an AI agent could take on."
+      },
+      "topic": "negocios",
+      "status": "desarrollo",
+      "label": {
+        "es": "En desarrollo",
+        "en": "In development"
+      },
+      "url": {
+        "es": "https://talacha.jorgesuarez.com.mx/",
+        "en": "https://talacha.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Ver avance",
+        "en": "See progress"
+      },
+      "group": "negocios",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/talacha.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki ajusta los engranes de una máquina de cartón.",
+          "en": "Moki adjusts the gears of a cardboard machine."
+        },
+        "source": "talacha.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "richlife",
+      "name": {
+        "es": "RichLife",
+        "en": "RichLife"
+      },
+      "description": {
+        "es": "Una app para planear cuánto puedes gastar cada mes. Hoy puedes ver una demo.",
+        "en": "An app to plan how much you can spend each month. Try the demo today."
+      },
+      "topic": "ia",
+      "status": "desarrollo",
+      "label": {
+        "es": "En desarrollo",
+        "en": "In development"
+      },
+      "url": {
+        "es": "https://richlife.jorgesuarez.com.mx/",
+        "en": "https://richlife.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Ver demo",
+        "en": "Try demo"
+      },
+      "group": "ia",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/richlife.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki reparte monedas entre frascos para su casa, ahorro y tiempo.",
+          "en": "Moki sorts coins into jars for home, savings and time."
+        },
+        "source": "richlife.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "echomentor",
+      "name": {
+        "es": "EchoMentor AI",
+        "en": "EchoMentor AI"
+      },
+      "description": {
+        "es": "Convierte un tema o un PDF en una clase con IA. Para miembros del Club UETC.",
+        "en": "Turn a topic or PDF into an AI class. For Club UETC members."
+      },
+      "topic": "ia",
+      "status": "desarrollo",
+      "label": {
+        "es": "Beta",
+        "en": "Beta"
+      },
+      "url": {
+        "es": "https://echomentor.uetc.mx/",
+        "en": "https://echomentor.uetc.mx/"
+      },
+      "cta": {
+        "es": "Ver avance",
+        "en": "See progress"
+      },
+      "group": "ia",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/echomentor.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki traza un recorrido frente a un grupo de alumnos de cartón.",
+          "en": "Moki draws a path in front of a group of cardboard students."
+        },
+        "source": "echomentor.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "egdc",
+      "name": {
+        "es": "Echo GameDev Club (EGDC)",
+        "en": "Echo GameDev Club (EGDC)"
+      },
+      "description": {
+        "es": "Comunidad y acceso directo al Club de desarrollo de videojuegos.",
+        "en": "A community and direct access to the game development Club."
+      },
+      "topic": "comunidad",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://club.uetc.mx/",
+        "en": "https://club.uetc.mx/"
+      },
+      "cta": {
+        "es": "Entrar",
+        "en": "Enter"
+      },
+      "group": "community",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/egdc.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki juega con un control entre pequeños robots de cartón.",
+          "en": "Moki plays with a controller among small cardboard robots."
+        },
+        "source": "egdc.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "motor",
+      "name": {
+        "es": "El Motor",
+        "en": "El Motor"
+      },
+      "description": {
+        "es": "Canal de YouTube para aprender a hacer, publicar y vender tu juego.",
+        "en": "A YouTube channel about making, publishing and selling your game."
+      },
+      "topic": "comunidad",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://www.youtube.com/@JorgeSuarezGM",
+        "en": "https://www.youtube.com/@JorgeSuarezGM"
+      },
+      "cta": {
+        "es": "Ver canal",
+        "en": "View channel"
+      },
+      "group": "community",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/motor.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki graba con una cámara de cartón sobre un tripié.",
+          "en": "Moki films with a cardboard camera on a tripod."
+        },
+        "source": "motor.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "muro",
+      "name": {
+        "es": "Muro en vivo",
+        "en": "Live wall"
+      },
+      "description": {
+        "es": "Lo último que publiqué en redes, en un solo lugar.",
+        "en": "My latest social posts, all in one place."
+      },
+      "topic": "comunidad",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://muro.jorgesuarez.com.mx/",
+        "en": "https://muro.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Abrir",
+        "en": "Open"
+      },
+      "group": "community",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/muro.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki coloca una nota en un tablero lleno de imágenes.",
+          "en": "Moki pins a note to a board filled with pictures."
+        },
+        "source": "muro.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "komunidad",
+      "name": {
+        "es": "La KOmunidad",
+        "en": "La KOmunidad"
+      },
+      "description": {
+        "es": "Comunidad de desarrolladores de videojuegos en Facebook.",
+        "en": "A community of game developers on Facebook."
+      },
+      "topic": "comunidad",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "http://comunidad.karaokulta.com/",
+        "en": "http://comunidad.karaokulta.com/"
+      },
+      "cta": {
+        "es": "Unirme",
+        "en": "Join"
+      },
+      "group": "community",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/komunidad.webp",
+        "width": 960,
+        "height": 600,
+        "alt": {
+          "es": "Moki construye un puente para conectar dos orillas.",
+          "en": "Moki builds a bridge to connect two sides."
+        },
+        "source": "bk-puente.webp",
+        "origin": "banco",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "shorts",
+      "name": {
+        "es": "Shorts Diarios",
+        "en": "Daily Shorts"
+      },
+      "description": {
+        "es": "Lecciones cortas sobre gaming, tecnología y emprendimiento.",
+        "en": "Short lessons on gaming, technology and entrepreneurship."
+      },
+      "topic": "comunidad",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://www.youtube.com/@jorgefsb/shorts",
+        "en": "https://www.youtube.com/@jorgefsb/shorts"
+      },
+      "cta": {
+        "es": "Ver shorts",
+        "en": "Watch Shorts"
+      },
+      "group": "community",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/shorts.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki recorta una tira de película con unas tijeras.",
+          "en": "Moki cuts a strip of film with scissors."
+        },
+        "source": "shorts.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "builder",
+      "name": {
+        "es": "The Builder Lab (GitHub)",
+        "en": "The Builder Lab (GitHub)"
+      },
+      "description": {
+        "es": "Mis experimentos y código en GitHub.",
+        "en": "My experiments and code on GitHub."
+      },
+      "topic": "comunidad",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://github.com/jorgefsb",
+        "en": "https://github.com/jorgefsb"
+      },
+      "cta": {
+        "es": "Ver código",
+        "en": "View code"
+      },
+      "group": "community",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/builder.webp",
+        "width": 960,
+        "height": 600,
+        "alt": {
+          "es": "Moki abre y prueba el mecanismo de una máquina de cartón.",
+          "en": "Moki opens and tests the mechanism of a cardboard machine."
+        },
+        "source": "bk-maquina.webp",
+        "origin": "banco",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "playlist",
+      "name": {
+        "es": "KOGameStudios #Gamedev Playlist",
+        "en": "KOGameStudios #Gamedev Playlist"
+      },
+      "description": {
+        "es": "Música que nos inspira a construir mundos.",
+        "en": "Music that inspires us to build worlds."
+      },
+      "topic": "comunidad",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://open.spotify.com/playlist/1hwRvxU7lMmIXLpqLdQLAL",
+        "en": "https://open.spotify.com/playlist/1hwRvxU7lMmIXLpqLdQLAL"
+      },
+      "cta": {
+        "es": "Escuchar",
+        "en": "Listen"
+      },
+      "group": "community",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/playlist.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki mezcla música en una tornamesa de cartón.",
+          "en": "Moki mixes music on a cardboard turntable."
+        },
+        "source": "playlist.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "petcity",
+      "name": {
+        "es": "Pet City Mania",
+        "en": "Pet City Mania"
+      },
+      "description": {
+        "es": "Juego usado para entrenar talento y probar métodos.",
+        "en": "A game used to train talent and test methods."
+      },
+      "topic": "comunidad",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://www.youtube.com/channel/UCvja7Q0AIlJO2N_lDkMLsAw",
+        "en": "https://www.youtube.com/channel/UCvja7Q0AIlJO2N_lDkMLsAw"
+      },
+      "cta": {
+        "es": "Ver canal",
+        "en": "View channel"
+      },
+      "group": "community",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/petcity.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki cuida animales de cartón junto a pequeñas casas.",
+          "en": "Moki cares for cardboard animals beside small houses."
+        },
+        "source": "petcity.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "tokens",
+      "name": {
+        "es": "Tokens",
+        "en": "Tokens"
+      },
+      "description": {
+        "es": "Una llave personal y una sola dirección para usar IA gratis en tu trabajo.",
+        "en": "A personal key and a single address to use free AI at work."
+      },
+      "topic": "ia",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://tokens.jorgesuarez.com.mx/",
+        "en": "https://tokens.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Abrir",
+        "en": "Open"
+      },
+      "group": "featured",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/tokens.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki sostiene un rayo junto a una máquina que transforma monedas en energía.",
+          "en": "Moki holds a lightning bolt beside a machine that turns coins into energy."
+        },
+        "source": "tokens.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "aimentor",
+      "name": {
+        "es": "AI Mentor",
+        "en": "AI Mentor"
+      },
+      "description": {
+        "es": "Escribe un tema o sube un PDF y arma un curso interactivo con maestros de IA.",
+        "en": "Enter a topic or upload a PDF and build an interactive course with AI teachers."
+      },
+      "topic": "ia",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://aimentor.jorgesuarez.com.mx/",
+        "en": "https://aimentor.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Abrir",
+        "en": "Open"
+      },
+      "group": "featured",
+      "owner": "Sparkplug",
+      "image": {
+        "src": "assets/productos/aimentor.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki estudia un libro abierto rodeado de aviones de papel.",
+          "en": "Moki studies an open book surrounded by paper planes."
+        },
+        "source": "aimentor.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "sparkcrew",
+      "name": {
+        "es": "SparkCrew",
+        "en": "SparkCrew"
+      },
+      "description": {
+        "es": "Asesores de IA para tu equipo dentro de Bitrix24.",
+        "en": "AI advisors for your team inside Bitrix24."
+      },
+      "topic": "negocios",
+      "status": "desarrollo",
+      "label": {
+        "es": "En desarrollo",
+        "en": "In development"
+      },
+      "url": {
+        "es": "https://sparkcrew.jorgesuarez.com.mx/",
+        "en": "https://sparkcrew.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Ver avance",
+        "en": "See progress"
+      },
+      "group": "featured",
+      "owner": "Sparkplug",
+      "image": {
+        "src": "assets/productos/sparkcrew.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki trabaja en una mesa junto a dos robots de cartón.",
+          "en": "Moki works at a table with two cardboard robots."
+        },
+        "source": "sparkcrew.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pepeteayuda",
+      "name": {
+        "es": "PepeTeAyuda",
+        "en": "PepeTeAyuda"
+      },
+      "description": {
+        "es": "Ordena tus carpetas de Drive y te muestra qué tienes.",
+        "en": "Organizes your Drive folders and shows you what you have."
+      },
+      "topic": "ia",
+      "status": "desarrollo",
+      "label": {
+        "es": "Demo / En desarrollo",
+        "en": "Demo / In development"
+      },
+      "url": {
+        "es": "https://pepeteayuda.jorgesuarez.com.mx/",
+        "en": "https://pepeteayuda.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Ver demo",
+        "en": "Try demo"
+      },
+      "group": "lab",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/pepeteayuda.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki ordena carpetas en un archivero de cartón.",
+          "en": "Moki sorts folders in a cardboard filing cabinet."
+        },
+        "source": "pepeteayuda.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "betterremix",
+      "name": {
+        "es": "BetterRemix",
+        "en": "BetterRemix"
+      },
+      "description": {
+        "es": "Encuentra referencias para hacer sitios que se sientan hechos a mano.",
+        "en": "Find references for websites that feel made by hand."
+      },
+      "topic": "ia",
+      "status": "desarrollo",
+      "label": {
+        "es": "En desarrollo",
+        "en": "In development"
+      },
+      "url": {
+        "es": "https://betterremix.jorgesuarez.com.mx/",
+        "en": "https://betterremix.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Ver avance",
+        "en": "See progress"
+      },
+      "group": "lab",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/betterremix.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki compara tarjetas de colores con una lupa.",
+          "en": "Moki compares colorful cards with a magnifying glass."
+        },
+        "source": "betterremix.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "papacitoos",
+      "name": {
+        "es": "PapacitoOS",
+        "en": "PapacitoOS"
+      },
+      "description": {
+        "es": "El sistema con el que organizo mi trabajo con IA.",
+        "en": "The system I use to organize my work with AI."
+      },
+      "topic": "ia",
+      "status": "desarrollo",
+      "label": {
+        "es": "Laboratorio",
+        "en": "Lab"
+      },
+      "url": {
+        "es": "https://os.jorgesuarez.com.mx/",
+        "en": "https://os.jorgesuarez.com.mx/"
+      },
+      "cta": {
+        "es": "Ver avance",
+        "en": "See progress"
+      },
+      "group": "lab",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/papacitoos.webp",
+        "width": 960,
+        "height": 600,
+        "alt": {
+          "es": "Moki escribe en su cuaderno para organizar su trabajo.",
+          "en": "Moki writes in his notebook to organize his work."
+        },
+        "source": "moki_chr_escribe_bitacora_v001.webp",
+        "origin": "banco",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "substack",
+      "name": {
+        "es": "Substack y podcast",
+        "en": "Substack and podcast"
+      },
+      "description": {
+        "es": "Lee mis textos y escucha el podcast.",
+        "en": "Read my writing and listen to the podcast."
+      },
+      "topic": "comunidad",
+      "status": "disponible",
+      "label": {
+        "es": "Disponible",
+        "en": "Available"
+      },
+      "url": {
+        "es": "https://jorgesuarez.substack.com/",
+        "en": "https://jorgesuarez.substack.com/"
+      },
+      "cta": {
+        "es": "Abrir",
+        "en": "Open"
+      },
+      "group": "community",
+      "owner": null,
+      "image": {
+        "src": "assets/productos/substack.webp",
+        "width": 960,
+        "height": 540,
+        "alt": {
+          "es": "Moki lee un periódico abierto sobre una mesa.",
+          "en": "Moki reads an open newspaper on a table."
+        },
+        "source": "substack.jpg",
+        "origin": "escena generada revisada",
+        "fit": "cover"
+      }
+    }
+  ]
+}
